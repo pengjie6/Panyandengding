@@ -1,0 +1,6482 @@
+{
+ "_Content/Prefab/UI/BonusBox.prefab": [
+  {
+   "file": "BonusBox.prefab",
+   "obj": "BonusBox",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "BonusBox.prefab",
+   "obj": "BonusBox",
+   "cls": "114",
+   "sprite": "D:/unitystudy/project/55/Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\SimpleShapes\\HC_CircleSolid_64.png",
+   "color": [
+    0.78,
+    0.7,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "file": "BonusBox.prefab",
+   "obj": "BonusBox",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "BonusBox.prefab",
+   "obj": "ChestMaskIcon",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "BonusBox.prefab",
+   "obj": "ChestMaskIcon",
+   "cls": "114",
+   "sprite": "D:/unitystudy/project/55/Assets\\_Content\\2D\\Sprites\\Icon_ImageIcon_Gift_Purple.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "file": "BonusBox.prefab",
+   "obj": "RewardIcon",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "BonusBox.prefab",
+   "obj": "RewardIcon",
+   "cls": "114",
+   "sprite": "D:/unitystudy/project/55/Assets\\_Content\\2D\\Sprites\\Icon_Reward_Pass_gold.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "file": "BonusBox.prefab",
+   "obj": "Amount",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "BonusBox.prefab",
+   "obj": "Amount",
+   "cls": "114",
+   "sprite": null,
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "text": "20",
+   "fontSize": "62.4"
+  },
+  {
+   "file": "BonusBox.prefab",
+   "obj": "Button",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "BonusBox.prefab",
+   "obj": "Button",
+   "cls": "114",
+   "sprite": "0000000000000000f000000000000000",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    0.01
+   ]
+  },
+  {
+   "file": "BonusBox.prefab",
+   "obj": "Button",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "BonusBox.prefab",
+   "obj": "Button",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  }
+ ],
+ "_Content/Prefab/UI/CoinPrefab.prefab": [
+  {
+   "file": "CoinPrefab.prefab",
+   "obj": "CoinPrefab",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "CoinPrefab.prefab",
+   "obj": "CoinPrefab",
+   "cls": "114",
+   "sprite": "D:/unitystudy/project/55/Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Currency\\HC_CoinIconShiny.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  }
+ ],
+ "_Content/Prefab/UI/KeyPrefabUi.prefab": [
+  {
+   "file": "KeyPrefabUi.prefab",
+   "obj": "KeyPrefabUi",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "KeyPrefabUi.prefab",
+   "obj": "KeyPrefabUi",
+   "cls": "114",
+   "sprite": "D:/unitystudy/project/55/Assets\\_Content\\2D\\Sprites\\Icon_Key_Gold.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  }
+ ],
+ "_Content/Prefab/UI/View - BonusBoxes.prefab": [
+  {
+   "file": "View - BonusBoxes.prefab",
+   "obj": "OnClick",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - BonusBoxes.prefab",
+   "obj": "KeysAmount",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - BonusBoxes.prefab",
+   "obj": "KeysAmount",
+   "cls": "114",
+   "sprite": null,
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "text": "5",
+   "fontSize": "90"
+  },
+  {
+   "file": "View - BonusBoxes.prefab",
+   "obj": "RewardKeys",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - BonusBoxes.prefab",
+   "obj": "RewardKeys",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - BonusBoxes.prefab",
+   "obj": "RewardKeys",
+   "cls": "114",
+   "sprite": "D:/unitystudy/project/55/Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\SimpleShapes\\HC_SoftShadow.png",
+   "color": [
+    0.67,
+    0.99,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "file": "View - BonusBoxes.prefab",
+   "obj": "PanelTitle",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - BonusBoxes.prefab",
+   "obj": "PanelTitle",
+   "cls": "114",
+   "sprite": "D:/unitystudy/project/55/Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Backgrounds\\HC_TitleBackgrounds01.png",
+   "color": [
+    1.0,
+    0.78,
+    0.42,
+    1.0
+   ]
+  },
+  {
+   "file": "View - BonusBoxes.prefab",
+   "obj": "Background",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - BonusBoxes.prefab",
+   "obj": "Background",
+   "cls": "114",
+   "sprite": "D:/unitystudy/project/55/Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Buttons\\HC_Button04_Outline.png",
+   "color": [
+    0.42,
+    0.34,
+    0.72,
+    1.0
+   ]
+  },
+  {
+   "file": "View - BonusBoxes.prefab",
+   "obj": "Root",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - BonusBoxes.prefab",
+   "obj": "KeyIcon",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - BonusBoxes.prefab",
+   "obj": "KeyIcon",
+   "cls": "114",
+   "sprite": "D:/unitystudy/project/55/Assets\\_Content\\2D\\Sprites\\Icon_Key_Gold.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "file": "View - BonusBoxes.prefab",
+   "obj": "Chests",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - BonusBoxes.prefab",
+   "obj": "Button - Claim",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - BonusBoxes.prefab",
+   "obj": "Button - Claim",
+   "cls": "114",
+   "sprite": "D:/unitystudy/project/55/Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Buttons\\HC_Button04.png",
+   "color": [
+    1.0,
+    0.8,
+    0.38,
+    1.0
+   ]
+  },
+  {
+   "file": "View - BonusBoxes.prefab",
+   "obj": "Button - Claim",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - BonusBoxes.prefab",
+   "obj": "Button - Claim",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - BonusBoxes.prefab",
+   "obj": "Rays",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - BonusBoxes.prefab",
+   "obj": "Rays",
+   "cls": "114",
+   "sprite": "D:/unitystudy/project/55/Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Icons&Objects\\HC_Radial_Shine.png",
+   "color": [
+    1.0,
+    0.82,
+    0.5,
+    0.3
+   ]
+  },
+  {
+   "file": "View - BonusBoxes.prefab",
+   "obj": "Buttons",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - BonusBoxes.prefab",
+   "obj": "View - BonusBoxes",
+   "cls": "223",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - BonusBoxes.prefab",
+   "obj": "View - BonusBoxes",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - BonusBoxes.prefab",
+   "obj": "View - BonusBoxes",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - BonusBoxes.prefab",
+   "obj": "View - BonusBoxes",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - BonusBoxes.prefab",
+   "obj": "View - BonusBoxes",
+   "cls": "114",
+   "sprite": null,
+   "color": [
+    0.1,
+    0.1,
+    0.24,
+    1.0
+   ]
+  },
+  {
+   "file": "View - BonusBoxes.prefab",
+   "obj": "View - BonusBoxes",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - BonusBoxes.prefab",
+   "obj": "Label",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - BonusBoxes.prefab",
+   "obj": "Label",
+   "cls": "114",
+   "sprite": null,
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "text": "开启星匣！",
+   "fontSize": "55"
+  },
+  {
+   "file": "View - BonusBoxes.prefab",
+   "obj": "Label",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - BonusBoxes.prefab",
+   "obj": "Label",
+   "cls": "114",
+   "sprite": null,
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "text": "收下",
+   "fontSize": "65"
+  },
+  {
+   "file": "View - BonusBoxes.prefab",
+   "obj": "OnChestOpen",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - BonusBoxes.prefab",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - BonusBoxes.prefab",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - BonusBoxes.prefab",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - BonusBoxes.prefab",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - BonusBoxes.prefab",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - BonusBoxes.prefab",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - BonusBoxes.prefab",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - BonusBoxes.prefab",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - BonusBoxes.prefab",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  }
+ ],
+ "_Content/Prefab/UI/View - CheatsUi.prefab": [
+  {
+   "file": "View - CheatsUi.prefab",
+   "obj": "Button",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - CheatsUi.prefab",
+   "obj": "Button",
+   "cls": "114",
+   "sprite": "0000000000000000f000000000000000",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    0.01
+   ]
+  },
+  {
+   "file": "View - CheatsUi.prefab",
+   "obj": "Button",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - CheatsUi.prefab",
+   "obj": "Text (TMP)",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - CheatsUi.prefab",
+   "obj": "Text (TMP)",
+   "cls": "114",
+   "sprite": null,
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "text": "掠过",
+   "fontSize": "36"
+  },
+  {
+   "file": "View - CheatsUi.prefab",
+   "obj": "UIButton - Coins",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - CheatsUi.prefab",
+   "obj": "UIButton - Coins",
+   "cls": "114",
+   "sprite": "D:/unitystudy/project/55/Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Buttons\\HC_Button04_Outline.png",
+   "color": [
+    0.86,
+    0.88,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "file": "View - CheatsUi.prefab",
+   "obj": "UIButton - Coins",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - CheatsUi.prefab",
+   "obj": "UIButton - Coins",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - CheatsUi.prefab",
+   "obj": "UIButton - Clear",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - CheatsUi.prefab",
+   "obj": "UIButton - Clear",
+   "cls": "114",
+   "sprite": "D:/unitystudy/project/55/Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Buttons\\HC_Button04_Outline.png",
+   "color": [
+    0.86,
+    0.88,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "file": "View - CheatsUi.prefab",
+   "obj": "UIButton - Clear",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - CheatsUi.prefab",
+   "obj": "UIButton - Clear",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - CheatsUi.prefab",
+   "obj": "Root",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - CheatsUi.prefab",
+   "obj": "Text (TMP)",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - CheatsUi.prefab",
+   "obj": "Text (TMP)",
+   "cls": "114",
+   "sprite": null,
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "text": "星屑",
+   "fontSize": "36"
+  },
+  {
+   "file": "View - CheatsUi.prefab",
+   "obj": "Text (TMP)",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - CheatsUi.prefab",
+   "obj": "Text (TMP)",
+   "cls": "114",
+   "sprite": null,
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "text": "清空",
+   "fontSize": "36"
+  },
+  {
+   "file": "View - CheatsUi.prefab",
+   "obj": "UIButton - Skip",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - CheatsUi.prefab",
+   "obj": "UIButton - Skip",
+   "cls": "114",
+   "sprite": "D:/unitystudy/project/55/Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Buttons\\HC_Button04_Outline.png",
+   "color": [
+    0.86,
+    0.88,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "file": "View - CheatsUi.prefab",
+   "obj": "UIButton - Skip",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - CheatsUi.prefab",
+   "obj": "UIButton - Skip",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - CheatsUi.prefab",
+   "obj": "View - CheatsUi",
+   "cls": "223",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - CheatsUi.prefab",
+   "obj": "View - CheatsUi",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - CheatsUi.prefab",
+   "obj": "View - CheatsUi",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - CheatsUi.prefab",
+   "obj": "View - CheatsUi",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - CheatsUi.prefab",
+   "obj": "View - CheatsUi",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  }
+ ],
+ "_Content/Prefab/UI/View - CurrentMoney.prefab": [
+  {
+   "file": "View - CurrentMoney.prefab",
+   "obj": "Background",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - CurrentMoney.prefab",
+   "obj": "Background",
+   "cls": "114",
+   "sprite": "D:/unitystudy/project/55/Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\SimpleShapes\\HC_CircleSolid_64.png",
+   "color": [
+    0.2,
+    0.22,
+    0.42,
+    1.0
+   ]
+  },
+  {
+   "file": "View - CurrentMoney.prefab",
+   "obj": "MoneyIcon",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - CurrentMoney.prefab",
+   "obj": "MoneyIcon",
+   "cls": "114",
+   "sprite": "D:/unitystudy/project/55/Assets\\_Content\\2D\\Sprites\\Icon_Reward_Pass_gold.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "file": "View - CurrentMoney.prefab",
+   "obj": "View - CurrentMoney",
+   "cls": "223",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - CurrentMoney.prefab",
+   "obj": "View - CurrentMoney",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - CurrentMoney.prefab",
+   "obj": "View - CurrentMoney",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - CurrentMoney.prefab",
+   "obj": "View - CurrentMoney",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - CurrentMoney.prefab",
+   "obj": "View - CurrentMoney",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - CurrentMoney.prefab",
+   "obj": "Panel",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - CurrentMoney.prefab",
+   "obj": "Panel",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - CurrentMoney.prefab",
+   "obj": "Amount",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - CurrentMoney.prefab",
+   "obj": "Amount",
+   "cls": "114",
+   "sprite": null,
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "text": "3000",
+   "fontSize": "47.7"
+  }
+ ],
+ "_Content/Prefab/UI/View - LevelProgress.prefab": [
+  {
+   "file": "View - LevelProgress.prefab",
+   "obj": "Line",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - LevelProgress.prefab",
+   "obj": "Line",
+   "cls": "114",
+   "sprite": "D:/unitystudy/project/55/Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Buttons\\HC_RoundedOutlineInnerShadow_Black.png",
+   "color": [
+    0.86,
+    0.88,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "file": "View - LevelProgress.prefab",
+   "obj": "View - LevelProgress",
+   "cls": "223",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - LevelProgress.prefab",
+   "obj": "View - LevelProgress",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - LevelProgress.prefab",
+   "obj": "View - LevelProgress",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - LevelProgress.prefab",
+   "obj": "View - LevelProgress",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - LevelProgress.prefab",
+   "obj": "View - LevelProgress",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - LevelProgress.prefab",
+   "obj": "Group",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - LevelProgress.prefab",
+   "obj": "Step (5)",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - LevelProgress.prefab",
+   "obj": "Step (5)",
+   "cls": "114",
+   "sprite": "D:/unitystudy/project/55/Assets\\_Content\\2D\\Sprites\\Icon_ImageIcon_Gift_Purple.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "file": "View - LevelProgress.prefab",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - LevelProgress.prefab",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - LevelProgress.prefab",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - LevelProgress.prefab",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - LevelProgress.prefab",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - LevelProgress.prefab",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - LevelProgress.prefab",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - LevelProgress.prefab",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - LevelProgress.prefab",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - LevelProgress.prefab",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  }
+ ],
+ "_Content/Prefab/UI/View - Loading.prefab": [
+  {
+   "file": "View - Loading.prefab",
+   "obj": "Icon",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - Loading.prefab",
+   "obj": "Icon",
+   "cls": "114",
+   "sprite": "D:/unitystudy/project/55/Assets\\_Content\\2D\\LoadingIcon.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "file": "View - Loading.prefab",
+   "obj": "Label",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - Loading.prefab",
+   "obj": "Label",
+   "cls": "114",
+   "sprite": null,
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "text": "加载中...",
+   "fontSize": "40"
+  },
+  {
+   "file": "View - Loading.prefab",
+   "obj": "View - Loading",
+   "cls": "223",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - Loading.prefab",
+   "obj": "View - Loading",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - Loading.prefab",
+   "obj": "View - Loading",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - Loading.prefab",
+   "obj": "View - Loading",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - Loading.prefab",
+   "obj": "View - Loading",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - Loading.prefab",
+   "obj": "View - Loading",
+   "cls": "114",
+   "sprite": null,
+   "color": [
+    0.09,
+    0.08,
+    0.2,
+    1.0
+   ]
+  },
+  {
+   "file": "View - Loading.prefab",
+   "obj": "Root",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - Loading.prefab",
+   "obj": "Root",
+   "cls": "114",
+   "sprite": "D:/unitystudy/project/55/Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\SimpleShapes\\HC_VerticalGradient.png",
+   "color": [
+    0.11,
+    0.1,
+    0.26,
+    1.0
+   ]
+  },
+  {
+   "file": "View - Loading.prefab",
+   "obj": "LoadingIndicator",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  }
+ ],
+ "_Content/Prefab/UI/View - MovingTutor.prefab": [
+  {
+   "file": "View - MovingTutor.prefab",
+   "obj": "Image",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - MovingTutor.prefab",
+   "obj": "Image",
+   "cls": "114",
+   "sprite": "D:/unitystudy/project/55/Assets\\_Content\\2D\\HC_CircleInnerFade_02.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    0.3
+   ]
+  },
+  {
+   "file": "View - MovingTutor.prefab",
+   "obj": "Image",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - MovingTutor.prefab",
+   "obj": "Image",
+   "cls": "114",
+   "sprite": "D:/unitystudy/project/55/Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Icons&Objects\\Pictoicon_Tap.Png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "file": "View - MovingTutor.prefab",
+   "obj": "Image",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - MovingTutor.prefab",
+   "obj": "Image",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - MovingTutor.prefab",
+   "obj": "Panel",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - MovingTutor.prefab",
+   "obj": "View - MovingTutor",
+   "cls": "223",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - MovingTutor.prefab",
+   "obj": "View - MovingTutor",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - MovingTutor.prefab",
+   "obj": "View - MovingTutor",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - MovingTutor.prefab",
+   "obj": "View - MovingTutor",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - MovingTutor.prefab",
+   "obj": "View - MovingTutor",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - MovingTutor.prefab",
+   "obj": "Slider",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - MovingTutor.prefab",
+   "obj": "Fill",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - MovingTutor.prefab",
+   "obj": "Fill",
+   "cls": "114",
+   "sprite": "D:/unitystudy/project/55/Assets\\_Content\\2D\\HC_CircleStretched_upward.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    0.09
+   ]
+  }
+ ],
+ "_Content/Prefab/UI/View - SettingsButton.prefab": [
+  {
+   "file": "View - SettingsButton.prefab",
+   "obj": "ButtonColor",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - SettingsButton.prefab",
+   "obj": "ButtonColor",
+   "cls": "114",
+   "sprite": "D:/unitystudy/project/55/Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Buttons\\HC_Button04_Outline.png",
+   "color": [
+    0.2,
+    0.22,
+    0.42,
+    1.0
+   ]
+  },
+  {
+   "file": "View - SettingsButton.prefab",
+   "obj": "Root",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - SettingsButton.prefab",
+   "obj": "UIButton - Settings",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - SettingsButton.prefab",
+   "obj": "UIButton - Settings",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - SettingsButton.prefab",
+   "obj": "UIButton - Settings",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - SettingsButton.prefab",
+   "obj": "SettingsIcon",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - SettingsButton.prefab",
+   "obj": "SettingsIcon",
+   "cls": "114",
+   "sprite": "D:/unitystudy/project/55/Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Icons&Objects\\HC_SettingsIcon_Outline.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    0.73
+   ]
+  },
+  {
+   "file": "View - SettingsButton.prefab",
+   "obj": "View - SettingsButton",
+   "cls": "223",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - SettingsButton.prefab",
+   "obj": "View - SettingsButton",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - SettingsButton.prefab",
+   "obj": "View - SettingsButton",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - SettingsButton.prefab",
+   "obj": "View - SettingsButton",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - SettingsButton.prefab",
+   "obj": "View - SettingsButton",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  }
+ ],
+ "_Content/Prefab/UI/View - ShopButton.prefab": [
+  {
+   "file": "View - ShopButton.prefab",
+   "obj": "HasIcon",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - ShopButton.prefab",
+   "obj": "Image",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - ShopButton.prefab",
+   "obj": "Image",
+   "cls": "114",
+   "sprite": "D:/unitystudy/project/55/Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Icons&Objects\\HC_ExclamationMark.tif",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "file": "View - ShopButton.prefab",
+   "obj": "ButtonShop",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - ShopButton.prefab",
+   "obj": "ButtonShop",
+   "cls": "114",
+   "sprite": "D:/unitystudy/project/55/Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Buttons\\HC_Button03_hardshadow.png",
+   "color": [
+    0.56,
+    0.38,
+    0.95,
+    1.0
+   ]
+  },
+  {
+   "file": "View - ShopButton.prefab",
+   "obj": "ButtonShop",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - ShopButton.prefab",
+   "obj": "ButtonShop",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - ShopButton.prefab",
+   "obj": "View - ShopButton",
+   "cls": "223",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - ShopButton.prefab",
+   "obj": "View - ShopButton",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - ShopButton.prefab",
+   "obj": "View - ShopButton",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - ShopButton.prefab",
+   "obj": "View - ShopButton",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - ShopButton.prefab",
+   "obj": "View - ShopButton",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - ShopButton.prefab",
+   "obj": "Icon",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - ShopButton.prefab",
+   "obj": "Icon",
+   "cls": "114",
+   "sprite": "D:/unitystudy/project/55/Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Icons&Objects\\HC_ShopCartIcon.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "file": "View - ShopButton.prefab",
+   "obj": "Icon",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  }
+ ],
+ "_Content/Prefab/UI/View - UICompletedLevel.prefab": [
+  {
+   "file": "View - UICompletedLevel.prefab",
+   "obj": "Background",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - UICompletedLevel.prefab",
+   "obj": "Background",
+   "cls": "114",
+   "sprite": "D:/unitystudy/project/55/Assets\\ThirdParty\\GUI PRO Kit - Simple Casual\\Sprite\\Component\\Frame\\Frame_Custom\\BasicFrame_Oval_63_White.png",
+   "color": [
+    0.0,
+    0.0,
+    0.0,
+    0.55
+   ]
+  },
+  {
+   "file": "View - UICompletedLevel.prefab",
+   "obj": "Crown",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - UICompletedLevel.prefab",
+   "obj": "Crown",
+   "cls": "114",
+   "sprite": "D:/unitystudy/project/55/Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Icons&Objects\\HC_Crown.png",
+   "color": [
+    1.0,
+    0.86,
+    0.42,
+    1.0
+   ]
+  },
+  {
+   "file": "View - UICompletedLevel.prefab",
+   "obj": "Gradient",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - UICompletedLevel.prefab",
+   "obj": "Gradient",
+   "cls": "114",
+   "sprite": "D:/unitystudy/project/55/Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\SimpleShapes\\HC_VerticalGradient.png",
+   "color": [
+    0.26,
+    0.17,
+    0.52,
+    1.0
+   ]
+  },
+  {
+   "file": "View - UICompletedLevel.prefab",
+   "obj": "Rays",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - UICompletedLevel.prefab",
+   "obj": "Rays",
+   "cls": "114",
+   "sprite": "D:/unitystudy/project/55/Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Icons&Objects\\HC_Radial_Shine.png",
+   "color": [
+    1.0,
+    0.86,
+    0.55,
+    0.3
+   ]
+  },
+  {
+   "file": "View - UICompletedLevel.prefab",
+   "obj": "Amount",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - UICompletedLevel.prefab",
+   "obj": "Amount",
+   "cls": "114",
+   "sprite": null,
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "text": "+1",
+   "fontSize": "72"
+  },
+  {
+   "file": "View - UICompletedLevel.prefab",
+   "obj": "KeyIcon",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - UICompletedLevel.prefab",
+   "obj": "KeyIcon",
+   "cls": "114",
+   "sprite": "D:/unitystudy/project/55/Assets\\_Content\\2D\\Sprites\\Icon_Key_Gold.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "file": "View - UICompletedLevel.prefab",
+   "obj": "EarnedKey",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - UICompletedLevel.prefab",
+   "obj": "EarnedKey",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - UICompletedLevel.prefab",
+   "obj": "Label",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - UICompletedLevel.prefab",
+   "obj": "Label",
+   "cls": "114",
+   "sprite": null,
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "text": "星河已跨越",
+   "fontSize": "100"
+  },
+  {
+   "file": "View - UICompletedLevel.prefab",
+   "obj": "ClaimButton",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - UICompletedLevel.prefab",
+   "obj": "ClaimButton",
+   "cls": "114",
+   "sprite": "D:/unitystudy/project/55/Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Buttons\\HC_Button04.png",
+   "color": [
+    1.0,
+    0.8,
+    0.38,
+    1.0
+   ]
+  },
+  {
+   "file": "View - UICompletedLevel.prefab",
+   "obj": "ClaimButton",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - UICompletedLevel.prefab",
+   "obj": "ClaimButton",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - UICompletedLevel.prefab",
+   "obj": "ClaimButton",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - UICompletedLevel.prefab",
+   "obj": "Panel",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - UICompletedLevel.prefab",
+   "obj": "Panel",
+   "cls": "114",
+   "sprite": "D:/unitystudy/project/55/Assets\\ThirdParty\\GUI PRO Kit - Simple Casual\\Sprite\\Component\\Frame\\Frame_Demo_Dark\\BasicFrame_Rectangle02_s_Gray.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "file": "View - UICompletedLevel.prefab",
+   "obj": "Background",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - UICompletedLevel.prefab",
+   "obj": "Background",
+   "cls": "114",
+   "sprite": "D:/unitystudy/project/55/Assets\\ThirdParty\\GUI PRO Kit - Simple Casual\\Sprite\\Component\\Frame\\Frame_Custom\\BasicFrame_Oval_63_White.png",
+   "color": [
+    0.0,
+    0.0,
+    0.0,
+    0.55
+   ]
+  },
+  {
+   "file": "View - UICompletedLevel.prefab",
+   "obj": "Amount",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - UICompletedLevel.prefab",
+   "obj": "Amount",
+   "cls": "114",
+   "sprite": null,
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "text": "'+30",
+   "fontSize": "72"
+  },
+  {
+   "file": "View - UICompletedLevel.prefab",
+   "obj": "Earned",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - UICompletedLevel.prefab",
+   "obj": "Earned",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - UICompletedLevel.prefab",
+   "obj": "View - UICompletedLevel",
+   "cls": "223",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - UICompletedLevel.prefab",
+   "obj": "View - UICompletedLevel",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - UICompletedLevel.prefab",
+   "obj": "View - UICompletedLevel",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - UICompletedLevel.prefab",
+   "obj": "View - UICompletedLevel",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - UICompletedLevel.prefab",
+   "obj": "View - UICompletedLevel",
+   "cls": "114",
+   "sprite": null,
+   "color": [
+    0.2,
+    0.18,
+    0.38,
+    1.0
+   ]
+  },
+  {
+   "file": "View - UICompletedLevel.prefab",
+   "obj": "View - UICompletedLevel",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - UICompletedLevel.prefab",
+   "obj": "Label",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - UICompletedLevel.prefab",
+   "obj": "Label",
+   "cls": "114",
+   "sprite": null,
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "text": "收下",
+   "fontSize": "72"
+  },
+  {
+   "file": "View - UICompletedLevel.prefab",
+   "obj": "Title",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - UICompletedLevel.prefab",
+   "obj": "Title",
+   "cls": "114",
+   "sprite": null,
+   "color": [
+    0.93,
+    0.91,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "file": "View - UICompletedLevel.prefab",
+   "obj": "CoinIcon",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - UICompletedLevel.prefab",
+   "obj": "CoinIcon",
+   "cls": "114",
+   "sprite": "D:/unitystudy/project/55/Assets\\_Content\\2D\\Sprites\\Icon_Reward_Pass_gold.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  }
+ ],
+ "_Content/Prefab/UI/View - UIFailedLevel.prefab": [
+  {
+   "file": "View - UIFailedLevel.prefab",
+   "obj": "Bang",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - UIFailedLevel.prefab",
+   "obj": "Bang",
+   "cls": "114",
+   "sprite": "D:/unitystudy/project/55/Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Icons&Objects\\HC_Explosion_01.png",
+   "color": [
+    0.62,
+    0.54,
+    1.0,
+    0.45
+   ]
+  },
+  {
+   "file": "View - UIFailedLevel.prefab",
+   "obj": "Panel",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - UIFailedLevel.prefab",
+   "obj": "Panel",
+   "cls": "114",
+   "sprite": "D:/unitystudy/project/55/Assets\\ThirdParty\\GUI PRO Kit - Simple Casual\\Sprite\\Component\\Frame\\Frame_Demo_Dark\\BasicFrame_Rectangle02_s_Gray.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "file": "View - UIFailedLevel.prefab",
+   "obj": "View - UIFailedLevel",
+   "cls": "223",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - UIFailedLevel.prefab",
+   "obj": "View - UIFailedLevel",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - UIFailedLevel.prefab",
+   "obj": "View - UIFailedLevel",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - UIFailedLevel.prefab",
+   "obj": "View - UIFailedLevel",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - UIFailedLevel.prefab",
+   "obj": "View - UIFailedLevel",
+   "cls": "114",
+   "sprite": null,
+   "color": [
+    0.28,
+    0.22,
+    0.6,
+    1.0
+   ]
+  },
+  {
+   "file": "View - UIFailedLevel.prefab",
+   "obj": "View - UIFailedLevel",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - UIFailedLevel.prefab",
+   "obj": "Amount",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - UIFailedLevel.prefab",
+   "obj": "Amount",
+   "cls": "114",
+   "sprite": null,
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "text": "'+5",
+   "fontSize": "72"
+  },
+  {
+   "file": "View - UIFailedLevel.prefab",
+   "obj": "Label",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - UIFailedLevel.prefab",
+   "obj": "Label",
+   "cls": "114",
+   "sprite": null,
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "text": "星路中断",
+   "fontSize": "100"
+  },
+  {
+   "file": "View - UIFailedLevel.prefab",
+   "obj": "Smile",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - UIFailedLevel.prefab",
+   "obj": "Smile",
+   "cls": "114",
+   "sprite": "D:/unitystudy/project/55/Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Icons&Objects\\HC_Skull.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "file": "View - UIFailedLevel.prefab",
+   "obj": "CoinIcon",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - UIFailedLevel.prefab",
+   "obj": "CoinIcon",
+   "cls": "114",
+   "sprite": "D:/unitystudy/project/55/Assets\\_Content\\2D\\Sprites\\Icon_Reward_Pass_gold.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "file": "View - UIFailedLevel.prefab",
+   "obj": "Label",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - UIFailedLevel.prefab",
+   "obj": "Label",
+   "cls": "114",
+   "sprite": null,
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "text": "再试一次",
+   "fontSize": "72"
+  },
+  {
+   "file": "View - UIFailedLevel.prefab",
+   "obj": "Title",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - UIFailedLevel.prefab",
+   "obj": "Title",
+   "cls": "114",
+   "sprite": null,
+   "color": [
+    0.95,
+    0.55,
+    0.62,
+    1.0
+   ]
+  },
+  {
+   "file": "View - UIFailedLevel.prefab",
+   "obj": "RestartButton",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - UIFailedLevel.prefab",
+   "obj": "RestartButton",
+   "cls": "114",
+   "sprite": "D:/unitystudy/project/55/Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Buttons\\HC_Button04.png",
+   "color": [
+    0.42,
+    0.36,
+    0.86,
+    1.0
+   ]
+  },
+  {
+   "file": "View - UIFailedLevel.prefab",
+   "obj": "RestartButton",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - UIFailedLevel.prefab",
+   "obj": "RestartButton",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - UIFailedLevel.prefab",
+   "obj": "RestartButton",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - UIFailedLevel.prefab",
+   "obj": "Earned",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - UIFailedLevel.prefab",
+   "obj": "Earned",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - UIFailedLevel.prefab",
+   "obj": "Background",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - UIFailedLevel.prefab",
+   "obj": "Background",
+   "cls": "114",
+   "sprite": "D:/unitystudy/project/55/Assets\\ThirdParty\\GUI PRO Kit - Simple Casual\\Sprite\\Component\\Frame\\Frame_Custom\\BasicFrame_Oval_63_White.png",
+   "color": [
+    0.0,
+    0.0,
+    0.0,
+    0.55
+   ]
+  },
+  {
+   "file": "View - UIFailedLevel.prefab",
+   "obj": "Gradient",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - UIFailedLevel.prefab",
+   "obj": "Gradient",
+   "cls": "114",
+   "sprite": "D:/unitystudy/project/55/Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\SimpleShapes\\HC_VerticalGradient.png",
+   "color": [
+    0.42,
+    0.26,
+    0.72,
+    1.0
+   ]
+  }
+ ],
+ "_Content/Prefab/UI/View - UIShop.prefab": [
+  {
+   "file": "View - UIShop.prefab",
+   "obj": "Button - ExitButton",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - UIShop.prefab",
+   "obj": "Button - ExitButton",
+   "cls": "114",
+   "sprite": "D:/unitystudy/project/55/Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\SimpleShapes\\HC_Superellipse.png",
+   "color": [
+    0.62,
+    0.42,
+    0.95,
+    1.0
+   ]
+  },
+  {
+   "file": "View - UIShop.prefab",
+   "obj": "Button - ExitButton",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - UIShop.prefab",
+   "obj": "Button - ExitButton",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - UIShop.prefab",
+   "obj": "Label",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - UIShop.prefab",
+   "obj": "Label",
+   "cls": "114",
+   "sprite": null,
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "text": "星铺",
+   "fontSize": "60"
+  },
+  {
+   "file": "View - UIShop.prefab",
+   "obj": "Icon",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - UIShop.prefab",
+   "obj": "Icon",
+   "cls": "114",
+   "sprite": "D:/unitystudy/project/55/Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Icons&Objects\\HC_FatCross.png",
+   "color": [
+    1.0,
+    0.95,
+    0.94,
+    1.0
+   ]
+  },
+  {
+   "file": "View - UIShop.prefab",
+   "obj": "BackgroundAndLable",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - UIShop.prefab",
+   "obj": "BackgroundAndLable",
+   "cls": "114",
+   "sprite": "D:/unitystudy/project/55/Assets\\GUI PRO Kit - Simple Casual\\Sprite\\Component\\Frame\\Frame_Demo_Light\\ListFrame07.png",
+   "color": [
+    0.72,
+    0.6,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "file": "View - UIShop.prefab",
+   "obj": "View - UIShop",
+   "cls": "223",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - UIShop.prefab",
+   "obj": "View - UIShop",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - UIShop.prefab",
+   "obj": "View - UIShop",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - UIShop.prefab",
+   "obj": "View - UIShop",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - UIShop.prefab",
+   "obj": "View - UIShop",
+   "cls": "114",
+   "sprite": null,
+   "color": [
+    0.86,
+    0.88,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "file": "View - UIShop.prefab",
+   "obj": "View - UIShop",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - UIShop.prefab",
+   "obj": "Panel",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - UIShop.prefab",
+   "obj": "Title",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - UIShop.prefab",
+   "obj": "Title",
+   "cls": "114",
+   "sprite": "D:/unitystudy/project/55/Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Buttons\\HC_Button03_hardshadow.png",
+   "color": [
+    1.0,
+    0.76,
+    0.34,
+    1.0
+   ]
+  },
+  {
+   "file": "View - UIShop.prefab",
+   "obj": "SkinsPanel",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - UIShop.prefab",
+   "obj": "SkinsPanel",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - UIShop.prefab",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - UIShop.prefab",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - UIShop.prefab",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - UIShop.prefab",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - UIShop.prefab",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "View - UIShop.prefab",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  }
+ ],
+ "_Content/Prefab/UI/LevelProgress/Step.prefab": [
+  {
+   "file": "Step.prefab",
+   "obj": "Label",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Step.prefab",
+   "obj": "Label",
+   "cls": "114",
+   "sprite": null,
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "text": "1",
+   "fontSize": "50"
+  },
+  {
+   "file": "Step.prefab",
+   "obj": "Step",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Step.prefab",
+   "obj": "Step",
+   "cls": "114",
+   "sprite": "D:/unitystudy/project/55/Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Buttons\\HC_RoundedShadow_Outline.png",
+   "color": [
+    0.66,
+    0.78,
+    1.0,
+    1.0
+   ]
+  }
+ ],
+ "_Content/Prefab/UI/SkinShop/Skin.prefab": [
+  {
+   "file": "Skin.prefab",
+   "obj": "Skin",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Skin.prefab",
+   "obj": "Skin",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Skin.prefab",
+   "obj": "SkinIcon",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Skin.prefab",
+   "obj": "SkinIcon",
+   "cls": "114",
+   "sprite": "D:/unitystudy/project/55/Assets\\_Content\\2D\\Icons\\Hat_DEFAULT.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "file": "Skin.prefab",
+   "obj": "Button - BuySkin",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Skin.prefab",
+   "obj": "Button - BuySkin",
+   "cls": "114",
+   "sprite": "D:/unitystudy/project/55/Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Buttons\\HC_Button04.png",
+   "color": [
+    1.0,
+    0.78,
+    0.36,
+    1.0
+   ]
+  },
+  {
+   "file": "Skin.prefab",
+   "obj": "Button - BuySkin",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Skin.prefab",
+   "obj": "Button - BuySkin",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Skin.prefab",
+   "obj": "Button - BuySkin",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Skin.prefab",
+   "obj": "Button - BuySkin",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Skin.prefab",
+   "obj": "Amount",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Skin.prefab",
+   "obj": "Amount",
+   "cls": "114",
+   "sprite": null,
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "text": "'500",
+   "fontSize": "50"
+  },
+  {
+   "file": "Skin.prefab",
+   "obj": "CoinIcon",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Skin.prefab",
+   "obj": "CoinIcon",
+   "cls": "114",
+   "sprite": "D:/unitystudy/project/55/Assets\\_Content\\2D\\Sprites\\Icon_ImageIcon_Glod01_s.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "file": "Skin.prefab",
+   "obj": "ChooseButton",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Skin.prefab",
+   "obj": "ChooseButton",
+   "cls": "114",
+   "sprite": null,
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    0.01
+   ]
+  },
+  {
+   "file": "Skin.prefab",
+   "obj": "ChooseButton",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Skin.prefab",
+   "obj": "ChooseButton",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Skin.prefab",
+   "obj": "Background",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Skin.prefab",
+   "obj": "Background",
+   "cls": "114",
+   "sprite": "D:/unitystudy/project/55/Assets\\_Content\\2D\\HC_CircleInnerFade_02.png",
+   "color": [
+    0.55,
+    0.38,
+    0.95,
+    1.0
+   ]
+  }
+ ],
+ "_Content/Prefab/UI/SkinUi/SkinUi.prefab": [
+  {
+   "file": "SkinUi.prefab",
+   "obj": "Image",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "SkinUi.prefab",
+   "obj": "Image",
+   "cls": "114",
+   "sprite": "D:/unitystudy/project/55/Assets\\GUI PRO Kit - Simple Casual\\Sprite\\Component\\Icon_ItemIcons_(x2)\\ItemIcons_256\\itemicon_coin_gold_dollar.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "file": "SkinUi.prefab",
+   "obj": "Button - BuySkin",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "SkinUi.prefab",
+   "obj": "Button - BuySkin",
+   "cls": "114",
+   "sprite": "D:/unitystudy/project/55/Assets\\GUI PRO Kit - Simple Casual\\Sprite\\Component\\Button\\Button_Custom\\Btn_Rectangle03_White1.png",
+   "color": [
+    1.0,
+    0.89,
+    0.28,
+    1.0
+   ]
+  },
+  {
+   "file": "SkinUi.prefab",
+   "obj": "Button - BuySkin",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "SkinUi.prefab",
+   "obj": "Button - BuySkin",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "SkinUi.prefab",
+   "obj": "Button - BuySkin",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "SkinUi.prefab",
+   "obj": "Button - BuySkin",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "SkinUi.prefab",
+   "obj": "Text (TMP)",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "SkinUi.prefab",
+   "obj": "Text (TMP)",
+   "cls": "114",
+   "sprite": null,
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "text": "'500",
+   "fontSize": "52.45"
+  },
+  {
+   "file": "SkinUi.prefab",
+   "obj": "BorderChose",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "SkinUi.prefab",
+   "obj": "BorderChose",
+   "cls": "114",
+   "sprite": "D:/unitystudy/project/55/Assets\\GUI PRO Kit - Simple Casual\\Sprite\\Component\\Frame\\Frame_Demo_Light\\CardFrame02,03_Focus.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "file": "SkinUi.prefab",
+   "obj": "Icon",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "SkinUi.prefab",
+   "obj": "Icon",
+   "cls": "114",
+   "sprite": "D:/unitystudy/project/55/Assets\\GUI PRO Kit - Casual Game\\ResourcesData\\Sprite\\Demo\\Demo_Character\\Character_Sample05_m.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "file": "SkinUi.prefab",
+   "obj": "SkinUi",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "SkinUi.prefab",
+   "obj": "SkinUi",
+   "cls": "114",
+   "sprite": "D:/unitystudy/project/55/Assets\\GUI PRO Kit - Simple Casual\\Sprite\\Component\\Frame\\Frame_Demo_Light\\TableFrame04_1.png",
+   "color": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "file": "SkinUi.prefab",
+   "obj": "SkinUi",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "SkinUi.prefab",
+   "obj": "ChooseButton",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "SkinUi.prefab",
+   "obj": "ChooseButton",
+   "cls": "114",
+   "sprite": null,
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    0.01
+   ]
+  },
+  {
+   "file": "SkinUi.prefab",
+   "obj": "ChooseButton",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "SkinUi.prefab",
+   "obj": "ChooseButton",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  }
+ ],
+ "AdSDK/Resources/AdConfirm.prefab": [
+  {
+   "file": "AdConfirm.prefab",
+   "obj": "icon",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "AdConfirm.prefab",
+   "obj": "icon",
+   "cls": "114",
+   "sprite": "D:/unitystudy/project/55/Assets\\AdSDK\\Resources\\vd (2).png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "file": "AdConfirm.prefab",
+   "obj": "panel",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "AdConfirm.prefab",
+   "obj": "panel",
+   "cls": "114",
+   "sprite": "D:/unitystudy/project/55/Assets\\AdSDK\\Resources\\侧边栏底板.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "file": "AdConfirm.prefab",
+   "obj": "AdConfirm",
+   "cls": "223",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "AdConfirm.prefab",
+   "obj": "AdConfirm",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "AdConfirm.prefab",
+   "obj": "AdConfirm",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "AdConfirm.prefab",
+   "obj": "AdConfirm",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "AdConfirm.prefab",
+   "obj": "Text",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "AdConfirm.prefab",
+   "obj": "Text",
+   "cls": "114",
+   "sprite": null,
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "file": "AdConfirm.prefab",
+   "obj": "tips (1)",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "AdConfirm.prefab",
+   "obj": "tips (1)",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "AdConfirm.prefab",
+   "obj": "bg",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "AdConfirm.prefab",
+   "obj": "bg",
+   "cls": "114",
+   "sprite": null,
+   "color": [
+    0.0,
+    0.0,
+    0.0,
+    0.71
+   ]
+  },
+  {
+   "file": "AdConfirm.prefab",
+   "obj": "Image",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "AdConfirm.prefab",
+   "obj": "Image",
+   "cls": "114",
+   "sprite": "D:/unitystudy/project/55/Assets\\AdSDK\\Resources\\ui_coin.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "file": "AdConfirm.prefab",
+   "obj": "btn_confirm",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "AdConfirm.prefab",
+   "obj": "btn_confirm",
+   "cls": "114",
+   "sprite": "D:/unitystudy/project/55/Assets\\AdSDK\\Resources\\按钮.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "file": "AdConfirm.prefab",
+   "obj": "btn_confirm",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "AdConfirm.prefab",
+   "obj": "btn_close",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "AdConfirm.prefab",
+   "obj": "btn_close",
+   "cls": "114",
+   "sprite": "D:/unitystudy/project/55/Assets\\AdSDK\\Resources\\领取按钮.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "file": "AdConfirm.prefab",
+   "obj": "btn_close",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "AdConfirm.prefab",
+   "obj": "Text",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "AdConfirm.prefab",
+   "obj": "Text",
+   "cls": "114",
+   "sprite": null,
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "file": "AdConfirm.prefab",
+   "obj": "value",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "AdConfirm.prefab",
+   "obj": "value",
+   "cls": "114",
+   "sprite": null,
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "file": "AdConfirm.prefab",
+   "obj": "value",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "AdConfirm.prefab",
+   "obj": "tips",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "AdConfirm.prefab",
+   "obj": "tips",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  }
+ ],
+ "AdSDK/Resources/AdError.prefab": [
+  {
+   "file": "AdError.prefab",
+   "obj": "AdError",
+   "cls": "223",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "AdError.prefab",
+   "obj": "AdError",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "AdError.prefab",
+   "obj": "AdError",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "AdError.prefab",
+   "obj": "tips",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "AdError.prefab",
+   "obj": "tips",
+   "cls": "114",
+   "sprite": "c699fe8ac34b59442b0384c4c5f83d02",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "file": "AdError.prefab",
+   "obj": "bg",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "AdError.prefab",
+   "obj": "bg",
+   "cls": "114",
+   "sprite": null,
+   "color": [
+    0.0,
+    0.0,
+    0.0,
+    0.56
+   ]
+  }
+ ],
+ "AdSDK/Resources/AdSliderBar.prefab": [
+  {
+   "file": "AdSliderBar.prefab",
+   "obj": "Text",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "AdSliderBar.prefab",
+   "obj": "Text",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "AdSliderBar.prefab",
+   "obj": "btn_go",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "AdSliderBar.prefab",
+   "obj": "btn_go",
+   "cls": "114",
+   "sprite": "D:/unitystudy/project/55/Assets\\AdSDK\\Resources\\ui_upgrades_frame.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "file": "AdSliderBar.prefab",
+   "obj": "btn_go",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "AdSliderBar.prefab",
+   "obj": "bg",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "AdSliderBar.prefab",
+   "obj": "bg",
+   "cls": "114",
+   "sprite": "aadc1f98d166131478df4d3ec9823be3",
+   "color": [
+    0.0,
+    0.0,
+    0.0,
+    0.71
+   ]
+  },
+  {
+   "file": "AdSliderBar.prefab",
+   "obj": "coin",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "AdSliderBar.prefab",
+   "obj": "coin",
+   "cls": "114",
+   "sprite": "D:/unitystudy/project/55/Assets\\AdSDK\\Resources\\ui_coin.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "file": "AdSliderBar.prefab",
+   "obj": "logo",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "AdSliderBar.prefab",
+   "obj": "logo",
+   "cls": "114",
+   "sprite": "787ac769f80b4984fba2cf51034ea4d6",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "file": "AdSliderBar.prefab",
+   "obj": "Text",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "AdSliderBar.prefab",
+   "obj": "Text",
+   "cls": "114",
+   "sprite": null,
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "file": "AdSliderBar.prefab",
+   "obj": "Text",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "AdSliderBar.prefab",
+   "obj": "btn_close",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "AdSliderBar.prefab",
+   "obj": "btn_close",
+   "cls": "114",
+   "sprite": "D:/unitystudy/project/55/Assets\\AdSDK\\Resources\\×.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "file": "AdSliderBar.prefab",
+   "obj": "btn_close",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "AdSliderBar.prefab",
+   "obj": "panel",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "AdSliderBar.prefab",
+   "obj": "panel",
+   "cls": "114",
+   "sprite": "c14664f6c0903fc4ca3eb0c387f713c8",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "file": "AdSliderBar.prefab",
+   "obj": "Name",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "AdSliderBar.prefab",
+   "obj": "Name",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "AdSliderBar.prefab",
+   "obj": "AdSliderBar",
+   "cls": "223",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "AdSliderBar.prefab",
+   "obj": "AdSliderBar",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "AdSliderBar.prefab",
+   "obj": "AdSliderBar",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "AdSliderBar.prefab",
+   "obj": "AdSliderBar",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "AdSliderBar.prefab",
+   "obj": "awardPanel",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  }
+ ],
+ "AdSDK/Resources/AdSliderBar_Hor.prefab": [
+  {
+   "file": "AdSliderBar_Hor.prefab",
+   "obj": "Text",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "AdSliderBar_Hor.prefab",
+   "obj": "Text",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "AdSliderBar_Hor.prefab",
+   "obj": "btn_go",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "AdSliderBar_Hor.prefab",
+   "obj": "btn_go",
+   "cls": "114",
+   "sprite": "1a2d0b00bc71e7b4b9e66bbe77d82190",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "file": "AdSliderBar_Hor.prefab",
+   "obj": "btn_go",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "AdSliderBar_Hor.prefab",
+   "obj": "bg",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "AdSliderBar_Hor.prefab",
+   "obj": "bg",
+   "cls": "114",
+   "sprite": "aadc1f98d166131478df4d3ec9823be3",
+   "color": [
+    0.0,
+    0.0,
+    0.0,
+    0.71
+   ]
+  },
+  {
+   "file": "AdSliderBar_Hor.prefab",
+   "obj": "coin",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "AdSliderBar_Hor.prefab",
+   "obj": "coin",
+   "cls": "114",
+   "sprite": "e2972328699615d44a7322f3ccd5103c",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "file": "AdSliderBar_Hor.prefab",
+   "obj": "logo",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "AdSliderBar_Hor.prefab",
+   "obj": "logo",
+   "cls": "114",
+   "sprite": "c87079f5e0aabcf4e9e35b122ba1c366",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "file": "AdSliderBar_Hor.prefab",
+   "obj": "Text",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "AdSliderBar_Hor.prefab",
+   "obj": "Text",
+   "cls": "114",
+   "sprite": null,
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "file": "AdSliderBar_Hor.prefab",
+   "obj": "btn_close",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "AdSliderBar_Hor.prefab",
+   "obj": "btn_close",
+   "cls": "114",
+   "sprite": "cd0eccb2c35c6aa49a380b73271f6d6f",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "file": "AdSliderBar_Hor.prefab",
+   "obj": "btn_close",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "AdSliderBar_Hor.prefab",
+   "obj": "panel",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "AdSliderBar_Hor.prefab",
+   "obj": "panel",
+   "cls": "114",
+   "sprite": "3f81569ad303d4348882b0b780246b13",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "file": "AdSliderBar_Hor.prefab",
+   "obj": "Name",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "AdSliderBar_Hor.prefab",
+   "obj": "Name",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "AdSliderBar_Hor.prefab",
+   "obj": "AdSliderBar_Hor",
+   "cls": "223",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "AdSliderBar_Hor.prefab",
+   "obj": "AdSliderBar_Hor",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "AdSliderBar_Hor.prefab",
+   "obj": "AdSliderBar_Hor",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "AdSliderBar_Hor.prefab",
+   "obj": "AdSliderBar_Hor",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "AdSliderBar_Hor.prefab",
+   "obj": "awardPanel",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  }
+ ],
+ "AdSDK/Resources/cebianPanel.prefab": [
+  {
+   "file": "cebianPanel.prefab",
+   "obj": "cebianPanel",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "cebianPanel.prefab",
+   "obj": "cebianPanel",
+   "cls": "114",
+   "sprite": null,
+   "color": [
+    0.0,
+    0.0,
+    0.0,
+    0.76
+   ]
+  },
+  {
+   "file": "cebianPanel.prefab",
+   "obj": "cebianPanel",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "cebianPanel.prefab",
+   "obj": "go",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "cebianPanel.prefab",
+   "obj": "go",
+   "cls": "114",
+   "sprite": "D:/unitystudy/project/55/Assets\\AdSDK\\Resources\\按钮.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "file": "cebianPanel.prefab",
+   "obj": "go",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "cebianPanel.prefab",
+   "obj": "close",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "cebianPanel.prefab",
+   "obj": "close",
+   "cls": "114",
+   "sprite": "D:/unitystudy/project/55/Assets\\AdSDK\\Resources\\close (2).png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "file": "cebianPanel.prefab",
+   "obj": "close",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "cebianPanel.prefab",
+   "obj": "Text (Legacy)",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "cebianPanel.prefab",
+   "obj": "Text (Legacy)",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "cebianPanel.prefab",
+   "obj": "Image",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "cebianPanel.prefab",
+   "obj": "Image",
+   "cls": "114",
+   "sprite": "D:/unitystudy/project/55/Assets\\AdSDK\\Resources\\ima1.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "file": "cebianPanel.prefab",
+   "obj": "box",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "cebianPanel.prefab",
+   "obj": "box",
+   "cls": "114",
+   "sprite": "D:/unitystudy/project/55/Assets\\AdSDK\\Resources\\侧边栏底板.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "file": "cebianPanel.prefab",
+   "obj": "Text (Legacy)",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "cebianPanel.prefab",
+   "obj": "Text (Legacy)",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "cebianPanel.prefab",
+   "obj": "Image",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "cebianPanel.prefab",
+   "obj": "Image",
+   "cls": "114",
+   "sprite": "D:/unitystudy/project/55/Assets\\AdSDK\\Resources\\ima2.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "file": "cebianPanel.prefab",
+   "obj": "Text (Legacy)",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "cebianPanel.prefab",
+   "obj": "Text (Legacy)",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "cebianPanel.prefab",
+   "obj": "Text (Legacy) (1)",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "cebianPanel.prefab",
+   "obj": "Text (Legacy) (1)",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "cebianPanel.prefab",
+   "obj": "cebianPanel",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  }
+ ],
+ "_Content/Scenes/BasicCharacterScene.unity": [
+  {
+   "file": "BasicCharacterScene.unity",
+   "obj": "cm",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "BasicCharacterScene.unity",
+   "obj": "cm",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "BasicCharacterScene.unity",
+   "obj": "cm",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "BasicCharacterScene.unity",
+   "obj": "cm",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "BasicCharacterScene.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "BasicCharacterScene.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "BasicCharacterScene.unity",
+   "obj": "Left Hand",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "BasicCharacterScene.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "BasicCharacterScene.unity",
+   "obj": "EventSystem",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "BasicCharacterScene.unity",
+   "obj": "EventSystem",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "BasicCharacterScene.unity",
+   "obj": "Left Hand",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "BasicCharacterScene.unity",
+   "obj": "Dummy Behaviours",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "BasicCharacterScene.unity",
+   "obj": "Dummy Behaviours",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "BasicCharacterScene.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "BasicCharacterScene.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "BasicCharacterScene.unity",
+   "obj": "Drag",
+   "cls": "114",
+   "sprite": "D:/unitystudy/project/55/Assets\\Doozy\\Examples\\Textures\\Shapes\\SquareFull@48px.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "file": "BasicCharacterScene.unity",
+   "obj": "Drag",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "BasicCharacterScene.unity",
+   "obj": "Directional Light",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "BasicCharacterScene.unity",
+   "obj": "Right Hand",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "BasicCharacterScene.unity",
+   "obj": "CharCamera",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "BasicCharacterScene.unity",
+   "obj": "Main Camera",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "BasicCharacterScene.unity",
+   "obj": "Main Camera",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "BasicCharacterScene.unity",
+   "obj": "Dummy Behaviours",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "BasicCharacterScene.unity",
+   "obj": "Dummy Behaviours",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "BasicCharacterScene.unity",
+   "obj": "Dummy PuppetMaster",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "BasicCharacterScene.unity",
+   "obj": "UI",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "BasicCharacterScene.unity",
+   "obj": "UI",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "BasicCharacterScene.unity",
+   "obj": "UI",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "BasicCharacterScene.unity",
+   "obj": "UI",
+   "cls": "223",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "BasicCharacterScene.unity",
+   "obj": "Dummy PuppetMaster",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "BasicCharacterScene.unity",
+   "obj": "Point",
+   "cls": "114",
+   "sprite": "D:/unitystudy/project/55/Assets\\Doozy\\Examples\\Textures\\Shapes\\CircleFull@48px.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "file": "BasicCharacterScene.unity",
+   "obj": "Point",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "BasicCharacterScene.unity",
+   "obj": "View - PlayersInput",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "BasicCharacterScene.unity",
+   "obj": "View - PlayersInput",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "BasicCharacterScene.unity",
+   "obj": "View - PlayersInput",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "BasicCharacterScene.unity",
+   "obj": "View - PlayersInput",
+   "cls": "223",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "BasicCharacterScene.unity",
+   "obj": "View - PlayersInput",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "BasicCharacterScene.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "BasicCharacterScene.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "BasicCharacterScene.unity",
+   "obj": "PuppetCamera",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "BasicCharacterScene.unity",
+   "obj": "SoundManager",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "BasicCharacterScene.unity",
+   "obj": "Right Hand",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "BasicCharacterScene.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "BasicCharacterScene.unity",
+   "obj": "GrabbingPoint",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "BasicCharacterScene.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "BasicCharacterScene.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "BasicCharacterScene.unity",
+   "obj": "GrabbingPoint",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  }
+ ],
+ "_Content/Scenes/icons.unity": [
+  {
+   "file": "icons.unity",
+   "obj": "SkinIconCam",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "icons.unity",
+   "obj": "Directional Light",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "icons.unity",
+   "obj": "Main Camera",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "icons.unity",
+   "obj": "Main Camera",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "icons.unity",
+   "obj": "Directional Light (1)",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "icons.unity",
+   "obj": "cm",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "icons.unity",
+   "obj": "cm",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "icons.unity",
+   "obj": "cm",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "icons.unity",
+   "obj": "GameIconCam",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "icons.unity",
+   "obj": "cm",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "icons.unity",
+   "obj": "cm",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "icons.unity",
+   "obj": "cm",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  }
+ ],
+ "_Content/Scenes/MainScene.unity": [
+  {
+   "file": "MainScene.unity",
+   "obj": "cm",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "MainScene.unity",
+   "obj": "cm",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "MainScene.unity",
+   "obj": "EventSystem",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "MainScene.unity",
+   "obj": "EventSystem",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "MainScene.unity",
+   "obj": "SoundManager",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "MainScene.unity",
+   "obj": "Drag",
+   "cls": "114",
+   "sprite": "D:/unitystudy/project/55/Assets\\Doozy\\Examples\\Textures\\Shapes\\SquareFull@48px.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "file": "MainScene.unity",
+   "obj": "Drag",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "MainScene.unity",
+   "obj": "Directional Light",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "MainScene.unity",
+   "obj": "cebianBtn",
+   "cls": "114",
+   "sprite": "D:/unitystudy/project/55/Assets\\AdSDK\\Resources\\修改侧边栏按钮图标6.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "file": "MainScene.unity",
+   "obj": "cebianBtn",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "MainScene.unity",
+   "obj": "cebianBtn",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "MainScene.unity",
+   "obj": "Main Camera",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "MainScene.unity",
+   "obj": "Main Camera",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "MainScene.unity",
+   "obj": "jiliBtn",
+   "cls": "114",
+   "sprite": "D:/unitystudy/project/55/Assets\\AdSDK\\Resources\\修改侧边栏按钮图标 (1).png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "file": "MainScene.unity",
+   "obj": "jiliBtn",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "MainScene.unity",
+   "obj": "jiliBtn",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "MainScene.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "MainScene.unity",
+   "obj": "UI",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "MainScene.unity",
+   "obj": "UI",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "MainScene.unity",
+   "obj": "UI",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "MainScene.unity",
+   "obj": "UI",
+   "cls": "223",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "MainScene.unity",
+   "obj": "ShopCamera",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "MainScene.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "MainScene.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "MainScene.unity",
+   "obj": "Point",
+   "cls": "114",
+   "sprite": "D:/unitystudy/project/55/Assets\\Doozy\\Examples\\Textures\\Shapes\\CircleFull@48px.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "file": "MainScene.unity",
+   "obj": "Point",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "MainScene.unity",
+   "obj": "View - PlayersInput",
+   "cls": "222",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "MainScene.unity",
+   "obj": "View - PlayersInput",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "MainScene.unity",
+   "obj": "View - PlayersInput",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "MainScene.unity",
+   "obj": "View - PlayersInput",
+   "cls": "223",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "MainScene.unity",
+   "obj": "View - PlayersInput",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "MainScene.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "MainScene.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "MainScene.unity",
+   "obj": "cm",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "MainScene.unity",
+   "obj": "cm",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "MainScene.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "MainScene.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "MainScene.unity",
+   "obj": "AdManager",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "MainScene.unity",
+   "obj": "PuppetCamera",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "MainScene.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "MainScene.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "MainScene.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "MainScene.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "MainScene.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "MainScene.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  }
+ ],
+ "_Content/Scenes/Levels/Level_0001.unity": [
+  {
+   "file": "Level_0001.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0001.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0001.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0001.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0001.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0001.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0001.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  }
+ ],
+ "_Content/Scenes/Levels/Level_0002.unity": [
+  {
+   "file": "Level_0002.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0002.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0002.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0002.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0002.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0002.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0002.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0002.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0002.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0002.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  }
+ ],
+ "_Content/Scenes/Levels/Level_0003.unity": [
+  {
+   "file": "Level_0003.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0003.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0003.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0003.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0003.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0003.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0003.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0003.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0003.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0003.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0003.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0003.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0003.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0003.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0003.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  }
+ ],
+ "_Content/Scenes/Levels/Level_0004.unity": [
+  {
+   "file": "Level_0004.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0004.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0004.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0004.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0004.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0004.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0004.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0004.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0004.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0004.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0004.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0004.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0004.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0004.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0004.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0004.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  }
+ ],
+ "_Content/Scenes/Levels/Level_0005.unity": [
+  {
+   "file": "Level_0005.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0005.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0005.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0005.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0005.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0005.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0005.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0005.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0005.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0005.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0005.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0005.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0005.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0005.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0005.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0005.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0005.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  }
+ ],
+ "_Content/Scenes/Levels/Level_0006.unity": [
+  {
+   "file": "Level_0006.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0006.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0006.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0006.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0006.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0006.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0006.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0006.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0006.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0006.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0006.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0006.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0006.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0006.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0006.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0006.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0006.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  }
+ ],
+ "_Content/Scenes/Levels/Level_0007.unity": [
+  {
+   "file": "Level_0007.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0007.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0007.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0007.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0007.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0007.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0007.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0007.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0007.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0007.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0007.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0007.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0007.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0007.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0007.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  }
+ ],
+ "_Content/Scenes/Levels/Level_0008.unity": [
+  {
+   "file": "Level_0008.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0008.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0008.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0008.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0008.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0008.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0008.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0008.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0008.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0008.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0008.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0008.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0008.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0008.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0008.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0008.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0008.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0008.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0008.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  }
+ ],
+ "_Content/Scenes/Levels/Level_0009.unity": [
+  {
+   "file": "Level_0009.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0009.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0009.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0009.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0009.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0009.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0009.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0009.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0009.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0009.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0009.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0009.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0009.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0009.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0009.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0009.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0009.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0009.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0009.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  }
+ ],
+ "_Content/Scenes/Levels/Level_0010.unity": [
+  {
+   "file": "Level_0010.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0010.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0010.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0010.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0010.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0010.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0010.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0010.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0010.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0010.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0010.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0010.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0010.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0010.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0010.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0010.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0010.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0010.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0010.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0010.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0010.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0010.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0010.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0010.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  }
+ ],
+ "_Content/Scenes/Levels/Level_0011.unity": [
+  {
+   "file": "Level_0011.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0011.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0011.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0011.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0011.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0011.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0011.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0011.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0011.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0011.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0011.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0011.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0011.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0011.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0011.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0011.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0011.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0011.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0011.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0011.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0011.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  }
+ ],
+ "_Content/Scenes/Levels/Level_0012.unity": [
+  {
+   "file": "Level_0012.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0012.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0012.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0012.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0012.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0012.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0012.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0012.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0012.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0012.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0012.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0012.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0012.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0012.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0012.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0012.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0012.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  }
+ ],
+ "_Content/Scenes/Levels/Level_0013.unity": [
+  {
+   "file": "Level_0013.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0013.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0013.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0013.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0013.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0013.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0013.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0013.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0013.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0013.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0013.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0013.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0013.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0013.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0013.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0013.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0013.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0013.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0013.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0013.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0013.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0013.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0013.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0013.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0013.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0013.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  }
+ ],
+ "_Content/Scenes/Levels/Level_0014.unity": [
+  {
+   "file": "Level_0014.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0014.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0014.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0014.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0014.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0014.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0014.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0014.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0014.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0014.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0014.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0014.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0014.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0014.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0014.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0014.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0014.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0014.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0014.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0014.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0014.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0014.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  }
+ ],
+ "_Content/Scenes/Levels/Level_0015.unity": [
+  {
+   "file": "Level_0015.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0015.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0015.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0015.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0015.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0015.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0015.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0015.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0015.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0015.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0015.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0015.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0015.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_0015.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  }
+ ],
+ "_Content/Scenes/Levels/trashbin/Level_001.unity": [
+  {
+   "file": "Level_001.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_001.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_001.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_001.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_001.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_001.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_001.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_001.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_001.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_001.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_001.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_001.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_001.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_001.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_001.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  }
+ ],
+ "_Content/Scenes/Levels/trashbin/Level_002.unity": [
+  {
+   "file": "Level_002.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_002.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_002.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_002.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_002.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_002.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_002.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_002.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  },
+  {
+   "file": "Level_002.unity",
+   "obj": "?",
+   "cls": "114",
+   "sprite": null,
+   "color": null
+  }
+ ]
+}
