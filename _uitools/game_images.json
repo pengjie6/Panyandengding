@@ -1,0 +1,608 @@
+[
+ {
+  "path": "AdSDK/Resources/close (2).png",
+  "guid": "a33bf245a4cd2654d932fe8207620e3b",
+  "size": "42x43",
+  "refs": [
+   "AdSDK/Resources/cebianPanel.prefab"
+  ]
+ },
+ {
+  "path": "AdSDK/Resources/ima1.png",
+  "guid": "b68d8ad9a706b6e428ba05efb1f4e856",
+  "size": "330x118",
+  "refs": [
+   "AdSDK/Resources/cebianPanel.prefab"
+  ]
+ },
+ {
+  "path": "AdSDK/Resources/ima2.png",
+  "guid": "31aeabf6d581673449719fbaaf60daae",
+  "size": "336x118",
+  "refs": [
+   "AdSDK/Resources/cebianPanel.prefab"
+  ]
+ },
+ {
+  "path": "AdSDK/Resources/ui_coin.png",
+  "guid": "9cd630039ac498b43bec5aa061009136",
+  "size": "128x128",
+  "refs": [
+   "AdSDK/Resources/AdConfirm.prefab",
+   "AdSDK/Resources/AdSliderBar.prefab"
+  ]
+ },
+ {
+  "path": "AdSDK/Resources/ui_upgrades_frame.png",
+  "guid": "a93bd9001c13b4a42b5abadb9bfb688c",
+  "size": "512x512",
+  "refs": [
+   "AdSDK/Resources/AdSliderBar.prefab"
+  ]
+ },
+ {
+  "path": "AdSDK/Resources/vd (2).png",
+  "guid": "577de7411925ce647b687ec305efcc8a",
+  "size": "40x31",
+  "refs": [
+   "AdSDK/Resources/AdConfirm.prefab"
+  ]
+ },
+ {
+  "path": "AdSDK/Resources/×.png",
+  "guid": "3678a79c2f635d944899fa24f04ec5df",
+  "size": "122x124",
+  "refs": [
+   "AdSDK/Resources/AdSliderBar.prefab"
+  ]
+ },
+ {
+  "path": "AdSDK/Resources/侧边栏底板.png",
+  "guid": "f5b8203be20c0714381bf52eafafee4f",
+  "size": "312x283",
+  "refs": [
+   "AdSDK/Resources/AdConfirm.prefab",
+   "AdSDK/Resources/AdSliderBar.prefab",
+   "AdSDK/Resources/AdSliderBar_Hor.prefab",
+   "AdSDK/Resources/cebianPanel.prefab"
+  ]
+ },
+ {
+  "path": "AdSDK/Resources/修改侧边栏按钮图标 (1).png",
+  "guid": "69e3aef4869ed894dbf0e9fc619e13fc",
+  "size": "860x430",
+  "refs": [
+   "_Content/Scenes/MainScene.unity"
+  ]
+ },
+ {
+  "path": "AdSDK/Resources/修改侧边栏按钮图标6.png",
+  "guid": "65025462d751ae34aab77963857a2292",
+  "size": "384x384",
+  "refs": [
+   "_Content/Scenes/MainScene.unity"
+  ]
+ },
+ {
+  "path": "AdSDK/Resources/按钮.png",
+  "guid": "20e3fe07461b9fd4db1dafda0ad886c8",
+  "size": "217x75",
+  "refs": [
+   "AdSDK/Resources/AdConfirm.prefab",
+   "AdSDK/Resources/cebianPanel.prefab"
+  ]
+ },
+ {
+  "path": "AdSDK/Resources/领取按钮.png",
+  "guid": "66c5a9b5f3e024948a2297188bdb2d51",
+  "size": "952x211",
+  "refs": [
+   "AdSDK/Resources/AdConfirm.prefab",
+   "AdSDK/Resources/AdSliderBar_Hor.prefab"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Textures/Shapes/CircleFull@48px.png",
+  "guid": "fe6f592823deaa347bdc4a1c0d11d146",
+  "size": "48x48",
+  "refs": [
+   "Doozy/Examples/_Scenes/E2 - Simple App - Portrait - 2D.unity",
+   "_Content/Scene/AndrewProtoScene.unity",
+   "_Content/Scene/AndrewProtoScene2.unity",
+   "_Content/Scene/AndrewProtoScene3.unity",
+   "_Content/Scenes/BasicCharacterScene.unity",
+   "_Content/Scenes/MainScene.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Textures/Shapes/SquareFull@48px.png",
+  "guid": "d0b6f38fbbad5384db8ce66ce5d6f660",
+  "size": "48x48",
+  "refs": [
+   "Doozy/Examples/_Scenes/E2 - Simple App - Portrait - 2D.unity",
+   "Doozy/Examples/_Scenes/E7 - Progressors Advanced - Landscape - 3D.unity",
+   "_Content/Scene/AndrewProtoScene.unity",
+   "_Content/Scene/AndrewProtoScene2.unity",
+   "_Content/Scene/AndrewProtoScene3.unity",
+   "_Content/Scenes/BasicCharacterScene.unity",
+   "_Content/Scenes/MainScene.unity"
+  ]
+ },
+ {
+  "path": "GUI PRO Kit - Casual Game/ResourcesData/Sprite/Demo/Demo_Character/Character_Sample05_m.png",
+  "guid": "c4534b7c1c9584e9e933dfe49af170eb",
+  "size": "231x228",
+  "refs": [
+   "_Content/Prefab/UI/SkinUi/SkinUi.prefab"
+  ]
+ },
+ {
+  "path": "GUI PRO Kit - Simple Casual/Sprite/Component/Button/Button_Custom/Btn_Rectangle03_White1.png",
+  "guid": "a32adc99db6104fdebad0ae11907ea82",
+  "size": "76x110",
+  "refs": [
+   "_Content/Prefab/UI/SkinUi/SkinUi.prefab"
+  ]
+ },
+ {
+  "path": "GUI PRO Kit - Simple Casual/Sprite/Component/Frame/Frame_Demo_Light/CardFrame02,03_Focus.png",
+  "guid": "7ede33b050f36496d8af4a88b0880418",
+  "size": "103x110",
+  "refs": [
+   "_Content/Prefab/UI/SkinUi/SkinUi.prefab"
+  ]
+ },
+ {
+  "path": "GUI PRO Kit - Simple Casual/Sprite/Component/Frame/Frame_Demo_Light/ListFrame07.png",
+  "guid": "c447de450d3976741875ddc23af31544",
+  "size": "92x92",
+  "refs": [
+   "_Content/Prefab/UI/View - UIShop.prefab"
+  ]
+ },
+ {
+  "path": "GUI PRO Kit - Simple Casual/Sprite/Component/Frame/Frame_Demo_Light/TableFrame04_1.png",
+  "guid": "cdc04d6f168f046e390d7d014456194e",
+  "size": "92x92",
+  "refs": [
+   "_Content/Prefab/UI/SkinUi/SkinUi.prefab"
+  ]
+ },
+ {
+  "path": "GUI PRO Kit - Simple Casual/Sprite/Component/Icon_ItemIcons_(x2)/ItemIcons_256/itemicon_coin_gold_dollar.png",
+  "guid": "081a94d021c2446efa62fb4e087f30c2",
+  "size": "256x256",
+  "refs": [
+   "_Content/Prefab/UI/SkinUi/SkinUi.prefab"
+  ]
+ },
+ {
+  "path": "Resources/UI/wq_logo.png",
+  "guid": "ae622fa5408d464e8824c65bd79d4230",
+  "size": "1024x1024",
+  "refs": [
+   "AdSDK/Resources/AdSliderBar.prefab",
+   "AdSDK/Resources/AdSliderBar_Hor.prefab"
+  ]
+ },
+ {
+  "path": "Resources/UI/wq_logo_bar.png",
+  "size": "1024x320",
+  "refs": [
+   "_Content/Scripts/UI/LogoInjector.cs (runtime)"
+  ]
+ },
+ {
+  "path": "ThirdParty/GUI PRO Kit - Simple Casual/Sprite/Component/Frame/Frame_Custom/BasicFrame_Oval_63_White.png",
+  "guid": "f32c7981c0028414596f980d90380e37",
+  "size": "63x63",
+  "refs": [
+   "_Content/Prefab/UI/View - UICompletedLevel.prefab",
+   "_Content/Prefab/UI/View - UIFailedLevel.prefab"
+  ]
+ },
+ {
+  "path": "ThirdParty/GUI PRO Kit - Simple Casual/Sprite/Component/Frame/Frame_Demo_Dark/BasicFrame_Rectangle02_s_Gray.png",
+  "guid": "a54a00aa58b9b455c895e9312d25164d",
+  "size": "74x74",
+  "refs": [
+   "_Content/Prefab/UI/View - UICompletedLevel.prefab",
+   "_Content/Prefab/UI/View - UIFailedLevel.prefab"
+  ]
+ },
+ {
+  "path": "ThirdParty/HC_StarterPack/UI sprites/Backgrounds/HC_TitleBackgrounds01.png",
+  "guid": "5ff798f3044de3c489ab09fae72243e6",
+  "size": "1024x1024",
+  "refs": [
+   "ThirdParty/HC_StarterPack/UI Placeholders/View - IngameCurrency.prefab",
+   "_Content/Prefab/UI/View - BonusBoxes.prefab"
+  ]
+ },
+ {
+  "path": "ThirdParty/HC_StarterPack/UI sprites/Buttons/HC_Button03_hardshadow.png",
+  "guid": "5ebf5d53935dce24da8da0aa8ce42ca7",
+  "size": "512x512",
+  "refs": [
+   "ThirdParty/HC_StarterPack/UI Placeholders/View - SettingsMenu.prefab",
+   "_Content/Prefab/UI/View - ShopButton.prefab",
+   "_Content/Prefab/UI/View - UIShop.prefab"
+  ]
+ },
+ {
+  "path": "ThirdParty/HC_StarterPack/UI sprites/Buttons/HC_Button04.png",
+  "guid": "6f311b19002575c4282975532230f274",
+  "size": "512x512",
+  "refs": [
+   "ThirdParty/HC_StarterPack/UI Placeholders/UIButton - Simple02.prefab",
+   "ThirdParty/HC_StarterPack/UI Placeholders/View - IngameButtons.prefab",
+   "ThirdParty/HC_StarterPack/UI Placeholders/View - RateWindow.prefab",
+   "_Content/Prefab/UI/SkinShop/Skin.prefab",
+   "_Content/Prefab/UI/View - BonusBoxes.prefab",
+   "_Content/Prefab/UI/View - UICompletedLevel.prefab",
+   "_Content/Prefab/UI/View - UIFailedLevel.prefab"
+  ]
+ },
+ {
+  "path": "ThirdParty/HC_StarterPack/UI sprites/Buttons/HC_Button04_Outline.png",
+  "guid": "ab85b90597ef15846b3df3828c64fa7c",
+  "size": "512x512",
+  "refs": [
+   "ThirdParty/HC_StarterPack/UI Placeholders/View - IngameButtons.prefab",
+   "_Content/Prefab/UI/View - BonusBoxes.prefab",
+   "_Content/Prefab/UI/View - CheatsUi.prefab",
+   "_Content/Prefab/UI/View - SettingsButton.prefab"
+  ]
+ },
+ {
+  "path": "ThirdParty/HC_StarterPack/UI sprites/Buttons/HC_RoundedOutlineInnerShadow_Black.png",
+  "guid": "bef80d6b724d35b4a9a28beb4f80cb97",
+  "size": "256x256",
+  "refs": [
+   "_Content/Prefab/UI/View - LevelProgress.prefab"
+  ]
+ },
+ {
+  "path": "ThirdParty/HC_StarterPack/UI sprites/Buttons/HC_RoundedShadow_Outline.png",
+  "guid": "dce2c3c67768c22469a6565d8b223c85",
+  "size": "256x256",
+  "refs": [
+   "ThirdParty/HC_StarterPack/UI Placeholders/UIButton - RewardedAd01.prefab",
+   "ThirdParty/HC_StarterPack/UI Placeholders/UIButton - Simple01.prefab",
+   "_Content/Prefab/UI/LevelProgress/Step.prefab"
+  ]
+ },
+ {
+  "path": "ThirdParty/HC_StarterPack/UI sprites/Currency/HC_CoinIconShiny.png",
+  "guid": "be566b49a9d1e5c47b3ee4ec12726e42",
+  "size": "128x128",
+  "refs": [
+   "_Content/Prefab/UI/CoinPrefab.prefab"
+  ]
+ },
+ {
+  "path": "ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_Crown.png",
+  "guid": "e0f0b75fd126f9f46b1aa2a5220e8c45",
+  "size": "256x256",
+  "refs": [
+   "_Content/Prefab/UI/View - UICompletedLevel.prefab"
+  ]
+ },
+ {
+  "path": "ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_ExclamationMark.png",
+  "guid": "9dae2995c766484eabc69d3bbd3ca08d",
+  "size": "512x512",
+  "refs": [
+   "_Content/Prefab/UI/View - ShopButton.prefab"
+  ]
+ },
+ {
+  "path": "ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_Explosion_01.png",
+  "guid": "293f78a0e8169704287bf64eeff1515b",
+  "size": "128x128",
+  "refs": [
+   "_Content/Prefab/UI/View - UIFailedLevel.prefab"
+  ]
+ },
+ {
+  "path": "ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_FatCross.png",
+  "guid": "ee43144c0d68cc041ba5f480f2193380",
+  "size": "512x512",
+  "refs": [
+   "ThirdParty/HC_StarterPack/UI Placeholders/View - RateWindow.prefab",
+   "ThirdParty/HC_StarterPack/UI Placeholders/View - SettingsMenu.prefab",
+   "_Content/Prefab/UI/View - UIShop.prefab"
+  ]
+ },
+ {
+  "path": "ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_Radial_Shine.png",
+  "guid": "12b5e19f20dcf5340a7dc249ca4af841",
+  "size": "1024x1024",
+  "refs": [
+   "_Content/Prefab/UI/View - BonusBoxes.prefab",
+   "_Content/Prefab/UI/View - UICompletedLevel.prefab"
+  ]
+ },
+ {
+  "path": "ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_SettingsIcon_Outline.png",
+  "guid": "7b65b87d83967db469f030fc151c8e74",
+  "size": "128x128",
+  "refs": [
+   "_Content/Prefab/UI/View - SettingsButton.prefab"
+  ]
+ },
+ {
+  "path": "ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_ShopCartIcon.png",
+  "guid": "b579f502ddf3de94ca266e005ac45f1b",
+  "size": "512x512",
+  "refs": [
+   "_Content/Prefab/UI/View - ShopButton.prefab"
+  ]
+ },
+ {
+  "path": "ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_Skull.png",
+  "guid": "3c53b38269d8a6f4891014d6a3abdd5f",
+  "size": "256x256",
+  "refs": [
+   "_Content/Prefab/UI/View - UIFailedLevel.prefab"
+  ]
+ },
+ {
+  "path": "ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/Pictoicon_Tap.Png",
+  "guid": "0982bfe492b858e45b3589a0fc7d91b1",
+  "size": "128x128",
+  "refs": [
+   "_Content/Prefab/UI/View - MovingTutor.prefab"
+  ]
+ },
+ {
+  "path": "ThirdParty/HC_StarterPack/UI sprites/SimpleShapes/HC_CircleInnerFade.png",
+  "guid": "937bf025643e23a48bfc8df9daed54cd",
+  "size": "512x512",
+  "refs": [
+   "_Content/Materils/Particles/Particle_Shockwave.mat"
+  ]
+ },
+ {
+  "path": "ThirdParty/HC_StarterPack/UI sprites/SimpleShapes/HC_CircleSolid_64.png",
+  "guid": "3747fb232dfde64478b4950635a6c622",
+  "size": "256x256",
+  "refs": [
+   "ThirdParty/HC_StarterPack/Materials/HC_Particle_Circle.mat",
+   "ThirdParty/HC_StarterPack/UI Placeholders/View - RateWindow.prefab",
+   "ThirdParty/HC_StarterPack/UI Placeholders/View - SettingsMenu.prefab",
+   "_Content/Prefab/UI/BonusBox.prefab",
+   "_Content/Prefab/UI/View - CurrentMoney.prefab"
+  ]
+ },
+ {
+  "path": "ThirdParty/HC_StarterPack/UI sprites/SimpleShapes/HC_CircleStretched.png",
+  "guid": "d62dd0a35f9e7c74489983044a8219fb",
+  "size": "256x256",
+  "refs": [
+   "_Content/Materils/Particles/Particle_StretchedCircle.mat"
+  ]
+ },
+ {
+  "path": "ThirdParty/HC_StarterPack/UI sprites/SimpleShapes/HC_SoftShadow.png",
+  "guid": "6955f304d3dc4d640853d6d48a57a407",
+  "size": "256x256",
+  "refs": [
+   "_Content/Materils/Particles/Particle_Glow.mat",
+   "_Content/Prefab/UI/View - BonusBoxes.prefab"
+  ]
+ },
+ {
+  "path": "ThirdParty/HC_StarterPack/UI sprites/SimpleShapes/HC_Superellipse.png",
+  "guid": "92b2dab0d1379744c8db71c9d0f4a307",
+  "size": "512x512",
+  "refs": [
+   "_Content/Prefab/UI/View - UIShop.prefab"
+  ]
+ },
+ {
+  "path": "ThirdParty/HC_StarterPack/UI sprites/SimpleShapes/HC_VerticalGradient.png",
+  "guid": "45775f4d15dbd424c99ad16f9b2911e8",
+  "size": "32x128",
+  "refs": [
+   "_Content/Prefab/UI/View - Loading.prefab",
+   "_Content/Prefab/UI/View - UICompletedLevel.prefab",
+   "_Content/Prefab/UI/View - UIFailedLevel.prefab"
+  ]
+ },
+ {
+  "path": "_Content/2D/HC_CircleInnerFade_02.png",
+  "guid": "d5091b30c5894c04aa6f042e065281ea",
+  "size": "512x512",
+  "refs": [
+   "_Content/Prefab/Char_Full Root Skins.prefab",
+   "_Content/Prefab/UI/SkinShop/Skin.prefab",
+   "_Content/Prefab/UI/View - MovingTutor.prefab",
+   "_Content/Prefab/_old/Char_Full Root.prefab"
+  ]
+ },
+ {
+  "path": "_Content/2D/HC_CircleStretched_upward.png",
+  "guid": "67ba346c33ee7e64f9d2414cf12b5f68",
+  "size": "256x256",
+  "refs": [
+   "_Content/Prefab/Char_Full Root Skins.prefab",
+   "_Content/Prefab/UI/View - MovingTutor.prefab",
+   "_Content/Prefab/_old/Char_Full Root.prefab"
+  ]
+ },
+ {
+  "path": "_Content/2D/Icons/Hat_CAT.png",
+  "guid": "853cb48a0f14d5f45b0f3ee421a55de6",
+  "size": "512x512",
+  "refs": [
+   "_Content/Prefab/UI/View - UIShop.prefab",
+   "_Content/Skins.asset"
+  ]
+ },
+ {
+  "path": "_Content/2D/Icons/Hat_DEFAULT.png",
+  "guid": "f76287cf5a03c4d4889815cddd68405e",
+  "size": "512x512",
+  "refs": [
+   "_Content/Prefab/UI/SkinShop/Skin.prefab",
+   "_Content/Skins.asset"
+  ]
+ },
+ {
+  "path": "_Content/2D/Icons/Hat_DINO.png",
+  "guid": "b0bee79c54561ff4eb14bbafad279b5f",
+  "size": "512x512",
+  "refs": [
+   "_Content/Prefab/UI/View - UIShop.prefab",
+   "_Content/Skins.asset"
+  ]
+ },
+ {
+  "path": "_Content/2D/Icons/Hat_MOUSE.png",
+  "guid": "75ee6253198e307428a27db9fc781175",
+  "size": "512x512",
+  "refs": [
+   "_Content/Skins.asset"
+  ]
+ },
+ {
+  "path": "_Content/2D/Icons/Hat_PANDA.png",
+  "guid": "73544cd97a91ede4aa0e673490701be4",
+  "size": "512x512",
+  "refs": [
+   "_Content/Prefab/UI/View - UIShop.prefab",
+   "_Content/Skins.asset"
+  ]
+ },
+ {
+  "path": "_Content/2D/Icons/Hat_ROOSTER.png",
+  "guid": "f1812e8861c6f0d4fbeb37c741924035",
+  "size": "512x512",
+  "refs": [
+   "_Content/Prefab/UI/View - UIShop.prefab",
+   "_Content/Skins.asset"
+  ]
+ },
+ {
+  "path": "_Content/2D/LoadingIcon.png",
+  "guid": "98450d86f7d74254fa03a7104638c210",
+  "size": "128x128",
+  "refs": [
+   "_Content/Prefab/UI/View - Loading.prefab"
+  ]
+ },
+ {
+  "path": "_Content/2D/Sprites/Icon_ImageIcon_Gift_Purple.png",
+  "guid": "00ce48f046b039c468e93d6a2a3b8fb8",
+  "size": "76x81",
+  "refs": [
+   "_Content/Prefab/UI/BonusBox.prefab",
+   "_Content/Prefab/UI/View - LevelProgress.prefab"
+  ]
+ },
+ {
+  "path": "_Content/2D/Sprites/Icon_ImageIcon_Glod01_s.png",
+  "guid": "011cc988ebb12c54f8351dcae5ad6daf",
+  "size": "63x65",
+  "refs": [
+   "_Content/Prefab/UI/SkinShop/Skin.prefab"
+  ]
+ },
+ {
+  "path": "_Content/2D/Sprites/Icon_ImageIcon_Glod02.png",
+  "guid": "775a5221f646aa9448682e5efc1f2666",
+  "size": "70x81",
+  "refs": [
+   "_Content/Prefab/Managers.prefab"
+  ]
+ },
+ {
+  "path": "_Content/2D/Sprites/Icon_Key_Gold.png",
+  "guid": "bc382cc9e1b26b048862fbf5861ce00e",
+  "size": "128x128",
+  "refs": [
+   "_Content/Prefab/UI/KeyPrefabUi.prefab",
+   "_Content/Prefab/UI/View - BonusBoxes.prefab",
+   "_Content/Prefab/UI/View - UICompletedLevel.prefab"
+  ]
+ },
+ {
+  "path": "_Content/2D/Sprites/Icon_Reward_Pass_gold.png",
+  "guid": "9aa5ae67a1708584496c5d04ff6c43f4",
+  "size": "256x189",
+  "refs": [
+   "_Content/Prefab/Managers.prefab",
+   "_Content/Prefab/UI/BonusBox.prefab",
+   "_Content/Prefab/UI/View - CurrentMoney.prefab",
+   "_Content/Prefab/UI/View - UICompletedLevel.prefab",
+   "_Content/Prefab/UI/View - UIFailedLevel.prefab"
+  ]
+ },
+ {
+  "path": "_Content/2D/Sprites/Icon_ShopIcon_Gold2.png",
+  "guid": "3e4cbdd68081ab44c9e13237746a04b9",
+  "size": "230x177",
+  "refs": [
+   "_Content/Prefab/Managers.prefab"
+  ]
+ },
+ {
+  "path": "_Content/2D/Sprites/Icon_ShopIcon_Gold4.png",
+  "guid": "ab2ba06101b9f3840a4e0f18a47bd708",
+  "size": "364x292",
+  "refs": [
+   "_Content/Prefab/Managers.prefab"
+  ]
+ },
+ {
+  "path": "_Content/2D/Textures/SkyBox_City.png",
+  "guid": "286f871bfd20022439442364387b61eb",
+  "size": "1024x1024",
+  "refs": [
+   "_Content/Bioms.asset"
+  ]
+ },
+ {
+  "path": "_Content/2D/Textures/SkyBox_Egypt.png",
+  "guid": "34798d7713f6da348ad0ac8057e95b4a",
+  "size": "1024x1024",
+  "refs": [
+   "_Content/Bioms.asset"
+  ]
+ },
+ {
+  "path": "_Content/2D/Textures/SkyBox_Mountains.png",
+  "guid": "63005b8a3f16b524db15d687199e008a",
+  "size": "1024x1024",
+  "refs": [
+   "_Content/Bioms.asset",
+   "_Content/Scenes/MainScene.unity",
+   "_Content/Scenes/icons.unity"
+  ]
+ },
+ {
+  "path": "_Content/2D/Textures/SkyBox_Tropical.png",
+  "guid": "aa69bddb93be35147b2cc423fa76c5c7",
+  "size": "1024x1024",
+  "refs": [
+   "_Content/Bioms.asset"
+  ]
+ },
+ {
+  "path": "_Content/2D/Textures/TEX_Rope.png",
+  "guid": "cd91ddf9074c36444b3e0b96381ed8be",
+  "size": "1024x1024",
+  "refs": [
+   "_Content/Models/Props/Ropes/Rope.mat"
+  ]
+ },
+ {
+  "path": "_Content/Models/Props/Items/KeyTEX.png",
+  "guid": "5d28009fc0e224842b5249088195a76c",
+  "size": "32x16",
+  "refs": [
+   "_Content/Models/Props/Items/Key.mat"
+  ]
+ }
+]

@@ -3,10 +3,12 @@ using UnityEngine;
 using UnityEngine.UI;
 
 /// <summary>
-/// 激励广告弹窗：「添加金币 100 / 返回 / 确认」
-/// 确认 -> 播放抖音激励视频 -> 看完整回调 onCompleted；
-/// 返回 -> 回调 onCancel（领取普通奖励）；
-/// 广告没看完 / 拉取失败 -> 回调 onFail（同样按普通奖励兜底）。
+/// 激励视频确认弹窗，两种用法共用同一个预制体：
+/// 1) 通关结算 <see cref="Show"/>：「通关奖励 +N」「普通领取 / 双倍领取」；
+///    双倍领取 -> 看完整条视频 -> onCompleted（翻倍），普通领取 -> onCancel（原奖励），
+///    广告失败 -> onFail（按原奖励兜底），不强制看广告。
+/// 2) HUD 免费岳晶 <see cref="ShowWatchAd"/>：「看广告领岳晶 +N」「取消 / 去观看」；
+///    点「去观看」才播视频，看完整条才回调 onCompleted 发奖励，点「取消」什么都不发。
 /// </summary>
 public class AdConfirm : MonoBehaviour
 {
@@ -16,47 +18,91 @@ public class AdConfirm : MonoBehaviour
     [SerializeField] private Button btnConfirm;
     [SerializeField] private Text valueText;
     [SerializeField] private Text tipsText;
+    [SerializeField] private Text descText;
+
+    // 两个按钮上的文字（预制体里没序列化，运行时按子节点取）
+    private Text confirmLabel;
+    private Text closeLabel;
 
     private Action onCompleted;
     private Action onCancel;
     private Action<string> onFail;
     private bool processing;
 
+    /// <summary>
+    /// 通关结算用：「通关奖励 +N / 普通领取 / 双倍领取」。
+    /// </summary>
     /// <param name="onCompleted">看完激励视频</param>
-    /// <param name="onCancel">点「返回」，不看广告</param>
+    /// <param name="onCancel">点「普通领取」，不看广告</param>
     /// <param name="onFail">广告未完成 / 失败</param>
     /// <param name="rewardValue">弹窗上展示的奖励数值，小于 0 表示不修改预制体里的默认值</param>
     public static void Show(Action onCompleted, Action onCancel = null, Action<string> onFail = null, int rewardValue = -1)
     {
-        if (instance == null)
+        var dialog = EnsureInstance();
+        if (dialog == null)
         {
-            // 加载 AdConfirm 预制体
-            GameObject prefab = Resources.Load<GameObject>("AdConfirm");
-            if (prefab == null)
-            {
-                Debug.LogError("AdConfirm 预制体未找到，请确保其位于 Resources 文件夹中。");
-                onFail?.Invoke("广告弹窗加载失败");
-                return;
-            }
-
-            GameObject adConfirmInstance = Instantiate(prefab);
-            instance = adConfirmInstance.GetComponent<AdConfirm>();
-
-            if (instance == null)
-            {
-                Debug.LogError("AdConfirm 脚本未附加到预制体上，请检查预制体设置。");
-                Destroy(adConfirmInstance);
-                onFail?.Invoke("广告弹窗初始化失败");
-                return;
-            }
+            onFail?.Invoke("广告弹窗加载失败");
+            return;
         }
 
-        instance.processing = false;
-        instance.onCompleted = onCompleted;
-        instance.onCancel = onCancel;
-        instance.onFail = onFail;
-        instance.SetRewardValue(rewardValue);
-        instance.gameObject.SetActive(true);
+        dialog.processing = false;
+        dialog.onCompleted = onCompleted;
+        dialog.onCancel = onCancel;
+        dialog.onFail = onFail;
+        dialog.SetRewardValue(rewardValue);
+        dialog.gameObject.SetActive(true);
+    }
+
+    /// <summary>
+    /// HUD「看广告领岳晶」用：先弹这个确认框，点「去观看」才播激励视频，
+    /// 看完整条视频后才回调 onCompleted（发奖励）；点「取消」什么都不做。
+    /// </summary>
+    /// <param name="rewardAmount">提示里展示的岳晶数量</param>
+    /// <param name="onCompleted">看完整条视频（发奖励）</param>
+    /// <param name="onCancel">点「取消」</param>
+    /// <param name="onFail">广告未完成 / 拉取失败</param>
+    public static void ShowWatchAd(int rewardAmount, Action onCompleted, Action onCancel = null,
+        Action<string> onFail = null)
+    {
+        var dialog = EnsureInstance();
+        if (dialog == null)
+        {
+            onFail?.Invoke("广告弹窗加载失败");
+            return;
+        }
+
+        dialog.processing = false;
+        dialog.onCompleted = onCompleted;
+        dialog.onCancel = onCancel;
+        dialog.onFail = onFail;
+        dialog.SetWatchAdValue(rewardAmount);
+        dialog.gameObject.SetActive(true);
+    }
+
+    /// <summary>取（或创建）全局唯一的弹窗实例。</summary>
+    private static AdConfirm EnsureInstance()
+    {
+        if (instance != null)
+            return instance;
+
+        GameObject prefab = Resources.Load<GameObject>("AdConfirm");
+        if (prefab == null)
+        {
+            Debug.LogError("AdConfirm 预制体未找到，请确保其位于 Resources 文件夹中。");
+            return null;
+        }
+
+        GameObject adConfirmInstance = Instantiate(prefab);
+        instance = adConfirmInstance.GetComponent<AdConfirm>();
+
+        if (instance == null)
+        {
+            Debug.LogError("AdConfirm 脚本未附加到预制体上，请检查预制体设置。");
+            Destroy(adConfirmInstance);
+            return null;
+        }
+
+        return instance;
     }
 
     private void Awake()
@@ -84,6 +130,15 @@ public class AdConfirm : MonoBehaviour
 
         if (valueText == null)
             valueText = FindTextByName("value");
+
+        if (descText == null)
+            descText = FindTextByName("tips");
+
+        if (confirmLabel == null && btnConfirm != null)
+            confirmLabel = btnConfirm.GetComponentInChildren<Text>(true);
+
+        if (closeLabel == null && btnClose != null)
+            closeLabel = btnClose.GetComponentInChildren<Text>(true);
     }
 
     private Text FindTextByName(string name)
@@ -97,20 +152,61 @@ public class AdConfirm : MonoBehaviour
         return null;
     }
 
+    /// <summary>通关结算：奖励 +N，按钮是「普通领取 / 双倍领取」。</summary>
     private void SetRewardValue(int rewardValue)
     {
-        if (rewardValue < 0)
-            return;
-
         FindTexts();
+
+        // 数值这一行默认是关的，展示弹窗时打开
         if (valueText != null)
-            valueText.text = rewardValue.ToString();
+        {
+            valueText.gameObject.SetActive(true);
+            if (rewardValue >= 0)
+                valueText.text = "+" + rewardValue;
+        }
+
         if (tipsText != null)
-            tipsText.text = "看视频奖励翻倍";
+            tipsText.text = "通关奖励";
+
+        if (descText != null)
+            descText.text = rewardValue >= 0
+                ? $"看完整视频，再得 {rewardValue} 岳晶"
+                : "看完整视频，奖励翻倍";
+
+        SetButtonLabels("普通领取", "双倍领取");
+    }
+
+    /// <summary>HUD 的免费岳晶：奖励 +N，按钮是「取消 / 去观看」。</summary>
+    private void SetWatchAdValue(int rewardAmount)
+    {
+        FindTexts();
+
+        if (valueText != null)
+        {
+            valueText.gameObject.SetActive(true);
+            valueText.text = "+" + rewardAmount;
+        }
+
+        if (tipsText != null)
+            tipsText.text = "看广告领岳晶";
+
+        if (descText != null)
+            descText.text = "看完整视频，立即到账";
+
+        SetButtonLabels("取消", "去观看");
+    }
+
+    private void SetButtonLabels(string closeText, string confirmText)
+    {
+        if (closeLabel != null)
+            closeLabel.text = closeText;
+
+        if (confirmLabel != null)
+            confirmLabel.text = confirmText;
     }
 
     /// <summary>
-    /// 关闭弹窗并清空回调（奖励已经发过时用来兜底，避免弹窗卡住）。
+    /// 关闭弹窗并重置回调（奖励已经发过时用来兜底，避免弹窗卡住）。
     /// </summary>
     public static void Hide()
     {

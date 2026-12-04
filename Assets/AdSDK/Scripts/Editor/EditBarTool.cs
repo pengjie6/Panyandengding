@@ -18,7 +18,7 @@ public class EditBarTool : MonoBehaviour
         {
             Directory.Delete(path, true);
             Directory.CreateDirectory(path);
-            Debug.Log("已清空持久化数据目录: " + path);
+            Debug.Log("已重置持久化数据目录: " + path);
         }
     }
 

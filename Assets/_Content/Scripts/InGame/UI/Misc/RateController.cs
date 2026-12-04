@@ -29,6 +29,9 @@ namespace _Content.InGame.UI.Misc
 
 		public void TryShowRateView()
 		{
+			// 需求：用户体验评价面板整体移除，任何时候都不再弹出（iOS 的系统评分也不触发）
+			// 原逻辑保留在 #if false 中，方便以后需要时恢复
+#if false
 			if (!PlayerData.Instance.Rated && PlayerData.Instance.RateUsAttempts < 3 &&
 			    PlayerData.Instance.LevelNumber > 3 && Time.unscaledTime > 60f)
 			{
@@ -47,6 +50,7 @@ namespace _Content.InGame.UI.Misc
 #endif
 				}
 			}
+#endif
 		}
 
 		private void Update()

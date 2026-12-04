@@ -1,0 +1,3922 @@
+[
+ {
+  "path": "AdSDK/Resources/close (2).png",
+  "guid": "a33bf245a4cd2654d932fe8207620e3b",
+  "size": "42x43",
+  "refs": [
+   "AdSDK/Resources/cebianPanel.prefab"
+  ]
+ },
+ {
+  "path": "AdSDK/Resources/ima1.png",
+  "guid": "b68d8ad9a706b6e428ba05efb1f4e856",
+  "size": "330x118",
+  "refs": [
+   "AdSDK/Resources/cebianPanel.prefab"
+  ]
+ },
+ {
+  "path": "AdSDK/Resources/ima2.png",
+  "guid": "31aeabf6d581673449719fbaaf60daae",
+  "size": "336x118",
+  "refs": [
+   "AdSDK/Resources/cebianPanel.prefab"
+  ]
+ },
+ {
+  "path": "AdSDK/Resources/ui_coin.png",
+  "guid": "9cd630039ac498b43bec5aa061009136",
+  "size": "128x128",
+  "refs": [
+   "AdSDK/Resources/AdConfirm.prefab",
+   "AdSDK/Resources/AdSliderBar.prefab"
+  ]
+ },
+ {
+  "path": "AdSDK/Resources/ui_upgrades_frame.png",
+  "guid": "a93bd9001c13b4a42b5abadb9bfb688c",
+  "size": "512x512",
+  "refs": [
+   "AdSDK/Resources/AdSliderBar.prefab"
+  ]
+ },
+ {
+  "path": "AdSDK/Resources/vd (2).png",
+  "guid": "577de7411925ce647b687ec305efcc8a",
+  "size": "40x31",
+  "refs": [
+   "AdSDK/Resources/AdConfirm.prefab"
+  ]
+ },
+ {
+  "path": "AdSDK/Resources/×.png",
+  "guid": "3678a79c2f635d944899fa24f04ec5df",
+  "size": "122x124",
+  "refs": [
+   "AdSDK/Resources/AdSliderBar.prefab"
+  ]
+ },
+ {
+  "path": "AdSDK/Resources/侧边栏底板.png",
+  "guid": "f5b8203be20c0714381bf52eafafee4f",
+  "size": "312x283",
+  "refs": [
+   "AdSDK/Resources/AdConfirm.prefab",
+   "AdSDK/Resources/AdSliderBar.prefab",
+   "AdSDK/Resources/AdSliderBar_Hor.prefab",
+   "AdSDK/Resources/cebianPanel.prefab"
+  ]
+ },
+ {
+  "path": "AdSDK/Resources/修改侧边栏按钮图标 (1).png",
+  "guid": "69e3aef4869ed894dbf0e9fc619e13fc",
+  "size": "860x430",
+  "refs": [
+   "_Content/Scenes/MainScene.unity"
+  ]
+ },
+ {
+  "path": "AdSDK/Resources/修改侧边栏按钮图标6.png",
+  "guid": "65025462d751ae34aab77963857a2292",
+  "size": "384x384",
+  "refs": [
+   "_Content/Scenes/MainScene.unity"
+  ]
+ },
+ {
+  "path": "AdSDK/Resources/按钮.png",
+  "guid": "20e3fe07461b9fd4db1dafda0ad886c8",
+  "size": "217x75",
+  "refs": [
+   "AdSDK/Resources/AdConfirm.prefab",
+   "AdSDK/Resources/cebianPanel.prefab"
+  ]
+ },
+ {
+  "path": "AdSDK/Resources/领取按钮.png",
+  "guid": "66c5a9b5f3e024948a2297188bdb2d51",
+  "size": "952x211",
+  "refs": [
+   "AdSDK/Resources/AdConfirm.prefab",
+   "AdSDK/Resources/AdSliderBar_Hor.prefab"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Icons/Awesome/angle-double-up.png",
+  "guid": "5dcfb9d0c90e2d34183fcb71e606aca5",
+  "size": "237x256",
+  "refs": [
+   "Doozy/Examples/Prefabs/Popups/E12 - Popup - Achievement.prefab"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Icons/Awesome/angle-left.png",
+  "guid": "a143504e72169604496b4209026a40cc",
+  "size": "149x256",
+  "refs": [
+   "Doozy/Examples/_Scenes/E3 - 3D Menu - Landscape - 3D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Icons/Awesome/angle-right.png",
+  "guid": "f118f77e9f2c6664fa86413584f7c905",
+  "size": "149x256",
+  "refs": [
+   "Doozy/Examples/_Scenes/E3 - 3D Menu - Landscape - 3D.unity",
+   "Doozy/Examples/_Scenes/E4 - Drawer - Portrait - 2D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Icons/Awesome/arrow-right.png",
+  "guid": "21f00a4543ae5b849beabcd0f3036a6a",
+  "size": "257x256",
+  "refs": [
+   "Doozy/Examples/_Scenes/E4 - Drawer - Portrait - 2D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Icons/Awesome/bat.png",
+  "guid": "7e26ef45ca0a901409dbd89cbfc00eb0",
+  "size": "426x256",
+  "refs": [
+   "Doozy/Examples/_Scenes/E12 - UIPopupManager - Landscape - 2D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Icons/Awesome/brain.png",
+  "guid": "3180bd7362ba5a048b2ab43b5f0b2e4a",
+  "size": "272x256",
+  "refs": [
+   "Doozy/Examples/_Scenes/E12 - UIPopupManager - Landscape - 2D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Icons/Awesome/bug.png",
+  "guid": "6d28f192f814f8c4181b9af19aa0afd8",
+  "size": "272x256",
+  "refs": [
+   "Doozy/Examples/_Scenes/E11 - UIPopup - Landscape - 2D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Icons/Awesome/chart-network.png",
+  "guid": "ca25b3d2fd77daf488b27d154976a88c",
+  "size": "320x256",
+  "refs": [
+   "Doozy/Examples/_Scenes/E5 - Animated Button - Landscape - 2D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Icons/Awesome/cog.png",
+  "guid": "9958f8f12be086e4bb52758660bd227c",
+  "size": "246x256",
+  "refs": [
+   "Doozy/Examples/Prefabs/Buttons/E5 - Button - Dummy.prefab"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Icons/Awesome/columns.png",
+  "guid": "2d2475d297d33f444ac7a0f3c46b2613",
+  "size": "293x256",
+  "refs": [
+   "Doozy/Examples/_Scenes/E7 - Progressors Advanced - Landscape - 3D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Icons/Awesome/crosshairs.png",
+  "guid": "de0cfaf264ba4094c8cf4a29004b3b34",
+  "size": "256x256",
+  "refs": [
+   "Doozy/Examples/_Scenes/E12 - UIPopupManager - Landscape - 2D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Icons/Awesome/crown.png",
+  "guid": "29a9d4d84cf434744a010a8790999935",
+  "size": "341x256",
+  "refs": [
+   "Doozy/Examples/_Scenes/E12 - UIPopupManager - Landscape - 2D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Icons/Awesome/duck.png",
+  "guid": "a449930517b458242afad443c257cf94",
+  "size": "329x256",
+  "refs": [
+   "Doozy/Examples/_Scenes/E11 - UIPopup - Landscape - 2D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Icons/Awesome/fingerprint.png",
+  "guid": "c290fdda99578644e80906ebac79ebf9",
+  "size": "256x256",
+  "refs": [
+   "Doozy/Examples/_Scenes/E5 - Animated Button - Landscape - 2D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Icons/Awesome/gamepad.png",
+  "guid": "59d10465ac0ca4d49aa022dd21f908ff",
+  "size": "487x256",
+  "refs": [
+   "Doozy/Examples/_Scenes/E5 - Animated Button - Landscape - 2D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Icons/Awesome/head-side.png",
+  "guid": "2ea31c67768a72e4e9b89dd2480bcfc1",
+  "size": "256x256",
+  "refs": [
+   "Doozy/Examples/_Scenes/E5 - Animated Button - Landscape - 2D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Icons/Awesome/info.png",
+  "guid": "a951bf6345560544980de0189cde3c09",
+  "size": "120x256",
+  "refs": [
+   "Doozy/Examples/_Scenes/E11 - UIPopup - Landscape - 2D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Icons/Awesome/microphone-alt.png",
+  "guid": "4b2dfe5059bc54d47bc8a1780e60ae23",
+  "size": "160x256",
+  "refs": [
+   "Doozy/Examples/_Scenes/E5 - Animated Button - Landscape - 2D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Icons/Awesome/plus.png",
+  "guid": "819ae3f83f381cd42947d9d017443b75",
+  "size": "256x256",
+  "refs": [
+   "Doozy/Examples/Prefabs/Buttons/E5 - Button - Dummy.prefab"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Icons/Awesome/radiation.png",
+  "guid": "0311c904189b1534d8505f511516450d",
+  "size": "286x256",
+  "refs": [
+   "Doozy/Examples/_Scenes/E11 - UIPopup - Landscape - 2D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Icons/Awesome/triangle.png",
+  "guid": "7de8f2722671daa4f95e748d275a8d19",
+  "size": "288x256",
+  "refs": [
+   "Doozy/Examples/Prefabs/Sliders/Animated Slider Blue.prefab",
+   "Doozy/Examples/Prefabs/Sliders/Animated Slider Gray.prefab",
+   "Doozy/Examples/Prefabs/Sliders/Animated Slider Orange.prefab",
+   "Doozy/Examples/Prefabs/Sliders/Animated Slider Purple.prefab",
+   "Doozy/Examples/Prefabs/Sliders/Animated Slider Red.prefab",
+   "Doozy/Examples/Prefabs/Sliders/Animated Slider Teal.prefab",
+   "Doozy/Examples/Prefabs/Sliders/Animated Slider Yellow.prefab"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Icons/Awesome/user.png",
+  "guid": "e877167f20aab674f8cf6237a88d9883",
+  "size": "224x256",
+  "refs": [
+   "Doozy/Examples/Prefabs/Buttons/E5 - Button - Dummy.prefab"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Icons/Awesome/volume.png",
+  "guid": "fcf3fb2b1f5a8a54ca3285568baf0a17",
+  "size": "320x256",
+  "refs": [
+   "Doozy/Examples/_Scenes/E5 - Animated Button - Landscape - 2D.unity",
+   "Doozy/Examples/_Scenes/E7 - Progressors Advanced - Landscape - 3D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Icons/Simple/360, degree, rotate.png",
+  "guid": "26d534ee5fb51684f939eb17c0937376",
+  "size": "480x480",
+  "refs": [
+   "Doozy/Examples/_Scenes/E3 - 3D Menu - Landscape - 3D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Icons/Simple/Arrow, left, back.png",
+  "guid": "e38fcaefbe26c47498e96af907010573",
+  "size": "240x240",
+  "refs": [
+   "Doozy/Examples/_Scenes/E11 - UIPopup - Landscape - 2D.unity",
+   "Doozy/Examples/_Scenes/E12 - UIPopupManager - Landscape - 2D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Icons/Simple/Arrow, right, next.png",
+  "guid": "9b6ca2d8545e4764a92fb94014a3ecf0",
+  "size": "240x240",
+  "refs": [
+   "Doozy/Examples/_Scenes/E11 - UIPopup - Landscape - 2D.unity",
+   "Doozy/Examples/_Scenes/E12 - UIPopupManager - Landscape - 2D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Icons/Simple/Favorite, star, rate.png",
+  "guid": "da8fa9e4b9714d04f9f730b13c80da16",
+  "size": "240x240",
+  "refs": [
+   "Doozy/Examples/_Scenes/E2 - Simple App - Portrait - 2D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Icons/Simple/List, menu, options.png",
+  "guid": "53ff232fcb03cf242b75960120ab898f",
+  "size": "240x240",
+  "refs": [
+   "Doozy/Examples/_Scenes/E4 - Drawer - Portrait - 2D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Icons/Simple/Settings, control, options.png",
+  "guid": "82b0698c33ab3d242b865a820c3a00f2",
+  "size": "240x240",
+  "refs": [
+   "Doozy/Examples/_Scenes/E2 - Simple App - Portrait - 2D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Icons/Simple/alien, monster, martian, galaxy.png",
+  "guid": "2fadd18e4b1391e42b5aa2fffbbc42fb",
+  "size": "240x240",
+  "refs": [
+   "Doozy/Examples/Prefabs/Popups/UIPopup - AllYourBase.prefab",
+   "Doozy/Examples/_Scenes/E12 - UIPopupManager - Landscape - 2D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Icons/Simple/constellation, zodiac, astronomy, horoscope.png",
+  "guid": "b66b1ff2e6119b54d98548cc4df48ba2",
+  "size": "240x240",
+  "refs": [
+   "Doozy/Examples/Prefabs/Popups/UIPopup - AllYourBase.prefab"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Icons/Simple/delete, close, cancel.png",
+  "guid": "2e0141f044a53404d84c2bd7dba8b1c8",
+  "size": "240x240",
+  "refs": [
+   "Doozy/Examples/_Scenes/E2 - Simple App - Portrait - 2D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Icons/Simple/eye, scan, retina, biometric.png",
+  "guid": "75a99c3685459c64f8722e14e848f0b2",
+  "size": "240x240",
+  "refs": [
+   "Doozy/Examples/_Scenes/E7 - Progressors Advanced - Landscape - 3D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Icons/Simple/galaxy, universe, solar, system.png",
+  "guid": "8f9bf7605e4ab544a80b3a018e80fde5",
+  "size": "240x240",
+  "refs": [
+   "Doozy/Examples/_Scenes/E7 - Progressors Advanced - Landscape - 3D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Icons/Simple/keypad, password, passcode, secure.png",
+  "guid": "af330f7fe60ed8e46be2706dbd2cd95f",
+  "size": "240x240",
+  "refs": [
+   "Doozy/Examples/_Scenes/E2 - Simple App - Portrait - 2D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Icons/Simple/moon, star, night, moonlight.png",
+  "guid": "ad5a74ad1d58dd84c9fd4bf2d24fecb6",
+  "size": "240x240",
+  "refs": [
+   "Doozy/Examples/_Scenes/E7 - Progressors Advanced - Landscape - 3D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Icons/Simple/spy, hack, incognito, private.png",
+  "guid": "7e1dc6232bf83904ca9fdb6e3a13f597",
+  "size": "240x240",
+  "refs": [
+   "Doozy/Examples/_Scenes/E2 - Simple App - Portrait - 2D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Textures/Artwork/Artwork - Computer.png",
+  "guid": "f56e566bd16f7d740abd14a6e15d2b38",
+  "size": "166x146",
+  "refs": [
+   "Doozy/Examples/_Scenes/E4 - Drawer - Portrait - 2D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Textures/Artwork/Artwork - Hand Pointing Left.png",
+  "guid": "96d9e3f38f7dc5545a1d74a99d3cfb00",
+  "size": "100x56",
+  "refs": [
+   "Doozy/Examples/_Scenes/E4 - Drawer - Portrait - 2D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Textures/Artwork/Artwork - Laptop.png",
+  "guid": "0133f5a6d4c50fc409a7eeace34e437e",
+  "size": "171x93",
+  "refs": [
+   "Doozy/Examples/_Scenes/E4 - Drawer - Portrait - 2D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Textures/Artwork/Artwork - Nody Mesh.png",
+  "guid": "1aebef0154f26d948bb22f5960333751",
+  "size": "672x386",
+  "refs": [
+   "Doozy/Examples/_Scenes/E4 - Drawer - Portrait - 2D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Textures/Artwork/Artwork - Sound Wave Left.png",
+  "guid": "f4b05a069f67d784d80f206803861ec9",
+  "size": "73x129",
+  "refs": [
+   "Doozy/Examples/_Scenes/E4 - Drawer - Portrait - 2D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Textures/Artwork/Artwork - VR.png",
+  "guid": "4c19f4dbcf7aea34ab62144c697d90c5",
+  "size": "157x74",
+  "refs": [
+   "Doozy/Examples/_Scenes/E4 - Drawer - Portrait - 2D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Textures/Gradients/Gradient Circle .png",
+  "guid": "114dd3ff71acfc745abd32352360fb22",
+  "size": "400x400",
+  "refs": [
+   "Doozy/Examples/_Scenes/E8 - Quick Portals - Portrait - 2D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Textures/Gradients/Gradient H.png",
+  "guid": "390f1c7c5c2f9714d8458c01651acdcf",
+  "size": "100x50",
+  "refs": [
+   "Doozy/Examples/_Scenes/E1 - Start - Portrait - 2D.unity",
+   "Doozy/Examples/_Scenes/E13 - OrientationDetector - 2D.unity",
+   "Doozy/Examples/_Scenes/E4 - Drawer - Portrait - 2D.unity",
+   "Doozy/Examples/_Scenes/E5 - Animated Button - Landscape - 2D.unity",
+   "Doozy/Examples/_Scenes/E6 - Progressors - Landscape - 2D.unity",
+   "Doozy/Examples/_Scenes/E8 - Quick Portals - Portrait - 2D.unity",
+   "Doozy/Examples/_Scenes/E9 - Slides - Landscape - 2D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Textures/Gradients/Gradient V.png",
+  "guid": "4588d5e6aeea92d4b86bd1e976c99baf",
+  "size": "50x100",
+  "refs": [
+   "Doozy/Examples/_Scenes/E4 - Drawer - Portrait - 2D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Textures/Misc/AuroraVertical.png",
+  "guid": "37d0c694d097ad94195b572b73e527c9",
+  "size": "256x256",
+  "refs": [
+   "Doozy/Examples/Materials/Effects/Aurora.mat"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Textures/Misc/Blast.png",
+  "guid": "41ceebca876e4d84bb86b6852a496184",
+  "size": "512x512",
+  "refs": [
+   "Doozy/Examples/Materials/Effects/Blast.mat"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Textures/Misc/Character 1.png",
+  "guid": "6c028cb6d1783c048b280d82dd008854",
+  "size": "214x376",
+  "refs": [
+   "Doozy/Examples/_Scenes/E8 - Quick Portals - Portrait - 2D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Textures/Misc/Character 2.png",
+  "guid": "2921a45b8f2e6904897cf235346b3ec9",
+  "size": "218x396",
+  "refs": [
+   "Doozy/Examples/_Scenes/E8 - Quick Portals - Portrait - 2D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Textures/Misc/FireSpikes.png",
+  "guid": "f49e22d051dd27a429c90269e9bdf852",
+  "size": "256x256",
+  "refs": [
+   "Doozy/Examples/Materials/Effects/FireSpikes.mat"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Textures/Misc/Frame Picture.png",
+  "guid": "f94e92a6d7f67a44aac7b27d32fe59a4",
+  "size": "283x244",
+  "refs": [
+   "Doozy/Examples/_Scenes/E8 - Quick Portals - Portrait - 2D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Textures/Misc/Glow01.png",
+  "guid": "75c822b01a637d547abc69e6f1f590b4",
+  "size": "512x512",
+  "refs": [
+   "Doozy/Examples/Materials/Effects/Glow01.mat",
+   "Doozy/Examples/Materials/Effects/Glow01AlphaBlend.mat"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Textures/Misc/Glow02.png",
+  "guid": "410f2af71183e2c49baecd196e30fdec",
+  "size": "512x512",
+  "refs": [
+   "Doozy/Examples/Materials/Effects/Glow02.mat"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Textures/Misc/GradientMirrored.png",
+  "guid": "641abdbec76a1fc4097224dca89c9d7d",
+  "size": "512x512",
+  "refs": [
+   "Doozy/Examples/Materials/GradientMirrored.mat"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Textures/Misc/GradientVertical.png",
+  "guid": "8357093c88497e0429a9f774609bcf9b",
+  "size": "512x512",
+  "refs": [
+   "Doozy/Examples/Materials/GradientVertical.mat"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Textures/Misc/LightBulb 1.png",
+  "guid": "937c165f65869124791cb847890ca312",
+  "size": "300x300",
+  "refs": [
+   "Doozy/Examples/_Scenes/E8 - Quick Portals - Portrait - 2D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Textures/Misc/LightBulb 2.png",
+  "guid": "4c3c744d80ec4f141a1e307c32440ba4",
+  "size": "300x300",
+  "refs": [
+   "Doozy/Examples/_Scenes/E8 - Quick Portals - Portrait - 2D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Textures/Misc/LightRay01.png",
+  "guid": "5a81cbfeadb46a248964e3bb75cff83f",
+  "size": "1024x1024",
+  "refs": [
+   "Doozy/Examples/Materials/Effects/LightRay01.mat"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Textures/Misc/LightRay02.png",
+  "guid": "2b02214ec64f085428a3cb3e44a6d374",
+  "size": "1024x1024",
+  "refs": [
+   "Doozy/Examples/Materials/Effects/LightRay02.mat"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Textures/Misc/LightRay03.png",
+  "guid": "ced64313bee1c75418fd571037d8b6e2",
+  "size": "512x512",
+  "refs": [
+   "Doozy/Examples/Materials/Effects/LightRay03.mat"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Textures/Misc/NovaLine.png",
+  "guid": "64f13eb4d14d52f45a75c9e741dbbf8e",
+  "size": "512x512",
+  "refs": [
+   "Doozy/Examples/Materials/Effects/NovaLine.mat"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Textures/Misc/OFF Switch.png",
+  "guid": "6b3b53375f76e6a449437c28ea9abbfc",
+  "size": "353x352",
+  "refs": [
+   "Doozy/Examples/_Scenes/E8 - Quick Portals - Portrait - 2D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Textures/Misc/ON Switch.png",
+  "guid": "8ee902cd0b52e614492a1c1a28231fd6",
+  "size": "352x352",
+  "refs": [
+   "Doozy/Examples/_Scenes/E8 - Quick Portals - Portrait - 2D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Textures/Misc/Orb01.png",
+  "guid": "1b2970a114ab1614d99a18ce46d4f458",
+  "size": "512x512",
+  "refs": [
+   "Doozy/Examples/Materials/Effects/Orb01.mat"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Textures/Misc/Orb02.png",
+  "guid": "d771f7709ddd21f43a8d6ea0573d4f88",
+  "size": "512x512",
+  "refs": [
+   "Doozy/Examples/Materials/Effects/Orb02.mat"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Textures/Misc/Ring.png",
+  "guid": "a4280d58393322842afb10bcbcfc2a83",
+  "size": "512x512",
+  "refs": [
+   "Doozy/Examples/Materials/Effects/RingAdditive.mat",
+   "Doozy/Examples/Materials/Effects/RingAlphaBlended.mat"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Textures/Misc/SpriteGlow.png",
+  "guid": "1c62d9feb9569b44c8ed7a2f35c2abf9",
+  "size": "512x512",
+  "refs": [
+   "Doozy/Examples/Materials/SpriteGlow.mat",
+   "Doozy/Examples/Materials/SpriteGlowDark.mat"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Textures/Patterns/Pattern Hello.png",
+  "guid": "067329dbc9486fb4b9659cc03f5896c8",
+  "size": "512x512",
+  "refs": [
+   "Doozy/Examples/_Scenes/E1 - Start - Portrait - 2D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Textures/Shapes/Circle64px 1 Shadow.png",
+  "guid": "53376d46aa93495498e77d97f3dd13b2",
+  "size": "216x216",
+  "refs": [
+   "Doozy/Examples/Prefabs/Buttons/E5 - Button - Dummy.prefab",
+   "Doozy/Examples/_Scenes/E6 - Progressors - Landscape - 2D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Textures/Shapes/Circle64px 1.png",
+  "guid": "bb72f5ca984e00d44aff91ecb54c2487",
+  "size": "126x126",
+  "refs": [
+   "Doozy/Examples/Prefabs/Buttons/E5 - Button - Dummy.prefab"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Textures/Shapes/Circle64px 2 Shadow.png",
+  "guid": "0d5c6cb865fd4cd47bfede24903dfcaf",
+  "size": "174x174",
+  "refs": [
+   "Doozy/Examples/_Scenes/E1 - Start - Portrait - 2D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Textures/Shapes/Circle64px 2.png",
+  "guid": "c26a820b2129e2f4eb122efd27df5339",
+  "size": "128x128",
+  "refs": [
+   "Doozy/Examples/_Scenes/E1 - Start - Portrait - 2D.unity",
+   "Doozy/Examples/_Scenes/E4 - Drawer - Portrait - 2D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Textures/Shapes/Circle64px Stroke10px.png",
+  "guid": "6b0161e21a59dc14e96feff1ada41989",
+  "size": "128x128",
+  "refs": [
+   "Doozy/Examples/Prefabs/Popups/E11 - Popup 3.prefab"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Textures/Shapes/Circle64px Stroke5px.png",
+  "guid": "0dba7f4bcc17ba64a8acc762f75a6050",
+  "size": "128x128",
+  "refs": [
+   "Doozy/Examples/_Scenes/E10 - Animated Bars - Landscape - 2D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Textures/Shapes/CircleFull@1024px.png",
+  "guid": "82cff3e8c78c72949aaef188ed85a1bd",
+  "size": "1024x1024",
+  "refs": [
+   "Doozy/Examples/Prefabs/Popups/UIPopup - AllYourBase.prefab"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Textures/Shapes/CircleFull@128px.png",
+  "guid": "2dfd823fb2c10664d8255866ce6fc8f2",
+  "size": "128x128",
+  "refs": [
+   "Doozy/Examples/_Scenes/E13 - OrientationDetector - 2D.unity",
+   "Doozy/Examples/_Scenes/E2 - Simple App - Portrait - 2D.unity",
+   "Doozy/Examples/_Scenes/E6 - Progressors - Landscape - 2D.unity",
+   "Doozy/Examples/_Scenes/E9 - Slides - Landscape - 2D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Textures/Shapes/CircleFull@256px.png",
+  "guid": "721b460877bdbde40ac0d6f0be68e50d",
+  "size": "256x256",
+  "refs": [
+   "Doozy/Examples/Prefabs/Popups/UIPopup - AllYourBase.prefab",
+   "Doozy/Examples/_Scenes/E13 - OrientationDetector - 2D.unity",
+   "Doozy/Examples/_Scenes/E6 - Progressors - Landscape - 2D.unity",
+   "Doozy/Examples/_Scenes/E9 - Slides - Landscape - 2D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Textures/Shapes/CircleFull@32px.png",
+  "guid": "811eebb4a73c43946ac32beda30fb7b0",
+  "size": "32x32",
+  "refs": [
+   "Doozy/Examples/Prefabs/Buttons/E5 - Button - Dummy.prefab",
+   "Doozy/Examples/Prefabs/Popups/E11 - Popup 2.prefab",
+   "Doozy/Examples/Prefabs/Popups/E11 - Popup 3.prefab",
+   "Doozy/Examples/_Scenes/E11 - UIPopup - Landscape - 2D.unity",
+   "Doozy/Examples/_Scenes/E12 - UIPopupManager - Landscape - 2D.unity",
+   "Doozy/Examples/_Scenes/E4 - Drawer - Portrait - 2D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Textures/Shapes/CircleFull@48px.png",
+  "guid": "fe6f592823deaa347bdc4a1c0d11d146",
+  "size": "48x48",
+  "refs": [
+   "Doozy/Examples/_Scenes/E2 - Simple App - Portrait - 2D.unity",
+   "_Content/Scene/AndrewProtoScene.unity",
+   "_Content/Scene/AndrewProtoScene2.unity",
+   "_Content/Scene/AndrewProtoScene3.unity",
+   "_Content/Scenes/BasicCharacterScene.unity",
+   "_Content/Scenes/MainScene.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Textures/Shapes/CircleFull@64px.png",
+  "guid": "5c681baa8315ae5498a06165e2830f01",
+  "size": "64x64",
+  "refs": [
+   "Doozy/Examples/_Scenes/E10 - Animated Bars - Landscape - 2D.unity",
+   "Doozy/Examples/_Scenes/E3 - 3D Menu - Landscape - 3D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Textures/Shapes/CircleStroke_1@256px.png",
+  "guid": "da0c3f9e93985e24b81929e4da54aa7a",
+  "size": "256x256",
+  "refs": [
+   "Doozy/Examples/_Scenes/E13 - OrientationDetector - 2D.unity",
+   "Doozy/Examples/_Scenes/E6 - Progressors - Landscape - 2D.unity",
+   "Doozy/Examples/_Scenes/E9 - Slides - Landscape - 2D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Textures/Shapes/CircleStroke_1@32px.png",
+  "guid": "9c5bdc24aa0951c42a2dceeff84d4725",
+  "size": "32x32",
+  "refs": [
+   "Doozy/Examples/Prefabs/Buttons/E5 - Button - Dummy.prefab"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Textures/Shapes/CircleStroke_1@64px.png",
+  "guid": "03aa87c3476ecd448a28c3f60c6905ba",
+  "size": "64x64",
+  "refs": [
+   "Doozy/Examples/_Scenes/E3 - 3D Menu - Landscape - 3D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Textures/Shapes/CircleStroke_2@256px.png",
+  "guid": "2a93fedea62be3b4d92bffc95249eb77",
+  "size": "256x256",
+  "refs": [
+   "Doozy/Examples/_Scenes/E6 - Progressors - Landscape - 2D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Textures/Shapes/CircleStroke_3@256px.png",
+  "guid": "6fae51d777ea5bf48b9ae465efd0a7c3",
+  "size": "256x256",
+  "refs": [
+   "Doozy/Examples/_Scenes/E6 - Progressors - Landscape - 2D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Textures/Shapes/CircleStroke_4@256px.png",
+  "guid": "8696e3b06e07af74e8236cc098c1ced6",
+  "size": "256x256",
+  "refs": [
+   "Doozy/Examples/_Scenes/E6 - Progressors - Landscape - 2D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Textures/Shapes/CircleStroke_6@256px.png",
+  "guid": "94c30c9981e273a4b9531281e14b669a",
+  "size": "256x256",
+  "refs": [
+   "Doozy/Examples/_Scenes/E6 - Progressors - Landscape - 2D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Textures/Shapes/HexagonFull@64px.png",
+  "guid": "fd70a14ab85e0cc4997e84d1109fd250",
+  "size": "64x64",
+  "refs": [
+   "Doozy/Examples/_Scenes/E10 - Animated Bars - Landscape - 2D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Textures/Shapes/HexagonStroke_1@64px.png",
+  "guid": "8636ccdbc1667fc47a2081e3db416c72",
+  "size": "64x64",
+  "refs": [
+   "Doozy/Examples/_Scenes/E10 - Animated Bars - Landscape - 2D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Textures/Shapes/RoundedSquareFull@1024px.png",
+  "guid": "645fbbdae0ab29240b58b8df56c00e70",
+  "size": "1024x1024",
+  "refs": [
+   "Doozy/Examples/_Scenes/E8 - Quick Portals - Portrait - 2D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Textures/Shapes/RoundedSquareFull@128px.png",
+  "guid": "0490517f4669957428ec8e64adbaa64e",
+  "size": "128x128",
+  "refs": [
+   "Doozy/Examples/_Scenes/E4 - Drawer - Portrait - 2D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Textures/Shapes/RoundedSquareFull@256px.png",
+  "guid": "9b94915a9db59f944aecb5b4aed14e99",
+  "size": "256x256",
+  "refs": [
+   "Doozy/Examples/Prefabs/Popups/E11 - Popup 1.prefab",
+   "Doozy/Examples/Prefabs/Popups/E11 - Popup 2.prefab"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Textures/Shapes/RoundedSquareFull@48px.png",
+  "guid": "84f1c97d3f9137544a65b96c7352a10b",
+  "size": "48x48",
+  "refs": [
+   "Doozy/Examples/_Scenes/E8 - Quick Portals - Portrait - 2D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Textures/Shapes/RoundedSquareFull@96px.png",
+  "guid": "9eb5308365cb0f14bbe36489e093f970",
+  "size": "96x96",
+  "refs": [
+   "Doozy/Examples/Prefabs/Sliders/Animated Slider Blue.prefab",
+   "Doozy/Examples/Prefabs/Sliders/Animated Slider Gray.prefab",
+   "Doozy/Examples/Prefabs/Sliders/Animated Slider Orange.prefab",
+   "Doozy/Examples/Prefabs/Sliders/Animated Slider Purple.prefab",
+   "Doozy/Examples/Prefabs/Sliders/Animated Slider Red.prefab",
+   "Doozy/Examples/Prefabs/Sliders/Animated Slider Teal.prefab",
+   "Doozy/Examples/Prefabs/Sliders/Animated Slider Yellow.prefab",
+   "Doozy/Examples/_Scenes/E7 - Progressors Advanced - Landscape - 3D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Textures/Shapes/RoundedTriangleFull@48px.png",
+  "guid": "a654033036a4e824a8c586887bbacac8",
+  "size": "48x48",
+  "refs": [
+   "Doozy/Examples/_Scenes/E8 - Quick Portals - Portrait - 2D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Textures/Shapes/RoundedTriangleFull@64px.png",
+  "guid": "6b1924d7f47c58e4bb038ba1d2751b8e",
+  "size": "64x64",
+  "refs": [
+   "Doozy/Examples/_Scenes/E10 - Animated Bars - Landscape - 2D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Textures/Shapes/RoundedTriangleStroke_1@64px.png",
+  "guid": "28c472ca0505b5e47b0b9997d6232472",
+  "size": "64x64",
+  "refs": [
+   "Doozy/Examples/_Scenes/E10 - Animated Bars - Landscape - 2D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Textures/Shapes/Square Rounded10px.png",
+  "guid": "f38987b2f12030947bea58483e18ce1a",
+  "size": "126x126",
+  "refs": [
+   "Doozy/Examples/_Scenes/E8 - Quick Portals - Portrait - 2D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Textures/Shapes/SquareFull@128px.png",
+  "guid": "0a3d8838b7b89e745b9c0dc7c01f2009",
+  "size": "128x128",
+  "refs": [
+   "Doozy/Examples/Prefabs/Buttons/E5 - Button - Dummy.prefab"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Textures/Shapes/SquareFull@24px.png",
+  "guid": "416bf3dae64cfdd48904b4d8776bbce7",
+  "size": "24x24",
+  "refs": [
+   "Doozy/Examples/_Scenes/E11 - UIPopup - Landscape - 2D.unity",
+   "Doozy/Examples/_Scenes/E12 - UIPopupManager - Landscape - 2D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Textures/Shapes/SquareFull@32px.png",
+  "guid": "15dd4feeef2a2044fa81f5aead5c5355",
+  "size": "32x32",
+  "refs": [
+   "Doozy/Examples/_Scenes/E2 - Simple App - Portrait - 2D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Textures/Shapes/SquareFull@48px.png",
+  "guid": "d0b6f38fbbad5384db8ce66ce5d6f660",
+  "size": "48x48",
+  "refs": [
+   "Doozy/Examples/_Scenes/E2 - Simple App - Portrait - 2D.unity",
+   "Doozy/Examples/_Scenes/E7 - Progressors Advanced - Landscape - 3D.unity",
+   "_Content/Scene/AndrewProtoScene.unity",
+   "_Content/Scene/AndrewProtoScene2.unity",
+   "_Content/Scene/AndrewProtoScene3.unity",
+   "_Content/Scenes/BasicCharacterScene.unity",
+   "_Content/Scenes/MainScene.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Textures/Shapes/SquareFull@96px.png",
+  "guid": "3834c6d00860f49468a0a6d8f76be73d",
+  "size": "96x96",
+  "refs": [
+   "Doozy/Examples/_Scenes/E6 - Progressors - Landscape - 2D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Textures/Shapes/SquareStroke_1@96px.png",
+  "guid": "185a74a796b9e7342a1b22702fdefbad",
+  "size": "96x96",
+  "refs": [
+   "Doozy/Examples/_Scenes/E6 - Progressors - Landscape - 2D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Textures/Skybox/1.png",
+  "guid": "b9d479250e7ac0547a32dc79c6ced1de",
+  "size": "1024x1024",
+  "refs": [
+   "Doozy/Examples/Materials/Skybox/BlueSkybox.mat"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Textures/Skybox/2.png",
+  "guid": "44ff503ef0db1a240b2694969d266d9a",
+  "size": "1024x1024",
+  "refs": [
+   "Doozy/Examples/Materials/Skybox/BlueSkybox.mat"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Textures/Skybox/3.png",
+  "guid": "de1b95d3444c8b145ba0dc400c9860b8",
+  "size": "1024x1024",
+  "refs": [
+   "Doozy/Examples/Materials/Skybox/BlueSkybox.mat"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Textures/Skybox/4.png",
+  "guid": "520b919af3afcc643b5d707d95558218",
+  "size": "1024x1024",
+  "refs": [
+   "Doozy/Examples/Materials/Skybox/BlueSkybox.mat"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Textures/Skybox/5.png",
+  "guid": "f4e339a9935fe0948a5bfa56982dddd9",
+  "size": "1024x1024",
+  "refs": [
+   "Doozy/Examples/Materials/Skybox/BlueSkybox.mat"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Textures/Skybox/6.png",
+  "guid": "f521aa7a939e70d42a5bd1122a2a15f1",
+  "size": "1024x1024",
+  "refs": [
+   "Doozy/Examples/Materials/Skybox/BlueSkybox.mat"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Textures/Wallpapers/Wallpaper 11.png",
+  "guid": "dde11ed27ce46c54b9bf4ff405a414c9",
+  "size": "2560x1080",
+  "refs": [
+   "Doozy/Examples/_Scenes/E4 - Drawer - Portrait - 2D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Textures/Wallpapers/Wallpaper 12.png",
+  "guid": "682a475668bcb874899bcf86a3b5a87f",
+  "size": "1920x1080",
+  "refs": [
+   "Doozy/Examples/_Scenes/E2 - Simple App - Portrait - 2D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Examples/Textures/Wallpapers/Wallpaper 15.png",
+  "guid": "9b25649f555f1b34199ee9164f0ac791",
+  "size": "1280x1280",
+  "refs": [
+   "Doozy/Examples/_Scenes/E8 - Quick Portals - Portrait - 2D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Logos/Doozy Entertainment/Logo - Doozy Entertainment.png",
+  "guid": "0c220fe1cabb7df4c9edcb277e5dbb0c",
+  "size": "512x512",
+  "refs": [
+   "Doozy/Examples/Prefabs/Buttons/E5 - Button - Dummy.prefab"
+  ]
+ },
+ {
+  "path": "Doozy/Logos/DoozyUI/Logo - DoozyUI - IconDark.png",
+  "guid": "c6e83b049b379e945ab96dc10ba723ea",
+  "size": "512x512",
+  "refs": [
+   "Doozy/Examples/_Scenes/E1 - Start - Portrait - 2D.unity",
+   "Doozy/Examples/_Scenes/E4 - Drawer - Portrait - 2D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Logos/DoozyUI/Logo - DoozyUI - IconLight.png",
+  "guid": "9c0f0548f29fb834b867535835ab8652",
+  "size": "512x512",
+  "refs": [
+   "Doozy/Examples/_Scenes/E3 - 3D Menu - Landscape - 3D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Logos/DoozyUI/Logo - DoozyUI - LogoCompactDark.png",
+  "guid": "6e2e15c2232ad6641b420466ede3eee1",
+  "size": "512x512",
+  "refs": [
+   "Doozy/Examples/_Scenes/E1 - Start - Portrait - 2D.unity",
+   "Doozy/Examples/_Scenes/E3 - 3D Menu - Landscape - 3D.unity",
+   "Doozy/Examples/_Scenes/E4 - Drawer - Portrait - 2D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Logos/DoozyUI/Logo - DoozyUI - LogoWideDark.png",
+  "guid": "ab0a9ea0fe53dd84f84eedb143fddbda",
+  "size": "512x512",
+  "refs": [
+   "Doozy/Examples/_Scenes/E8 - Quick Portals - Portrait - 2D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Logos/Nody/Logo - Nody - IconWhite.png",
+  "guid": "8f8e4f14f7a3bc34e98eda0999a3eb51",
+  "size": "512x512",
+  "refs": [
+   "Doozy/Examples/_Scenes/E1 - Start - Portrait - 2D.unity",
+   "Doozy/Examples/_Scenes/E4 - Drawer - Portrait - 2D.unity",
+   "Doozy/Examples/_Scenes/E5 - Animated Button - Landscape - 2D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Logos/Nody/Logo - Nody - IconWhiteLightBlue.png",
+  "guid": "baddc4d5a407ac54ebcd64aa92d39479",
+  "size": "512x512",
+  "refs": [
+   "Doozy/Examples/_Scenes/E3 - 3D Menu - Landscape - 3D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Logos/Nody/Logo - Nody - LogoCompactLightBlue.png",
+  "guid": "c2910fa38ee285a40afc4caa5c864efe",
+  "size": "512x512",
+  "refs": [
+   "Doozy/Examples/_Scenes/E4 - Drawer - Portrait - 2D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Logos/Nody/Logo - Nody - WordmarkLightBlue.png",
+  "guid": "5bc790e3bbb60084baa2c21ce3cdea79",
+  "size": "512x512",
+  "refs": [
+   "Doozy/Examples/_Scenes/E1 - Start - Portrait - 2D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Logos/Soundy/Logo - Soundy - IconOrange.png",
+  "guid": "ade4792d88c8ad5438ec501356c5ffa9",
+  "size": "512x512",
+  "refs": [
+   "Doozy/Examples/_Scenes/E3 - 3D Menu - Landscape - 3D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Logos/Soundy/Logo - Soundy - IconWhite.png",
+  "guid": "8b73b89d4d4523240921b43366ae98b9",
+  "size": "512x512",
+  "refs": [
+   "Doozy/Examples/_Scenes/E1 - Start - Portrait - 2D.unity",
+   "Doozy/Examples/_Scenes/E4 - Drawer - Portrait - 2D.unity",
+   "Doozy/Examples/_Scenes/E5 - Animated Button - Landscape - 2D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Logos/Soundy/Logo - Soundy - LogoCompactOrange.png",
+  "guid": "5e10b43d2b58f0241b9231fcbe25fd03",
+  "size": "512x512",
+  "refs": [
+   "Doozy/Examples/_Scenes/E4 - Drawer - Portrait - 2D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Logos/Soundy/Logo - Soundy - WordmarkOrange.png",
+  "guid": "b4cfe78f50a3cf84e841a683656c2cd4",
+  "size": "512x512",
+  "refs": [
+   "Doozy/Examples/_Scenes/E1 - Start - Portrait - 2D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Logos/Touchy/Logo - Touchy - IconGreen.png",
+  "guid": "178a5ee6b44936b48b839529ab10c803",
+  "size": "512x512",
+  "refs": [
+   "Doozy/Examples/_Scenes/E3 - 3D Menu - Landscape - 3D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Logos/Touchy/Logo - Touchy - IconWhite.png",
+  "guid": "953540b9a763d1140b71908f1f7116d4",
+  "size": "512x512",
+  "refs": [
+   "Doozy/Examples/_Scenes/E1 - Start - Portrait - 2D.unity",
+   "Doozy/Examples/_Scenes/E4 - Drawer - Portrait - 2D.unity",
+   "Doozy/Examples/_Scenes/E5 - Animated Button - Landscape - 2D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Logos/Touchy/Logo - Touchy - LogoCompactGreen.png",
+  "guid": "5ec4bf210d7036f419b500306f7a7041",
+  "size": "512x512",
+  "refs": [
+   "Doozy/Examples/_Scenes/E4 - Drawer - Portrait - 2D.unity"
+  ]
+ },
+ {
+  "path": "Doozy/Logos/Touchy/Logo - Touchy - WordmarkGreen.png",
+  "guid": "03eff29d3f3b5c94b9dc49473bdfc1f4",
+  "size": "512x512",
+  "refs": [
+   "Doozy/Examples/_Scenes/E1 - Start - Portrait - 2D.unity"
+  ]
+ },
+ {
+  "path": "Feel/MMFeedbacks/Demos/MMFeedbacksDemo/Textures/FeedbacksDemo1px.png",
+  "guid": "a9fd44c7daf773c489b86519d261b198",
+  "size": "1x1",
+  "refs": [
+   "Feel/MMFeedbacks/Demos/MMFeedbacksDemo/MMF_PlayerDemo.unity",
+   "Feel/MMFeedbacks/Demos/MMFeedbacksDemo/MMFeedbacksDemo.unity",
+   "Feel/MMFeedbacks/Demos/MMFeedbacksDemo/UI/Button.prefab",
+   "Feel/MMFeedbacks/Demos/SequencingDemo/SequencerDemo.unity"
+  ]
+ },
+ {
+  "path": "Feel/MMFeedbacks/Demos/MMFeedbacksDemo/Textures/FeedbacksDemoFaderMask.png",
+  "guid": "bdd6c77f3b6358b4797992581e75bd64",
+  "size": "512x512",
+  "refs": [
+   "Feel/MMFeedbacks/Demos/MMFeedbacksDemo/MMF_PlayerDemo.unity",
+   "Feel/MMFeedbacks/Demos/MMFeedbacksDemo/MMFeedbacksDemo.unity"
+  ]
+ },
+ {
+  "path": "Feel/MMFeedbacks/Demos/MMFeedbacksDemo/Textures/FeedbacksDemoGhost.png",
+  "guid": "6fd0b649401ca5b419a5ebf5df170c0f",
+  "size": "24x24",
+  "refs": [
+   "Feel/MMFeedbacks/Demos/MMFeedbacksDemo/MMF_PlayerDemo.unity",
+   "Feel/MMFeedbacks/Demos/MMFeedbacksDemo/MMFeedbacksDemo.unity"
+  ]
+ },
+ {
+  "path": "Feel/MMFeedbacks/Demos/MMFeedbacksDemo/Textures/Paper/PaperCol.png",
+  "guid": "92ea895d681c10a4d9d9c279d63a9c87",
+  "size": "2048x2048",
+  "refs": [
+   "Feel/MMFeedbacks/Demos/MMFeedbacksDemo/Materials/FeedbacksDemoDudeBody.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMFeedbacks/Demos/MMFeedbacksDemo/Textures/Paper/PaperDisp.png",
+  "guid": "d2f55d20cd432914583e1c23ce001291",
+  "size": "2048x2048",
+  "refs": [
+   "Feel/MMFeedbacks/Demos/MMFeedbacksDemo/Materials/FeedbacksDemoBackgroundCube.mat",
+   "Feel/MMFeedbacks/Demos/MMFeedbacksDemo/Materials/FeedbacksDemoBurger.mat",
+   "Feel/MMFeedbacks/Demos/MMFeedbacksDemo/Materials/FeedbacksDemoCheese.mat",
+   "Feel/MMFeedbacks/Demos/MMFeedbacksDemo/Materials/FeedbacksDemoCupcakeMaterial.mat",
+   "Feel/MMFeedbacks/Demos/MMFeedbacksDemo/Materials/FeedbacksDemoDudeBody.mat",
+   "Feel/MMFeedbacks/Demos/MMFeedbacksDemo/Materials/FeedbacksDemoEyes.mat",
+   "Feel/MMFeedbacks/Demos/MMFeedbacksDemo/Materials/FeedbacksDemoGreen.mat",
+   "Feel/MMFeedbacks/Demos/MMFeedbacksDemo/Materials/FeedbacksDemoRed.mat",
+   "Feel/MMFeedbacks/Demos/MMFeedbacksDemo/Materials/FeedbacksDemoSteak.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMFeedbacks/Demos/MMFeedbacksDemo/Textures/Paper/PaperNormal.png",
+  "guid": "8f1ed309a298a2742b829de2033346ab",
+  "size": "2048x2048",
+  "refs": [
+   "Feel/MMFeedbacks/Demos/MMFeedbacksDemo/Materials/FeedbacksDemoBackgroundCube.mat",
+   "Feel/MMFeedbacks/Demos/MMFeedbacksDemo/Materials/FeedbacksDemoBurger.mat",
+   "Feel/MMFeedbacks/Demos/MMFeedbacksDemo/Materials/FeedbacksDemoCheese.mat",
+   "Feel/MMFeedbacks/Demos/MMFeedbacksDemo/Materials/FeedbacksDemoCupcakeMaterial.mat",
+   "Feel/MMFeedbacks/Demos/MMFeedbacksDemo/Materials/FeedbacksDemoDudeBody.mat",
+   "Feel/MMFeedbacks/Demos/MMFeedbacksDemo/Materials/FeedbacksDemoEyes.mat",
+   "Feel/MMFeedbacks/Demos/MMFeedbacksDemo/Materials/FeedbacksDemoGreen.mat",
+   "Feel/MMFeedbacks/Demos/MMFeedbacksDemo/Materials/FeedbacksDemoGround.mat",
+   "Feel/MMFeedbacks/Demos/MMFeedbacksDemo/Materials/FeedbacksDemoGroundRocks.mat",
+   "Feel/MMFeedbacks/Demos/MMFeedbacksDemo/Materials/FeedbacksDemoRed.mat",
+   "Feel/MMFeedbacks/Demos/MMFeedbacksDemo/Materials/FeedbacksDemoSteak.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMFeedbacks/Demos/MMFeedbacksDemo/Textures/Paper/PaperRoughness.png",
+  "guid": "40c906fd3abf32a4b81655aee35391a1",
+  "size": "2048x2048",
+  "refs": [
+   "Feel/MMFeedbacks/Demos/MMFeedbacksDemo/Materials/FeedbacksDemoBackgroundCube.mat",
+   "Feel/MMFeedbacks/Demos/MMFeedbacksDemo/Materials/FeedbacksDemoBurger.mat",
+   "Feel/MMFeedbacks/Demos/MMFeedbacksDemo/Materials/FeedbacksDemoCheese.mat",
+   "Feel/MMFeedbacks/Demos/MMFeedbacksDemo/Materials/FeedbacksDemoCupcakeMaterial.mat",
+   "Feel/MMFeedbacks/Demos/MMFeedbacksDemo/Materials/FeedbacksDemoDudeBody.mat",
+   "Feel/MMFeedbacks/Demos/MMFeedbacksDemo/Materials/FeedbacksDemoEyes.mat",
+   "Feel/MMFeedbacks/Demos/MMFeedbacksDemo/Materials/FeedbacksDemoGreen.mat",
+   "Feel/MMFeedbacks/Demos/MMFeedbacksDemo/Materials/FeedbacksDemoRed.mat",
+   "Feel/MMFeedbacks/Demos/MMFeedbacksDemo/Materials/FeedbacksDemoSteak.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Carpet05_AO.png",
+  "guid": "e9550ef65f0959f428a45ae2fac13a4f",
+  "size": "512x512",
+  "refs": [
+   "Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerCarpet05.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Carpet05_col.png",
+  "guid": "2e3ff3919f6749446b2aed1782b493ce",
+  "size": "512x512",
+  "refs": [
+   "Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerCarpet05.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Carpet05_nrm.png",
+  "guid": "7a89cefc082216742966047ee0052a69",
+  "size": "512x512",
+  "refs": [
+   "Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerCarpet05.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Carpet05_rgh.png",
+  "guid": "83247f4004c68e648b3143b05c601da4",
+  "size": "512x512",
+  "refs": [
+   "Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerCarpet05.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Carpet06_AO.png",
+  "guid": "1ee7859e9ba2b4d4488e305a8553cdeb",
+  "size": "512x512",
+  "refs": [
+   "Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerCarpet06.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Carpet06_col.png",
+  "guid": "0a5a24e49e8b5814ebe400a0f609cf27",
+  "size": "512x512",
+  "refs": [
+   "Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerCarpet06.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Carpet06_nrm.png",
+  "guid": "0fb31f9631a9bf2449ce788f78d4542e",
+  "size": "512x512",
+  "refs": [
+   "Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerCarpet06.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Carpet06_rgh.png",
+  "guid": "f9313ad493a07844cb370af0ece869e9",
+  "size": "512x512",
+  "refs": [
+   "Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerCarpet06.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Carpet10_AO.png",
+  "guid": "47ca88de8fe71724b854236576b6ddee",
+  "size": "512x512",
+  "refs": [
+   "Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerCarpet.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Carpet10_col.png",
+  "guid": "266fdb673ee304446a348171d871e1c5",
+  "size": "512x512",
+  "refs": [
+   "Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerCarpet.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Carpet10_nrm.png",
+  "guid": "022000643ebc349459ef7b825a034aaa",
+  "size": "512x512",
+  "refs": [
+   "Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerCarpet.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Carpet10_rgh.png",
+  "guid": "1d7e87b93dabcd74fae662c411444686",
+  "size": "512x512",
+  "refs": [
+   "Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerCarpet.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Chip03_col.png",
+  "guid": "b1c4826a9c46eef40a5ecdf4fda06c0f",
+  "size": "512x512",
+  "refs": [
+   "Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerChip.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Chip03_met.png",
+  "guid": "a6279a0665b96ba44957b1db2909ad8c",
+  "size": "512x512",
+  "refs": [
+   "Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerChip.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Chip03_nrm.png",
+  "guid": "bf448ff228ce0954da475e30e2a79e6e",
+  "size": "512x512",
+  "refs": [
+   "Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerChip.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMFeedbacks/Demos/SequencingDemo/Textures/ChristmasTreeOrnament01_col.png",
+  "guid": "5c8f179e332547d4f8b75a7f84edb510",
+  "size": "512x512",
+  "refs": [
+   "Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerChristmasTree.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMFeedbacks/Demos/SequencingDemo/Textures/ChristmasTreeOrnament01_met.png",
+  "guid": "df3bc9f5c2528c64b8492d7e3dce227e",
+  "size": "512x512",
+  "refs": [
+   "Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerChristmasTree.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMFeedbacks/Demos/SequencingDemo/Textures/ChristmasTreeOrnament01_nrm.png",
+  "guid": "7a41eb3cf9c96bb4fa0ca4a5834ca754",
+  "size": "512x512",
+  "refs": [
+   "Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerChristmasTree.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Fabric06_col.png",
+  "guid": "e560f3ce64204ea42b2e54147a44a115",
+  "size": "512x512",
+  "refs": [
+   "Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerFabric06.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Fabric06_mask.png",
+  "guid": "8f409f40d21e18e4e8e184336d19cbeb",
+  "size": "512x512",
+  "refs": [
+   "Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerFabric06.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Fabric06_nrm.png",
+  "guid": "5563bc4dd4fc42c498a2d87fe7f74008",
+  "size": "512x512",
+  "refs": [
+   "Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerFabric06.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Fabric06_rgh.png",
+  "guid": "8e268d5085d69094b9f39e928a6bf0af",
+  "size": "512x512",
+  "refs": [
+   "Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerFabric06.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Fabric09_AO.png",
+  "guid": "d09b7123f481ae449b957b670044b425",
+  "size": "512x512",
+  "refs": [
+   "Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerFabric09.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Fabric09_col.png",
+  "guid": "e1f4bc00167c7604eb9c09d119ade645",
+  "size": "512x512",
+  "refs": [
+   "Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerFabric09.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Fabric09_mask1.png",
+  "guid": "1901da16b3cb84c4ca3e82cf4b9debad",
+  "size": "512x512",
+  "refs": [
+   "Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerFabric09.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Fabric09_mask2.png",
+  "guid": "654d169c76f317c459a7fc6530e3ada0",
+  "size": "512x512",
+  "refs": [
+   "Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerFabric09.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Fabric09_nrm.png",
+  "guid": "9396d0fe95f11db4c99c3403ea2912be",
+  "size": "512x512",
+  "refs": [
+   "Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerFabric09.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Fabric09_rgh.png",
+  "guid": "fbb908c6b3b2e42468f2e036760651cf",
+  "size": "512x512",
+  "refs": [
+   "Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerFabric09.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Facade02_col.png",
+  "guid": "8082b586364e1004bb6374a5c9110eb3",
+  "size": "512x512",
+  "refs": [
+   "Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerFacade.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Facade02_emi.png",
+  "guid": "e94aeab608be8764faed1b8a9595228f",
+  "size": "512x512",
+  "refs": [
+   "Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerFacade.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Facade02_mask.png",
+  "guid": "925913603f5ff4247b0eb934ea908dc0",
+  "size": "512x512",
+  "refs": [
+   "Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerFacade.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Facade02_met.png",
+  "guid": "78f0362f9fdbe4b4f9323fcf5f956bfa",
+  "size": "512x512",
+  "refs": [
+   "Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerFacade.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Facade02_nrm.png",
+  "guid": "7265ff7f2929b8f4b95685c795b5dfd0",
+  "size": "512x512",
+  "refs": [
+   "Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerFacade.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Metal03_col.png",
+  "guid": "27ac4d418f8c1f741b076e8d203aa642",
+  "size": "512x512",
+  "refs": [
+   "Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerMetal.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Metal03_met.png",
+  "guid": "95cef9375c8075846ae9e896137453e6",
+  "size": "512x512",
+  "refs": [
+   "Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerMetal.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Metal03_nrm.png",
+  "guid": "8ca0015824b8de04ca5bb02b8bb335ab",
+  "size": "512x512",
+  "refs": [
+   "Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerMetal.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMFeedbacks/Demos/SequencingDemo/Textures/PaintedMetal02_col.png",
+  "guid": "4229181c105e0794a90ed8031ed963a3",
+  "size": "512x512",
+  "refs": [
+   "Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerPaintedMetal.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMFeedbacks/Demos/SequencingDemo/Textures/PaintedMetal02_mask.png",
+  "guid": "16da1d1a37b324c488b16e2b6de1f689",
+  "size": "512x512",
+  "refs": [
+   "Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerPaintedMetal.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMFeedbacks/Demos/SequencingDemo/Textures/PaintedMetal02_met.png",
+  "guid": "10e7c81bccf528b468314ffae2d979ee",
+  "size": "512x512",
+  "refs": [
+   "Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerPaintedMetal.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMFeedbacks/Demos/SequencingDemo/Textures/PaintedMetal02_nrm.png",
+  "guid": "8e983a233b16b3a42ae42643b835e7e0",
+  "size": "512x512",
+  "refs": [
+   "Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerPaintedMetal.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Tiles12_col.png",
+  "guid": "939781b433a8cfb43a425a4ccd962df7",
+  "size": "512x512",
+  "refs": [
+   "Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerTiles12.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Tiles12_nrm.png",
+  "guid": "fe457f6a83be24b4e864d3cf8bcef5da",
+  "size": "512x512",
+  "refs": [
+   "Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerTiles12.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Tiles12_rgh.png",
+  "guid": "bab3fe9fa1463de45989e98dbd99b341",
+  "size": "512x512",
+  "refs": [
+   "Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerTiles12.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Tiles31_col.png",
+  "guid": "734013d605d55424599c8451053b00cc",
+  "size": "512x512",
+  "refs": [
+   "Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerTiles31.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Tiles31_nrm.png",
+  "guid": "7ea3158ed21ffd042aaf638fc95dd240",
+  "size": "512x512",
+  "refs": [
+   "Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerTiles31.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Tiles31_rgh.png",
+  "guid": "130738348661b614a91b65ab8a83e0d4",
+  "size": "512x512",
+  "refs": [
+   "Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerTiles31.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Tiles33_col.png",
+  "guid": "3dc850ab82cbc9547b13c66d1f0fcc50",
+  "size": "512x512",
+  "refs": [
+   "Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerTiles33.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Tiles33_nrm.png",
+  "guid": "6e91e6783d739a94abca9fdfa7eaf699",
+  "size": "512x512",
+  "refs": [
+   "Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerTiles33.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Tiles33_rgh.png",
+  "guid": "b8e96cfd936058e4aa0968a82df57eb2",
+  "size": "512x512",
+  "refs": [
+   "Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerTiles33.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Tiles44_col.png",
+  "guid": "eba09c7fb206e1b47b85a4ffce19e895",
+  "size": "512x512",
+  "refs": [
+   "Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerTiles44.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Tiles44_nrm.png",
+  "guid": "a7dc2191a69cc8540ab9dbbf535759bb",
+  "size": "512x512",
+  "refs": [
+   "Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerTiles44.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Tiles44_rgh.png",
+  "guid": "26b6cbb95d0d71c4cb728778641aec2b",
+  "size": "512x512",
+  "refs": [
+   "Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerTiles44.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Tiles60_col.png",
+  "guid": "5c72a4623f4c14a408e5a1fbac028750",
+  "size": "512x512",
+  "refs": [
+   "Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerTiles60.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Tiles60_met.png",
+  "guid": "698239a48cf01994a923714e732512f7",
+  "size": "512x512",
+  "refs": [
+   "Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerTiles60.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Tiles60_nrm.png",
+  "guid": "9c2c3a0d3e1585f4eb9aa69d59cf56cf",
+  "size": "512x512",
+  "refs": [
+   "Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerTiles60.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Tiles65_AO.png",
+  "guid": "23e7ff831b2236a49850ade7b52c289e",
+  "size": "512x512",
+  "refs": [
+   "Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerTiles65.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Tiles65_col.png",
+  "guid": "7118ba5396a068440bdd06e9b3cc0cd6",
+  "size": "512x512",
+  "refs": [
+   "Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerTiles65.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Tiles65_nrm.png",
+  "guid": "b5cb769873586c046b1a5cf63ef40b60",
+  "size": "512x512",
+  "refs": [
+   "Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerTiles65.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Tiles65_rgh.png",
+  "guid": "9809de1c8429da944ad5ec32a1422fba",
+  "size": "512x512",
+  "refs": [
+   "Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerTiles65.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Tiles67_AO.png",
+  "guid": "bb5ae95fa892a584b9362792bc634f5b",
+  "size": "512x512",
+  "refs": [
+   "Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerTiles67.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Tiles67_col.png",
+  "guid": "609fbda0985973b48aa7d0448b24e8ac",
+  "size": "512x512",
+  "refs": [
+   "Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerTiles67.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Tiles67_nrm.png",
+  "guid": "b1d5d990d8e6a10479fa4b29ada5f39f",
+  "size": "512x512",
+  "refs": [
+   "Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerTiles67.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Tiles67_rgh.png",
+  "guid": "81aaf5eefb032aa4e8dc07ad882e42f3",
+  "size": "512x512",
+  "refs": [
+   "Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerTiles67.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Tiles69_AO.png",
+  "guid": "a0f66098c829e3744add65091aeac085",
+  "size": "512x512",
+  "refs": [
+   "Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerTiles69.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Tiles69_col.png",
+  "guid": "ee0ae448e8c5d5d448cec42ba716ed21",
+  "size": "512x512",
+  "refs": [
+   "Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerTiles69.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Tiles69_nrm.png",
+  "guid": "378a722c891e7a742a03ee57b9fa1be6",
+  "size": "512x512",
+  "refs": [
+   "Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerTiles69.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Tiles69_rgh.png",
+  "guid": "da1195d243f74554195ee7568ec1373f",
+  "size": "512x512",
+  "refs": [
+   "Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerTiles69.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMFeedbacks/Demos/SequencingDemo/Textures/WoodFloor20_AO.png",
+  "guid": "ac27ec79828ddda4c84c0082f1942674",
+  "size": "512x512",
+  "refs": [
+   "Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerWood.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMFeedbacks/Demos/SequencingDemo/Textures/WoodFloor20_col.png",
+  "guid": "5e2d4bd257111184fac38551fe737f22",
+  "size": "512x512",
+  "refs": [
+   "Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerWood.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMFeedbacks/Demos/SequencingDemo/Textures/WoodFloor20_nrm.png",
+  "guid": "b5df4436be87f0c45b5a748557d9353a",
+  "size": "512x512",
+  "refs": [
+   "Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerWood.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMFeedbacks/Demos/SequencingDemo/Textures/WoodFloor20_rgh.png",
+  "guid": "42b2a15773865f847ad2ae0a8b3297f6",
+  "size": "512x512",
+  "refs": [
+   "Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerWood.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMTools/Demos/MMBezierLineRenderer/MMBezierLineRendererDemoDude.png",
+  "guid": "0e4040556b24d6040826b165baa18a21",
+  "size": "512x512",
+  "refs": [
+   "Feel/MMTools/Demos/MMBezierLineRenderer/MMBezierLineRenderer.unity"
+  ]
+ },
+ {
+  "path": "Feel/MMTools/Demos/MMBezierLineRenderer/MMBezierLineRendererDemoDudeHand.png",
+  "guid": "3eb4421e0ac10aa488e44538963f00e5",
+  "size": "128x128",
+  "refs": [
+   "Feel/MMTools/Demos/MMBezierLineRenderer/MMBezierLineRenderer.unity"
+  ]
+ },
+ {
+  "path": "Feel/MMTools/Demos/MMControls/Sprites/MMControlsDemoSpritesheet.png",
+  "guid": "358b5d9f23bc9413e87c9948acc67ee1",
+  "size": "1024x1024",
+  "refs": [
+   "Feel/MMTools/Demos/MMControls/MMControlsDemo.unity"
+  ]
+ },
+ {
+  "path": "Feel/MMTools/Demos/MMTween/Textures/PlotterAxis.png",
+  "guid": "cdbaf105b9f815b4cb8bab94c303595a",
+  "size": "2048x2048",
+  "refs": [
+   "Feel/MMTools/Demos/MMTween/Prefabs/PlotterAxisCanvas.prefab"
+  ]
+ },
+ {
+  "path": "Feel/MMTools/Tools/MMAchievements/Sprites/AchievementBackground.png",
+  "guid": "cecdbf60b0c9d47c9a26b99a41425de0",
+  "size": "512x128",
+  "refs": [
+   "Feel/MMTools/Tools/MMAchievements/Prefabs/AchievementDisplay.prefab",
+   "Feel/MMTools/Tools/MMAchievements/Resources/AchievementDisplay.prefab"
+  ]
+ },
+ {
+  "path": "Feel/MMTools/Tools/MMAchievements/Sprites/AchievementBackgroundUnlocked.png",
+  "guid": "c379ef0fb8ae144a5b0a0b1d0c02d125",
+  "size": "512x128",
+  "refs": [
+   "Feel/MMTools/Tools/MMAchievements/Prefabs/AchievementDisplay.prefab",
+   "Feel/MMTools/Tools/MMAchievements/Resources/AchievementDisplay.prefab"
+  ]
+ },
+ {
+  "path": "Feel/MMTools/Tools/MMAchievements/Sprites/AchievementIcon.png",
+  "guid": "16a86a7f581fc4dfb953e0df8ad3ecac",
+  "size": "128x128",
+  "refs": [
+   "Feel/MMTools/Tools/MMAchievements/Prefabs/AchievementDisplay.prefab",
+   "Feel/MMTools/Tools/MMAchievements/Resources/AchievementDisplay.prefab"
+  ]
+ },
+ {
+  "path": "Feel/MMTools/Tools/MMDebugMenu/Sprites/MMDebugMenuSpritesheet.png",
+  "guid": "72f7a32ac9c7676409eb438757bc6b4a",
+  "size": "1024x1024",
+  "refs": [
+   "Feel/MMTools/Tools/MMDebugMenu/Prefabs/MMDebugMenu.prefab",
+   "Feel/MMTools/Tools/MMDebugMenu/Prefabs/MMDebugMenuButtonBorder.prefab",
+   "Feel/MMTools/Tools/MMDebugMenu/Prefabs/MMDebugMenuCheckbox.prefab",
+   "Feel/MMTools/Tools/MMDebugMenu/Prefabs/MMDebugMenuChoicesThree.prefab",
+   "Feel/MMTools/Tools/MMDebugMenu/Prefabs/MMDebugMenuChoicesTwo.prefab",
+   "Feel/MMTools/Tools/MMDebugMenu/Prefabs/MMDebugMenuSlider.prefab",
+   "Feel/MMTools/Tools/MMDebugMenu/Prefabs/MMDebugMenuTab.prefab",
+   "Feel/MMTools/Tools/MMDebugMenu/Prefabs/MMDebugTouchDisplayPrefab.prefab"
+  ]
+ },
+ {
+  "path": "Feel/MMTools/Tools/MMDebugOnScreen/Sprites/MMLogo16x16.png",
+  "guid": "0a9d566b902c9a84087bf3ca3a178e6b",
+  "size": "32x32",
+  "refs": [
+   "Feel/MMTools/Tools/MMDebugOnScreen/Resources/MMDebugOnScreenConsole.prefab"
+  ]
+ },
+ {
+  "path": "Feel/MMTools/Tools/MMGUI/Sprites/MMTools_GUI_1x1.png",
+  "guid": "aff4855d499cb7646b344323f4129b58",
+  "size": "1x1",
+  "refs": [
+   "Feel/MMFeedbacks/Demos/MMFeedbacksDemo/MMF_PlayerDemo.unity",
+   "Feel/MMFeedbacks/Demos/MMFeedbacksDemo/MMFeedbacksDemo.unity",
+   "Feel/MMTools/Tools/MMSceneLoading/LoadingScreens/MMAdditiveLoadingScreen.unity",
+   "Feel/MMTools/Tools/MMSceneLoading/LoadingScreens/MMAdditiveLoadingScreenSimple.unity"
+  ]
+ },
+ {
+  "path": "Feel/MMTools/Tools/MMPrototypeTextures/Textures/MMCheckers/MMCheckers.png",
+  "guid": "ff6ef20764af32745ad151687042db56",
+  "size": "1024x1024",
+  "refs": [
+   "Feel/MMFeedbacks/Demos/MMFeedbacksDemo/Materials/FeedbacksDemoCupcakeMaterial.mat",
+   "Feel/MMFeedbacks/Demos/MMFeedbacksDemo/Materials/FeedbacksDemoGreen.mat",
+   "Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/Neutral/MMBRP_NeutralCheckers.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMTools/Tools/MMPrototypeTextures/Textures/MMPlastic/MMPlasticAO.png",
+  "guid": "6380989b56d512c498442aa08d0dfe03",
+  "size": "2048x2048",
+  "refs": [
+   "Feel/MMTools/Demos/MMFollowTarget/MMFollowTargetDemoGroundMaterial.mat",
+   "Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_BlueCrosses.mat",
+   "Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_BlueDots.mat",
+   "Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_BlueFrame.mat",
+   "Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_BlueSquares.mat",
+   "Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_DarkGreyCrosses.mat",
+   "Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_DarkGreyDots.mat",
+   "Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_DarkGreyFrame.mat",
+   "Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_DarkGreySquares.mat",
+   "Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_GreenCrosses.mat",
+   "Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_GreenDots.mat",
+   "Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_GreenFrame.mat",
+   "Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_GreenSquares.mat",
+   "Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_LightGreyCrosses.mat",
+   "Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_LightGreyDots.mat",
+   "Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_LightGreyFrame.mat",
+   "Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_LightGreySquares.mat",
+   "Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_RedCrosses.mat",
+   "Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_RedDots.mat",
+   "Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_RedFrame.mat",
+   "Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_RedSquares.mat",
+   "Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_YellowCrosses.mat",
+   "Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_YellowDots.mat",
+   "Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_YellowFrame.mat",
+   "Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_YellowSquares.mat",
+   "Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/Neutral/MMBRP_NeutralBlack.mat",
+   "Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/Neutral/MMBRP_NeutralCheckers.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMTools/Tools/MMPrototypeTextures/Textures/MMPlastic/MMPlasticMetal.png",
+  "guid": "7e415b31b4facd24eae9598bb7644813",
+  "size": "2048x2048",
+  "refs": [
+   "Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/Neutral/MMBRP_NeutralBlack.mat",
+   "Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/Neutral/MMBRP_NeutralCheckers.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMTools/Tools/MMPrototypeTextures/Textures/MMPlastic/MMPlasticNormal.png",
+  "guid": "6fbe7cfe9fb9f934da15400bab41eae9",
+  "size": "2048x2048",
+  "refs": [
+   "Feel/MMTools/Demos/MMFollowTarget/MMFollowTargetDemoGroundMaterial.mat",
+   "Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_BlueCrosses.mat",
+   "Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_BlueDots.mat",
+   "Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_BlueFrame.mat",
+   "Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_BlueSquares.mat",
+   "Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_DarkGreyCrosses.mat",
+   "Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_DarkGreyDots.mat",
+   "Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_DarkGreyFrame.mat",
+   "Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_DarkGreySquares.mat",
+   "Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_GreenCrosses.mat",
+   "Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_GreenDots.mat",
+   "Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_GreenFrame.mat",
+   "Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_GreenSquares.mat",
+   "Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_LightGreyCrosses.mat",
+   "Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_LightGreyDots.mat",
+   "Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_LightGreyFrame.mat",
+   "Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_LightGreySquares.mat",
+   "Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_RedCrosses.mat",
+   "Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_RedDots.mat",
+   "Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_RedFrame.mat",
+   "Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_RedSquares.mat",
+   "Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_YellowCrosses.mat",
+   "Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_YellowDots.mat",
+   "Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_YellowFrame.mat",
+   "Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_YellowSquares.mat",
+   "Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/Neutral/MMBRP_NeutralBlack.mat",
+   "Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/Neutral/MMBRP_NeutralCheckers.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMTools/Tools/MMPrototypeTextures/Textures/MMProtoTextures/MMProtoTextures_BlueCrosses.png",
+  "guid": "3940f67cfdf57d642894f21532af98e6",
+  "size": "1024x1024",
+  "refs": [
+   "Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_BlueCrosses.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMTools/Tools/MMPrototypeTextures/Textures/MMProtoTextures/MMProtoTextures_BlueDots.png",
+  "guid": "bdc5330a25b04664fbea7584bb62d859",
+  "size": "1024x1024",
+  "refs": [
+   "Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_BlueDots.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMTools/Tools/MMPrototypeTextures/Textures/MMProtoTextures/MMProtoTextures_BlueFrame.png",
+  "guid": "5da54437c52380745ab2d12656252b80",
+  "size": "1024x1024",
+  "refs": [
+   "Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_BlueFrame.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMTools/Tools/MMPrototypeTextures/Textures/MMProtoTextures/MMProtoTextures_BlueSquares.png",
+  "guid": "ed68763c04a44fa49a0aa2316c3d46ee",
+  "size": "1024x1024",
+  "refs": [
+   "Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_BlueSquares.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMTools/Tools/MMPrototypeTextures/Textures/MMProtoTextures/MMProtoTextures_DarkGreyCrosses.png",
+  "guid": "4113553176e622441936eaf5a3cfd2ae",
+  "size": "1024x1024",
+  "refs": [
+   "Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_DarkGreyCrosses.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMTools/Tools/MMPrototypeTextures/Textures/MMProtoTextures/MMProtoTextures_DarkGreyDots.png",
+  "guid": "8274e1a60f17f4e4890fc0814db5e357",
+  "size": "1024x1024",
+  "refs": [
+   "Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_DarkGreyDots.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMTools/Tools/MMPrototypeTextures/Textures/MMProtoTextures/MMProtoTextures_DarkGreyFrame.png",
+  "guid": "87cd835267fdf4e47b4c5974e3a3b4fc",
+  "size": "1024x1024",
+  "refs": [
+   "Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_DarkGreyFrame.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMTools/Tools/MMPrototypeTextures/Textures/MMProtoTextures/MMProtoTextures_DarkGreySquares.png",
+  "guid": "296c95127ab0eee40b334cc33b1bc479",
+  "size": "1024x1024",
+  "refs": [
+   "Feel/MMTools/Demos/MMFollowTarget/MMFollowTargetDemoGroundMaterial.mat",
+   "Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_DarkGreySquares.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMTools/Tools/MMPrototypeTextures/Textures/MMProtoTextures/MMProtoTextures_GreenCrosses.png",
+  "guid": "a6f79153eaeaf214e9259d50f28e637f",
+  "size": "1024x1024",
+  "refs": [
+   "Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_GreenCrosses.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMTools/Tools/MMPrototypeTextures/Textures/MMProtoTextures/MMProtoTextures_GreenDots.png",
+  "guid": "72c581fb2cdf1344f9da353c3f78ccd0",
+  "size": "1024x1024",
+  "refs": [
+   "Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_GreenDots.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMTools/Tools/MMPrototypeTextures/Textures/MMProtoTextures/MMProtoTextures_GreenFrame.png",
+  "guid": "563d63a1a6da33c43a2b5c5a9e398c0f",
+  "size": "1024x1024",
+  "refs": [
+   "Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_GreenFrame.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMTools/Tools/MMPrototypeTextures/Textures/MMProtoTextures/MMProtoTextures_GreenSquares.png",
+  "guid": "785d13d865eaebc419648f8390c840b3",
+  "size": "1024x1024",
+  "refs": [
+   "Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_GreenSquares.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMTools/Tools/MMPrototypeTextures/Textures/MMProtoTextures/MMProtoTextures_LightGreyCrosses.png",
+  "guid": "5d158a0f06b330445acc858c5a32a269",
+  "size": "1024x1024",
+  "refs": [
+   "Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_LightGreyCrosses.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMTools/Tools/MMPrototypeTextures/Textures/MMProtoTextures/MMProtoTextures_LightGreyDots.png",
+  "guid": "04edc4cbd72331c43b3ac89c21f37980",
+  "size": "1024x1024",
+  "refs": [
+   "Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_LightGreyDots.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMTools/Tools/MMPrototypeTextures/Textures/MMProtoTextures/MMProtoTextures_LightGreyFrame.png",
+  "guid": "a6bacc483b5f80645a74c1382418b149",
+  "size": "1024x1024",
+  "refs": [
+   "Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_LightGreyFrame.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMTools/Tools/MMPrototypeTextures/Textures/MMProtoTextures/MMProtoTextures_LightGreySquares.png",
+  "guid": "9cf882a8a1f69ff43b2216f75cddd54d",
+  "size": "1024x1024",
+  "refs": [
+   "Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_LightGreySquares.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMTools/Tools/MMPrototypeTextures/Textures/MMProtoTextures/MMProtoTextures_RedCrosses.png",
+  "guid": "ee915ff2627397549b211481b14bbc42",
+  "size": "1024x1024",
+  "refs": [
+   "Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_RedCrosses.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMTools/Tools/MMPrototypeTextures/Textures/MMProtoTextures/MMProtoTextures_RedDots.png",
+  "guid": "caa99440fded2af41b1d0c99fea51b69",
+  "size": "1024x1024",
+  "refs": [
+   "Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_RedDots.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMTools/Tools/MMPrototypeTextures/Textures/MMProtoTextures/MMProtoTextures_RedFrame.png",
+  "guid": "e9ef29555e27c764193e85d5ac4cf4f4",
+  "size": "1024x1024",
+  "refs": [
+   "Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_RedFrame.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMTools/Tools/MMPrototypeTextures/Textures/MMProtoTextures/MMProtoTextures_RedSquares.png",
+  "guid": "0bdb020a90b5f5247ab5695053e84e11",
+  "size": "1024x1024",
+  "refs": [
+   "Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_RedSquares.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMTools/Tools/MMPrototypeTextures/Textures/MMProtoTextures/MMProtoTextures_YellowCrosses.png",
+  "guid": "e7bd931b85ae0b54a86af9439440b98b",
+  "size": "1024x1024",
+  "refs": [
+   "Feel/MMFeedbacks/Demos/MMFeedbacksDemo/Materials/FeedbacksDemoGround.mat",
+   "Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_YellowCrosses.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMTools/Tools/MMPrototypeTextures/Textures/MMProtoTextures/MMProtoTextures_YellowDots.png",
+  "guid": "149489106c60322478987726a9b71cc1",
+  "size": "1024x1024",
+  "refs": [
+   "Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_YellowDots.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMTools/Tools/MMPrototypeTextures/Textures/MMProtoTextures/MMProtoTextures_YellowFrame.png",
+  "guid": "be61fc00179c05846a6cdba7c2683514",
+  "size": "1024x1024",
+  "refs": [
+   "Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_YellowFrame.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMTools/Tools/MMPrototypeTextures/Textures/MMProtoTextures/MMProtoTextures_YellowSquares.png",
+  "guid": "9fb2f7aca634c294ab8ca0d06ee4d78a",
+  "size": "1024x1024",
+  "refs": [
+   "Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_YellowSquares.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMTools/Tools/MMSceneLoading/Sprites/LoadingAnimation.png",
+  "guid": "9bd9265533309304db171aa9f916554a",
+  "size": "1024x1024",
+  "refs": [
+   "Feel/MMTools/Tools/MMSceneLoading/LoadingScreens/LoadingScreen.unity",
+   "Feel/MMTools/Tools/MMSceneLoading/LoadingScreens/MMAdditiveLoadingScreen.unity",
+   "Feel/MMTools/Tools/MMSceneLoading/LoadingScreens/MMAdditiveLoadingScreenBigText.unity",
+   "Feel/MMTools/Tools/MMSceneLoading/LoadingScreens/MMAdditiveLoadingScreenSimple.unity"
+  ]
+ },
+ {
+  "path": "Feel/MMTools/Tools/MMSceneLoading/Sprites/LoadingCompleteAnimation.png",
+  "guid": "109174f54ddf71a4fbe62bf30e9cf0e0",
+  "size": "1024x1024",
+  "refs": [
+   "Feel/MMTools/Tools/MMSceneLoading/LoadingScreens/LoadingScreen.unity",
+   "Feel/MMTools/Tools/MMSceneLoading/LoadingScreens/MMAdditiveLoadingScreen.unity",
+   "Feel/MMTools/Tools/MMSceneLoading/LoadingScreens/MMAdditiveLoadingScreenBigText.unity",
+   "Feel/MMTools/Tools/MMSceneLoading/LoadingScreens/MMAdditiveLoadingScreenSimple.unity"
+  ]
+ },
+ {
+  "path": "Feel/MMTools/Tools/MMSceneLoading/Sprites/LoadingProgressBar.png",
+  "guid": "553f615332baa0d4a842d5600f824551",
+  "size": "1024x1024",
+  "refs": [
+   "Feel/MMTools/Tools/MMSceneLoading/LoadingScreens/LoadingScreen.unity",
+   "Feel/MMTools/Tools/MMSceneLoading/LoadingScreens/MMAdditiveLoadingScreenBigText.unity"
+  ]
+ },
+ {
+  "path": "Feel/MMTools/Tools/MMSceneLoading/Sprites/MoreMountainsLogo.png",
+  "guid": "a5240da7fff0bf34da21c7edff42b1d4",
+  "size": "512x512",
+  "refs": [
+   "Feel/MMFeedbacks/Demos/MMFeedbacksDemo/MMF_PlayerDemo.unity",
+   "Feel/MMFeedbacks/Demos/MMFeedbacksDemo/MMFeedbacksDemo.unity",
+   "Feel/MMTools/Tools/MMDebugMenu/Prefabs/MMDebugMenu.prefab",
+   "Feel/MMTools/Tools/MMSceneLoading/LoadingScreens/LoadingScreen.unity",
+   "Feel/MMTools/Tools/MMSceneLoading/LoadingScreens/MMAdditiveLoadingScreen.unity",
+   "Feel/MMTools/Tools/MMSceneLoading/LoadingScreens/MMAdditiveLoadingScreenBigText.unity",
+   "Feel/MMTools/Tools/MMSceneLoading/LoadingScreens/MMAdditiveLoadingScreenSimple.unity"
+  ]
+ },
+ {
+  "path": "Feel/MMTools/Tools/MMVFX/MMRamps/MMRamp0.png",
+  "guid": "2178326803c98c949a3bad7b06f340c2",
+  "size": "256x256",
+  "refs": [
+   "Feel/MMFeedbacks/Demos/MMFeedbacksDemo/Materials/FeedbacksDemoGreen.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMTools/Tools/MMVFX/MMRipple/MMRippleBubble1NM.png",
+  "guid": "06c3a06ad80bcb147b2c74ed37ff2333",
+  "size": "512x512",
+  "refs": [
+   "Feel/MMTools/Tools/MMVFX/MMRipple/MMRippleBubble1.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMTools/Tools/MMVFX/MMRipple/MMRippleCircle1NM.png",
+  "guid": "9b9515ca837f18848a8b11d0d9d1a0c7",
+  "size": "512x512",
+  "refs": [
+   "Feel/MMTools/Tools/MMVFX/MMRipple/MMRippleCircle1.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMTools/Tools/MMVFX/MMRipple/MMRippleCircle2NM.png",
+  "guid": "25b0ed6a11cf3824a8b13811a1420451",
+  "size": "512x512",
+  "refs": [
+   "Feel/MMTools/Tools/MMVFX/MMRipple/MMRippleCircle2.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMTools/Tools/MMVFX/MMRipple/MMRippleCircle3NM.png",
+  "guid": "9f32f9f1779317340b6f9788fb5f5c25",
+  "size": "512x512",
+  "refs": [
+   "Feel/MMTools/Tools/MMVFX/MMRipple/MMRippleCircle3.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMTools/Tools/MMVFX/MMRipple/MMRippleRosace1NM.png",
+  "guid": "3389a4d784f51b246b280b493aebe105",
+  "size": "512x512",
+  "refs": [
+   "Feel/MMTools/Tools/MMVFX/MMRipple/MMRippleRosace1.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMTools/Tools/MMVFX/MMRipple/MMRippleSaw1NM.png",
+  "guid": "c42d019b36d0e95449e2114a78af0458",
+  "size": "512x512",
+  "refs": [
+   "Feel/MMTools/Tools/MMVFX/MMRipple/MMRippleSaw1.mat",
+   "Feel/MMTools/Tools/MMVFX/MMRipple/MMRippleSaw2.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMTools/Tools/MMVFX/MMRipple/MMRippleSpiral1NM.png",
+  "guid": "72c72b2c72465e04ab1e30491d0bf708",
+  "size": "512x512",
+  "refs": [
+   "Feel/MMTools/Tools/MMVFX/MMRipple/MMRippleSpiral1.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMTools/Tools/MMVFX/MMRipple/MMRippleSpiral2NM.png",
+  "guid": "edcc1b3de33bacd4c81ff1a864d65f8c",
+  "size": "512x512",
+  "refs": [
+   "Feel/MMTools/Tools/MMVFX/MMRipple/MMRippleSpiral2.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMTools/Tools/MMVFX/MMRipple/MMRippleSquare1NM.png",
+  "guid": "ae5458ffd8cecaa4da3b1e90ef61cb88",
+  "size": "512x512",
+  "refs": [
+   "Feel/MMTools/Tools/MMVFX/MMRipple/MMRippleSquare1.mat"
+  ]
+ },
+ {
+  "path": "Feel/MMTools/Tools/MMVFX/MMRipple/MMRippleWaves1NM.png",
+  "guid": "d821f2e3723c0e14f8ab72b4b064fe65",
+  "size": "512x512",
+  "refs": [
+   "Feel/MMTools/Tools/MMVFX/MMRipple/MMRippleWaves1.mat"
+  ]
+ },
+ {
+  "path": "Feel/NiceVibrations/Demo/DemoAssets/BallDemo/Sprites/NVBall.png",
+  "guid": "f7876974a1b60ed4ca3dfd37f229386f",
+  "size": "128x128",
+  "refs": [
+   "Feel/NiceVibrations/Demo/NiceVibrationsDemo.unity"
+  ]
+ },
+ {
+  "path": "Feel/NiceVibrations/Demo/DemoAssets/BallDemo/Sprites/NVBallParticle.png",
+  "guid": "bcd80bc4f60ab014a8a41c5078c40449",
+  "size": "512x512",
+  "refs": [
+   "Feel/NiceVibrations/Demo/DemoAssets/BallDemo/Sprites/NVBallParticle.mat"
+  ]
+ },
+ {
+  "path": "Feel/NiceVibrations/Demo/DemoAssets/CarDemo/Sprites/NVCar.png",
+  "guid": "4ca0dd4a0b132db4c9e5e7f164b7d2c7",
+  "size": "512x512",
+  "refs": [
+   "Feel/NiceVibrations/Demo/NiceVibrationsDemo.unity"
+  ]
+ },
+ {
+  "path": "Feel/NiceVibrations/Demo/DemoAssets/CarDemo/Sprites/NVCarWheel.png",
+  "guid": "e2611d2b291e3374a979553a9a11c752",
+  "size": "64x64",
+  "refs": [
+   "Feel/NiceVibrations/Demo/NiceVibrationsDemo.unity"
+  ]
+ },
+ {
+  "path": "Feel/NiceVibrations/Demo/DemoAssets/HapticClipsDemo/Sprites/NVPresetsIcons.png",
+  "guid": "3da05e9f66c9f254c8875335e7e9179e",
+  "size": "1024x1024",
+  "refs": [
+   "Feel/NiceVibrations/Demo/NiceVibrationsDemo.unity"
+  ]
+ },
+ {
+  "path": "Feel/NiceVibrations/Demo/DemoAssets/RegularPresetsDemo/Sprites/RegularPresetsIcons.png",
+  "guid": "fe42c8b526e77e54ab91d0590272d9e8",
+  "size": "1024x1024",
+  "refs": [
+   "Feel/NiceVibrations/Demo/NiceVibrationsDemo.unity"
+  ]
+ },
+ {
+  "path": "Feel/NiceVibrations/Demo/_Common/Sprites/NV1x1White.png",
+  "guid": "0997c47bcd1429d42abe9c77bb947b44",
+  "size": "1x1",
+  "refs": [
+   "Feel/MMTools/Demos/MMSceneLoading/MMSceneLoadingDemoSceneA.unity",
+   "Feel/MMTools/Demos/MMSceneLoading/MMSceneLoadingDemoSceneB.unity",
+   "Feel/NiceVibrations/Demo/NiceVibrationsDemo.unity",
+   "Feel/NiceVibrations/Demo/_Common/Prefabs/VerticalProgressBar.prefab"
+  ]
+ },
+ {
+  "path": "Feel/NiceVibrations/Demo/_Common/Sprites/NV3Cols.png",
+  "guid": "5e7828fe329b7c44da7a14782d96a96d",
+  "size": "83x64",
+  "refs": [
+   "Feel/NiceVibrations/Demo/_Common/Prefabs/VerticalSliderComponent.prefab"
+  ]
+ },
+ {
+  "path": "Feel/NiceVibrations/Demo/_Common/Sprites/NV3Dots.png",
+  "guid": "ae832dcdd98f8f44f979034fbe2b302e",
+  "size": "128x64",
+  "refs": [
+   "Feel/NiceVibrations/Demo/NiceVibrationsDemo.unity"
+  ]
+ },
+ {
+  "path": "Feel/NiceVibrations/Demo/_Common/Sprites/NV7Dots.png",
+  "guid": "4f5279e4af3c4234b8aa5937637aeabd",
+  "size": "64x64",
+  "refs": [
+   "Feel/NiceVibrations/Demo/NiceVibrationsDemo.unity"
+  ]
+ },
+ {
+  "path": "Feel/NiceVibrations/Demo/_Common/Sprites/NVArrow.png",
+  "guid": "94f43f82d46dcdb4db47e75f6c65be01",
+  "size": "64x64",
+  "refs": [
+   "Feel/NiceVibrations/Demo/NiceVibrationsDemo.unity"
+  ]
+ },
+ {
+  "path": "Feel/NiceVibrations/Demo/_Common/Sprites/NVDottedPattern.png",
+  "guid": "201a3f0fd44444e4da86b3ded7f4448f",
+  "size": "1024x64",
+  "refs": [
+   "Feel/NiceVibrations/Demo/NiceVibrationsDemo.unity"
+  ]
+ },
+ {
+  "path": "Feel/NiceVibrations/Demo/_Common/Sprites/NVKnob.png",
+  "guid": "eaf9954881d0ec54cb87bbe549858926",
+  "size": "512x512",
+  "refs": [
+   "Feel/NiceVibrations/Demo/NiceVibrationsDemo.unity"
+  ]
+ },
+ {
+  "path": "Feel/NiceVibrations/Demo/_Common/Sprites/NVLogoNice.png",
+  "guid": "4c8fd0c851c8cbc4bb6dc9453b9ae786",
+  "size": "1024x128",
+  "refs": [
+   "Feel/NiceVibrations/Demo/NiceVibrationsDemo.unity"
+  ]
+ },
+ {
+  "path": "Feel/NiceVibrations/Demo/_Common/Sprites/NVLogoVibrations.png",
+  "guid": "ef74e6b52dfbf9a4cba77e1fde4584d4",
+  "size": "1024x128",
+  "refs": [
+   "Feel/NiceVibrations/Demo/NiceVibrationsDemo.unity"
+  ]
+ },
+ {
+  "path": "Feel/NiceVibrations/Demo/_Common/Sprites/NVPaginationDot.png",
+  "guid": "628a23d9e49377a4592b606b84550579",
+  "size": "32x32",
+  "refs": [
+   "Feel/NiceVibrations/Demo/NiceVibrationsDemo.unity",
+   "Feel/NiceVibrations/Demo/_Common/Prefabs/PaginationDot.prefab"
+  ]
+ },
+ {
+  "path": "Feel/NiceVibrations/Demo/_Common/Sprites/NVRoundedCorners.png",
+  "guid": "a6ae458264a4a8e42a10f166c8becc96",
+  "size": "128x128",
+  "refs": [
+   "Feel/NiceVibrations/Demo/DemoAssets/WobbleDemo/Prefabs/WobbleButton.prefab",
+   "Feel/NiceVibrations/Demo/NiceVibrationsDemo.unity",
+   "Feel/NiceVibrations/Demo/_Common/Prefabs/HorizontalSliderComponent.prefab",
+   "Feel/NiceVibrations/Demo/_Common/Prefabs/VerticalSliderComponent.prefab"
+  ]
+ },
+ {
+  "path": "Feel/NiceVibrations/Demo/_Common/Sprites/NVRoundedCornersBig.png",
+  "guid": "1a3d766705e8fce41bcaa2921051a083",
+  "size": "128x128",
+  "refs": [
+   "Feel/NiceVibrations/Demo/NiceVibrationsDemo.unity",
+   "Feel/NiceVibrations/Demo/_Common/Prefabs/VerticalProgressBar.prefab"
+  ]
+ },
+ {
+  "path": "Feel/NiceVibrations/Demo/_Common/Sprites/NVSwitchBackground.png",
+  "guid": "3dd0295cf0922b64192d5ee88a250b4e",
+  "size": "128x128",
+  "refs": [
+   "Feel/NiceVibrations/Demo/NiceVibrationsDemo.unity"
+  ]
+ },
+ {
+  "path": "Feel/NiceVibrations/Demo/_Common/Sprites/NVSwitchIndicator.png",
+  "guid": "be6473d4dcaac484a90412f8114f307c",
+  "size": "128x128",
+  "refs": [
+   "Feel/NiceVibrations/Demo/NiceVibrationsDemo.unity"
+  ]
+ },
+ {
+  "path": "Feel/NiceVibrations/Demo/_Common/Sprites/NVSwitchKnob.png",
+  "guid": "d1476548e87a009429d279f9ec3a4b93",
+  "size": "128x128",
+  "refs": [
+   "Feel/NiceVibrations/Demo/NiceVibrationsDemo.unity"
+  ]
+ },
+ {
+  "path": "Feel/NiceVibrations/Demo/_Common/Sprites/NVVerticalProgressBar.png",
+  "guid": "1c1d29f153f98364ca23263a0c96c8a9",
+  "size": "60x155",
+  "refs": [
+   "Feel/NiceVibrations/Demo/_Common/Shaders/MaskedUI.mat"
+  ]
+ },
+ {
+  "path": "GUI PRO Kit - Casual Game/ResourcesData/Fonts/LilitaOne-Regular Outline 210 SDF Atlas.png",
+  "guid": "344ece39f87ef42eda903eba1635395a",
+  "size": "2048x2048",
+  "refs": [
+   "GUI PRO Kit - Casual Game/ResourcesData/Fonts/LilitaOne-Regular Outline 210 SDF.asset"
+  ]
+ },
+ {
+  "path": "GUI PRO Kit - Casual Game/ResourcesData/Fonts/LilitaOne-Regular Outline_Extended ASCII_120 SDF Atlas.png",
+  "guid": "f2c790a55f5074ff7aa3b33040acfadd",
+  "size": "2048x1024",
+  "refs": [
+   "GUI PRO Kit - Casual Game/ResourcesData/Fonts/LilitaOne-Regular Outline_Extended ASCII_120 SDF.asset"
+  ]
+ },
+ {
+  "path": "GUI PRO Kit - Casual Game/ResourcesData/Sprite/Demo/Demo_Character/Character_Sample05_m.png",
+  "guid": "c4534b7c1c9584e9e933dfe49af170eb",
+  "size": "231x228",
+  "refs": [
+   "_Content/Prefab/UI/SkinUi/SkinUi.prefab"
+  ]
+ },
+ {
+  "path": "GUI PRO Kit - Simple Casual/Sprite/Component/Button/Button_Custom/Btn_Rectangle03_White1.png",
+  "guid": "a32adc99db6104fdebad0ae11907ea82",
+  "size": "76x110",
+  "refs": [
+   "_Content/Prefab/UI/SkinUi/SkinUi.prefab"
+  ]
+ },
+ {
+  "path": "GUI PRO Kit - Simple Casual/Sprite/Component/Frame/Frame_Demo_Light/CardFrame02,03_Focus.png",
+  "guid": "7ede33b050f36496d8af4a88b0880418",
+  "size": "103x110",
+  "refs": [
+   "_Content/Prefab/UI/SkinUi/SkinUi.prefab"
+  ]
+ },
+ {
+  "path": "GUI PRO Kit - Simple Casual/Sprite/Component/Frame/Frame_Demo_Light/ListFrame07.png",
+  "guid": "c447de450d3976741875ddc23af31544",
+  "size": "92x92",
+  "refs": [
+   "_Content/Prefab/UI/View - UIShop.prefab"
+  ]
+ },
+ {
+  "path": "GUI PRO Kit - Simple Casual/Sprite/Component/Frame/Frame_Demo_Light/TableFrame04_1.png",
+  "guid": "cdc04d6f168f046e390d7d014456194e",
+  "size": "92x92",
+  "refs": [
+   "_Content/Prefab/UI/SkinUi/SkinUi.prefab"
+  ]
+ },
+ {
+  "path": "GUI PRO Kit - Simple Casual/Sprite/Component/Icon_ItemIcons_(x2)/ItemIcons_256/itemicon_coin_gold_dollar.png",
+  "guid": "081a94d021c2446efa62fb4e087f30c2",
+  "size": "256x256",
+  "refs": [
+   "_Content/Prefab/UI/SkinUi/SkinUi.prefab"
+  ]
+ },
+ {
+  "path": "Plugins/Demigiant/DOTweenPro Examples/Examples Assets/dotweenpro_logo.png",
+  "guid": "44a054df1702e39458b7072b08d0f212",
+  "size": "241x320",
+  "refs": [
+   "Plugins/Demigiant/DOTweenPro Examples/DOTweenAnimation_Basics.unity"
+  ]
+ },
+ {
+  "path": "Plugins/RootMotion/FinalIK/_DEMOS/Assets/Car Interior/Textures/Car Interior.png",
+  "guid": "fc0e19bd8569a4c32acda5001e678b07",
+  "size": "502x500",
+  "refs": [
+   "Plugins/RootMotion/FinalIK/_DEMOS/Assets/Car Interior/Materials/Car Interior.mat"
+  ]
+ },
+ {
+  "path": "Plugins/RootMotion/FinalIK/_DEMOS/Assets/Mech Spider/Textures/Mech Spider.png",
+  "guid": "394db8ee07ba34085bf27386f56b799c",
+  "size": "1024x1024",
+  "refs": [
+   "Plugins/RootMotion/FinalIK/_DEMOS/Assets/Mech Spider/Materials/Mech Spider.mat"
+  ]
+ },
+ {
+  "path": "Plugins/RootMotion/PuppetMaster/_DEMOS/Assets/Characters/Cowboy/Textures/PalletteSkeletons.png",
+  "guid": "54f5b9c4420b443e89752eba18e4a03f",
+  "size": "32x32",
+  "refs": [
+   "Plugins/RootMotion/PuppetMaster/_DEMOS/Assets/Characters/Cowboy/Materials/PalletteSkeletons.mat"
+  ]
+ },
+ {
+  "path": "Plugins/RootMotion/PuppetMaster/_DEMOS/Assets/FX/Blood/Blood 1.png",
+  "guid": "29a4cb9f342c54b78b5baae12714c16f",
+  "size": "512x512",
+  "refs": [
+   "Plugins/RootMotion/PuppetMaster/_DEMOS/Assets/FX/Blood/Blood Particles 1.mat"
+  ]
+ },
+ {
+  "path": "Plugins/RootMotion/PuppetMaster/_DEMOS/Assets/FX/Blood/Blood 2.png",
+  "guid": "8c548cf37e66748a89d4e6d8c9585ca8",
+  "size": "128x128",
+  "refs": [
+   "Plugins/RootMotion/PuppetMaster/_DEMOS/Assets/FX/Blood/Blood Particles 2.mat",
+   "Plugins/RootMotion/PuppetMaster/_DEMOS/Assets/FX/Bone Splinters/Bone Splinters 1.mat",
+   "Plugins/RootMotion/PuppetMaster/_DEMOS/Assets/FX/Bone Splinters/Bone Splinters 2.mat"
+  ]
+ },
+ {
+  "path": "Plugins/RootMotion/Shared Demo Assets/Characters/Dummy/Textures/Dummy.png",
+  "guid": "c23f3ade5d43d489a93828764fc31699",
+  "size": "2048x2048",
+  "refs": [
+   "Plugins/RootMotion/Shared Demo Assets/Characters/Dummy/Materials/Dummy Ghost.mat",
+   "Plugins/RootMotion/Shared Demo Assets/Characters/Dummy/Materials/Dummy0000.mat"
+  ]
+ },
+ {
+  "path": "Plugins/RootMotion/Shared Demo Assets/Characters/Pilot/Textures/Pilot Body.tga",
+  "guid": "9cfba2acf7bc14c4fb75bc38bb3653fa",
+  "size": "512x512",
+  "refs": [
+   "Plugins/RootMotion/Shared Demo Assets/Characters/Pilot/Materials/Pilot Body Ghost.mat",
+   "Plugins/RootMotion/Shared Demo Assets/Characters/Pilot/Materials/Pilot Body.mat"
+  ]
+ },
+ {
+  "path": "Plugins/RootMotion/Shared Demo Assets/Characters/Pilot/Textures/Pilot Head.tga",
+  "guid": "91fdea31dc5679b418f4489b2b4b2a1b",
+  "size": "256x256",
+  "refs": [
+   "Plugins/RootMotion/Shared Demo Assets/Characters/Pilot/Materials/Pilot Head Ghost.mat",
+   "Plugins/RootMotion/Shared Demo Assets/Characters/Pilot/Materials/Pilot Head.mat"
+  ]
+ },
+ {
+  "path": "Plugins/RootMotion/Shared Demo Assets/Characters/Teddy/Textures/Teddy_DIF.psd",
+  "guid": "a01325872100d2949951914e214c25ec",
+  "size": "1024x1024",
+  "refs": [
+   "Plugins/RootMotion/Shared Demo Assets/Characters/Teddy/Materials/Teddy_DIF.mat"
+  ]
+ },
+ {
+  "path": "Plugins/RootMotion/Shared Demo Assets/Characters/Teddy/Textures/Teddy_Eye.psd",
+  "guid": "d351870f1e11a0d4aa934a49b25aded7",
+  "size": "512x512",
+  "refs": [
+   "Plugins/RootMotion/Shared Demo Assets/Characters/Teddy/Materials/Teddy_Eye.mat"
+  ]
+ },
+ {
+  "path": "Plugins/RootMotion/Shared Demo Assets/Characters/Teddy/Textures/Teddy_NM.png",
+  "guid": "2e0a0a413e874f14393a2e8a2ea459ad",
+  "size": "2048x2048",
+  "refs": [
+   "Plugins/RootMotion/Shared Demo Assets/Characters/Teddy/Materials/Teddy_DIF.mat"
+  ]
+ },
+ {
+  "path": "Plugins/RootMotion/Shared Demo Assets/Characters/Viking/Textures/Viking Shield and Axe.tga",
+  "guid": "c01ad9ce88c224d5e99b7faf6fff86fa",
+  "size": "1024x1024",
+  "refs": [
+   "Plugins/RootMotion/Shared Demo Assets/Characters/Viking/Materials/Viking Shield and Axe.mat"
+  ]
+ },
+ {
+  "path": "Plugins/RootMotion/Shared Demo Assets/Characters/Viking/Textures/Viking.TGA",
+  "guid": "f3b386badeef14a709e222aad4fa09c6",
+  "size": "1024x1024",
+  "refs": [
+   "Plugins/RootMotion/Shared Demo Assets/Characters/Viking/Materials/Viking.mat"
+  ]
+ },
+ {
+  "path": "Plugins/RootMotion/Shared Demo Assets/Props/M4/Textures/M4 Diffuse.tga",
+  "guid": "8bb64b30715a946c4af195846eb24774",
+  "size": "512x512",
+  "refs": [
+   "Plugins/RootMotion/Shared Demo Assets/Props/M4/Materials/M4.mat"
+  ]
+ },
+ {
+  "path": "Plugins/RootMotion/Shared Demo Assets/Props/M4/Textures/M4 Normal.png",
+  "guid": "8c5764c0d7062934fbee2c43c5e23427",
+  "size": "512x512",
+  "refs": [
+   "Plugins/RootMotion/Shared Demo Assets/Props/M4/Materials/M4.mat"
+  ]
+ },
+ {
+  "path": "Plugins/RootMotion/Shared Demo Assets/Prototyping/Textures/Prototype Black.png",
+  "guid": "c32a0b1f62ac42e4399935ffff09c099",
+  "size": "1024x1024",
+  "refs": [
+   "Plugins/RootMotion/Shared Demo Assets/Prototyping/Materials/Prototype Black Grid.mat"
+  ]
+ },
+ {
+  "path": "Plugins/RootMotion/Shared Demo Assets/Prototyping/Textures/Prototype Blue.png",
+  "guid": "a728074dab499e0498b46729b7258ad9",
+  "size": "1024x1024",
+  "refs": [
+   "Plugins/RootMotion/Shared Demo Assets/Prototyping/Materials/Prototype Blue Grid.mat"
+  ]
+ },
+ {
+  "path": "Plugins/RootMotion/Shared Demo Assets/Prototyping/Textures/Prototype Green.png",
+  "guid": "0f1e1f15e08646b4ba6ff67e94523a6c",
+  "size": "1024x1024",
+  "refs": [
+   "Plugins/RootMotion/Shared Demo Assets/Prototyping/Materials/Prototype Green Grid.mat"
+  ]
+ },
+ {
+  "path": "Resources/UI/wq_logo.png",
+  "guid": "ae622fa5408d464e8824c65bd79d4230",
+  "size": "1024x1024",
+  "refs": [
+   "AdSDK/Resources/AdSliderBar.prefab",
+   "AdSDK/Resources/AdSliderBar_Hor.prefab"
+  ]
+ },
+ {
+  "path": "TextMesh Pro/Sprites/EmojiOne.png",
+  "guid": "dffef66376be4fa480fb02b19edbe903",
+  "size": "512x512",
+  "refs": [
+   "TextMesh Pro/Resources/Sprite Assets/EmojiOne.asset"
+  ]
+ },
+ {
+  "path": "ThirdParty/GUI PRO Kit - Casual Game/ResourcesData/Fonts/LilitaOne-Regular Outline_Extended ASCII_72 SDF Atlas.png",
+  "guid": "be2c5d62ca95142e3b9dc4d4a638b2b6",
+  "size": "2048x1024",
+  "refs": [
+   "ThirdParty/GUI PRO Kit - Casual Game/ResourcesData/Fonts/LilitaOne-Regular Outline_Extended ASCII_72 SDF.asset"
+  ]
+ },
+ {
+  "path": "ThirdParty/GUI PRO Kit - Simple Casual/Sprite/Component/Frame/Frame_Custom/BasicFrame_Oval_63_White.png",
+  "guid": "f32c7981c0028414596f980d90380e37",
+  "size": "63x63",
+  "refs": [
+   "_Content/Prefab/UI/View - UICompletedLevel.prefab",
+   "_Content/Prefab/UI/View - UIFailedLevel.prefab"
+  ]
+ },
+ {
+  "path": "ThirdParty/GUI PRO Kit - Simple Casual/Sprite/Component/Frame/Frame_Demo_Dark/BasicFrame_Rectangle02_s_Gray.png",
+  "guid": "a54a00aa58b9b455c895e9312d25164d",
+  "size": "74x74",
+  "refs": [
+   "_Content/Prefab/UI/View - UICompletedLevel.prefab",
+   "_Content/Prefab/UI/View - UIFailedLevel.prefab"
+  ]
+ },
+ {
+  "path": "ThirdParty/Graphy - Ultimate Stats Monitor/Textures/2x2_Texture.png",
+  "guid": "ad4148593b05d0f47980774815c325fe",
+  "size": "2x2",
+  "refs": [
+   "ThirdParty/Graphy - Ultimate Stats Monitor/Prefab/Internal/AUDIO - Module.prefab",
+   "ThirdParty/Graphy - Ultimate Stats Monitor/Prefab/Internal/FPS - Module.prefab",
+   "ThirdParty/Graphy - Ultimate Stats Monitor/Prefab/Internal/RAM - Module.prefab"
+  ]
+ },
+ {
+  "path": "ThirdParty/Graphy - Ultimate Stats Monitor/Textures/Rounded_Rect_10px.png",
+  "guid": "c4f7f8debbcf3cf4faf280628cab55f9",
+  "size": "20x20",
+  "refs": [
+   "ThirdParty/Graphy - Ultimate Stats Monitor/Prefab/Internal/ADVANCED - Module.prefab",
+   "ThirdParty/Graphy - Ultimate Stats Monitor/Prefab/Internal/AUDIO - Module.prefab",
+   "ThirdParty/Graphy - Ultimate Stats Monitor/Prefab/Internal/FPS - Module.prefab",
+   "ThirdParty/Graphy - Ultimate Stats Monitor/Prefab/Internal/RAM - Module.prefab"
+  ]
+ },
+ {
+  "path": "ThirdParty/HC_StarterPack/Textures/HC_Fence_01.psd",
+  "guid": "2b2bf981bd4e5714989ee30b09d36bfa",
+  "size": "1024x1024",
+  "refs": [
+   "ThirdParty/HC_StarterPack/Materials/HC_Fence_01.mat"
+  ]
+ },
+ {
+  "path": "ThirdParty/HC_StarterPack/Textures/HC_Fence_02.psd",
+  "guid": "1e8784f132654144396bc0ab092503f9",
+  "size": "1024x1024",
+  "refs": [
+   "ThirdParty/HC_StarterPack/Materials/HC_Fence_02.mat"
+  ]
+ },
+ {
+  "path": "ThirdParty/HC_StarterPack/Textures/HC_FlatColors.psd",
+  "guid": "bc8059fd3e4e51b498e4e2f9c61720e7",
+  "size": "1024x1024",
+  "refs": [
+   "ThirdParty/HC_StarterPack/Materials/HC_FlatColors.mat"
+  ]
+ },
+ {
+  "path": "ThirdParty/HC_StarterPack/Textures/HC_SkyBox_01.psd",
+  "guid": "7c9fd4b424cead54794d828a6e704671",
+  "size": "8192x4096",
+  "refs": [
+   "ThirdParty/HC_StarterPack/Materials/HC_SkyBox_01.mat"
+  ]
+ },
+ {
+  "path": "ThirdParty/HC_StarterPack/Textures/HC_SkyBox_02.psd",
+  "guid": "47e20d1a5b7943843b24b056f7be89b9",
+  "size": "8192x4096",
+  "refs": [
+   "ThirdParty/HC_StarterPack/Materials/HC_SkyBox_02.mat"
+  ]
+ },
+ {
+  "path": "ThirdParty/HC_StarterPack/Textures/HC_SkyBox_03.png",
+  "guid": "11ba728b513a8e245ae13324def2d501",
+  "size": "4096x2048",
+  "refs": [
+   "ThirdParty/HC_StarterPack/Materials/HC_SkyBox_03.mat"
+  ]
+ },
+ {
+  "path": "ThirdParty/HC_StarterPack/Textures/HC_WoodCrate.psd",
+  "guid": "34f47927b740cca4797cae6de3d36c33",
+  "size": "512x512",
+  "refs": [
+   "ThirdParty/HC_StarterPack/Materials/HC_WoodCrate.mat"
+  ]
+ },
+ {
+  "path": "ThirdParty/HC_StarterPack/UI sprites/AzurGamesLogo.png",
+  "guid": "6c3321a8aca8f014cbf113f588828026",
+  "size": "1024x1024",
+  "refs": [
+   "ThirdParty/HC_StarterPack/UI Placeholders/View - GDPR.prefab"
+  ]
+ },
+ {
+  "path": "ThirdParty/HC_StarterPack/UI sprites/Backgrounds/HC_TitleBackgrounds01.png",
+  "guid": "5ff798f3044de3c489ab09fae72243e6",
+  "size": "1024x1024",
+  "refs": [
+   "ThirdParty/HC_StarterPack/UI Placeholders/View - IngameCurrency.prefab",
+   "_Content/Prefab/UI/View - BonusBoxes.prefab"
+  ]
+ },
+ {
+  "path": "ThirdParty/HC_StarterPack/UI sprites/Buttons/HC_Button03_hardshadow.png",
+  "guid": "5ebf5d53935dce24da8da0aa8ce42ca7",
+  "size": "512x512",
+  "refs": [
+   "ThirdParty/HC_StarterPack/UI Placeholders/View - SettingsMenu.prefab",
+   "_Content/Prefab/UI/View - ShopButton.prefab",
+   "_Content/Prefab/UI/View - UIShop.prefab"
+  ]
+ },
+ {
+  "path": "ThirdParty/HC_StarterPack/UI sprites/Buttons/HC_Button04.png",
+  "guid": "6f311b19002575c4282975532230f274",
+  "size": "512x512",
+  "refs": [
+   "ThirdParty/HC_StarterPack/UI Placeholders/UIButton - Simple02.prefab",
+   "ThirdParty/HC_StarterPack/UI Placeholders/View - IngameButtons.prefab",
+   "ThirdParty/HC_StarterPack/UI Placeholders/View - RateWindow.prefab",
+   "_Content/Prefab/UI/SkinShop/Skin.prefab",
+   "_Content/Prefab/UI/View - BonusBoxes.prefab",
+   "_Content/Prefab/UI/View - UICompletedLevel.prefab",
+   "_Content/Prefab/UI/View - UIFailedLevel.prefab"
+  ]
+ },
+ {
+  "path": "ThirdParty/HC_StarterPack/UI sprites/Buttons/HC_Button04_Outline.png",
+  "guid": "ab85b90597ef15846b3df3828c64fa7c",
+  "size": "512x512",
+  "refs": [
+   "ThirdParty/HC_StarterPack/UI Placeholders/View - IngameButtons.prefab",
+   "_Content/Prefab/UI/View - BonusBoxes.prefab",
+   "_Content/Prefab/UI/View - CheatsUi.prefab",
+   "_Content/Prefab/UI/View - SettingsButton.prefab"
+  ]
+ },
+ {
+  "path": "ThirdParty/HC_StarterPack/UI sprites/Buttons/HC_Button05.png",
+  "guid": "5badab198b745ab4eb09f8fe8e6f1408",
+  "size": "1024x1024",
+  "refs": [
+   "ThirdParty/HC_StarterPack/UI Placeholders/UIButton - RewardedAd02.prefab",
+   "ThirdParty/HC_StarterPack/UI Placeholders/View - RateWindow.prefab"
+  ]
+ },
+ {
+  "path": "ThirdParty/HC_StarterPack/UI sprites/Buttons/HC_RoundedOutlineInnerShadow_Black.png",
+  "guid": "bef80d6b724d35b4a9a28beb4f80cb97",
+  "size": "256x256",
+  "refs": [
+   "_Content/Prefab/UI/View - LevelProgress.prefab"
+  ]
+ },
+ {
+  "path": "ThirdParty/HC_StarterPack/UI sprites/Buttons/HC_RoundedShadow_Outline.png",
+  "guid": "dce2c3c67768c22469a6565d8b223c85",
+  "size": "256x256",
+  "refs": [
+   "ThirdParty/HC_StarterPack/UI Placeholders/UIButton - RewardedAd01.prefab",
+   "ThirdParty/HC_StarterPack/UI Placeholders/UIButton - Simple01.prefab",
+   "_Content/Prefab/UI/LevelProgress/Step.prefab"
+  ]
+ },
+ {
+  "path": "ThirdParty/HC_StarterPack/UI sprites/Currency/HC_CoinIconShiny.png",
+  "guid": "be566b49a9d1e5c47b3ee4ec12726e42",
+  "size": "128x128",
+  "refs": [
+   "_Content/Prefab/UI/CoinPrefab.prefab"
+  ]
+ },
+ {
+  "path": "ThirdParty/HC_StarterPack/UI sprites/Currency/HC_CurrencyCrystal.psd",
+  "guid": "4e6c8e1b3eb01fe4091aeec451ce5200",
+  "size": "512x512",
+  "refs": [
+   "ThirdParty/HC_StarterPack/UI sprites/Currency/HC_CurrencyCrystal.asset"
+  ]
+ },
+ {
+  "path": "ThirdParty/HC_StarterPack/UI sprites/Currency/HC_CurrencyCrystal_whiteoutline.psd",
+  "guid": "b4abdd73ea9c6734bb7cecde0477cf48",
+  "size": "512x512",
+  "refs": [
+   "ThirdParty/HC_StarterPack/UI Placeholders/View - IngameCurrency.prefab",
+   "ThirdParty/HC_StarterPack/UI sprites/Currency/HC_CurrencyCrystal_whiteoutline.asset"
+  ]
+ },
+ {
+  "path": "ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_Crown.png",
+  "guid": "e0f0b75fd126f9f46b1aa2a5220e8c45",
+  "size": "256x256",
+  "refs": [
+   "_Content/Prefab/UI/View - UICompletedLevel.prefab"
+  ]
+ },
+ {
+  "path": "ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_ExclamationMark.png",
+  "guid": "9dae2995c766484eabc69d3bbd3ca08d",
+  "size": "512x512",
+  "refs": [
+   "_Content/Prefab/UI/View - ShopButton.prefab"
+  ]
+ },
+ {
+  "path": "ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_Explosion_01.png",
+  "guid": "293f78a0e8169704287bf64eeff1515b",
+  "size": "128x128",
+  "refs": [
+   "_Content/Prefab/UI/View - UIFailedLevel.prefab"
+  ]
+ },
+ {
+  "path": "ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_FatCross.png",
+  "guid": "ee43144c0d68cc041ba5f480f2193380",
+  "size": "512x512",
+  "refs": [
+   "ThirdParty/HC_StarterPack/UI Placeholders/View - RateWindow.prefab",
+   "ThirdParty/HC_StarterPack/UI Placeholders/View - SettingsMenu.prefab",
+   "_Content/Prefab/UI/View - UIShop.prefab"
+  ]
+ },
+ {
+  "path": "ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_PauseIcon.png",
+  "guid": "b221ef0a5adc94c4383c9c1e3db8703e",
+  "size": "512x512",
+  "refs": [
+   "ThirdParty/HC_StarterPack/UI Placeholders/View - IngameButtons.prefab"
+  ]
+ },
+ {
+  "path": "ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_Radial_Shine.png",
+  "guid": "12b5e19f20dcf5340a7dc249ca4af841",
+  "size": "1024x1024",
+  "refs": [
+   "_Content/Prefab/UI/View - BonusBoxes.prefab",
+   "_Content/Prefab/UI/View - UICompletedLevel.prefab"
+  ]
+ },
+ {
+  "path": "ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_RestartIcon.psd",
+  "guid": "715408640bfc65e4e820a9db360f488f",
+  "size": "256x256",
+  "refs": [
+   "ThirdParty/HC_StarterPack/UI Placeholders/View - IngameButtons.prefab"
+  ]
+ },
+ {
+  "path": "ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_RestartIcon_2.png",
+  "guid": "7fef7304e35cd9544a148087da99c75e",
+  "size": "512x512",
+  "refs": [
+   "ThirdParty/HC_StarterPack/Scene/DefaultScene.unity"
+  ]
+ },
+ {
+  "path": "ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_SettingsGearIcon.png",
+  "guid": "5e1b2206c55b63a428e36d378c818b19",
+  "size": "512x512",
+  "refs": [
+   "ThirdParty/HC_StarterPack/Scene/DefaultScene.unity"
+  ]
+ },
+ {
+  "path": "ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_SettingsIcon.png",
+  "guid": "03edc64b4f7405549973b7cd565e839a",
+  "size": "128x128",
+  "refs": [
+   "ThirdParty/HC_StarterPack/UI Placeholders/View - IngameButtons.prefab"
+  ]
+ },
+ {
+  "path": "ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_SettingsIcon_Outline.png",
+  "guid": "7b65b87d83967db469f030fc151c8e74",
+  "size": "128x128",
+  "refs": [
+   "_Content/Prefab/UI/View - SettingsButton.prefab"
+  ]
+ },
+ {
+  "path": "ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_ShopCartIcon.png",
+  "guid": "b579f502ddf3de94ca266e005ac45f1b",
+  "size": "512x512",
+  "refs": [
+   "_Content/Prefab/UI/View - ShopButton.prefab"
+  ]
+ },
+ {
+  "path": "ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_Skull.png",
+  "guid": "3c53b38269d8a6f4891014d6a3abdd5f",
+  "size": "256x256",
+  "refs": [
+   "_Content/Prefab/UI/View - UIFailedLevel.prefab"
+  ]
+ },
+ {
+  "path": "ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_Star.png",
+  "guid": "45c800f0955bd6a499d9230eae06bcea",
+  "size": "256x256",
+  "refs": [
+   "ThirdParty/HC_StarterPack/UI Placeholders/View - RateWindow.prefab"
+  ]
+ },
+ {
+  "path": "ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_VideoAdIcon_hardshadow_0.5K.png",
+  "guid": "93ffc3dac87306c44bac6465653d3179",
+  "size": "512x512",
+  "refs": [
+   "ThirdParty/HC_StarterPack/UI Placeholders/UIButton - RewardedAd01.prefab",
+   "ThirdParty/HC_StarterPack/UI Placeholders/UIButton - RewardedAd02.prefab"
+  ]
+ },
+ {
+  "path": "ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/Pictoicon_Tap.Png",
+  "guid": "0982bfe492b858e45b3589a0fc7d91b1",
+  "size": "128x128",
+  "refs": [
+   "_Content/Prefab/UI/View - MovingTutor.prefab"
+  ]
+ },
+ {
+  "path": "ThirdParty/HC_StarterPack/UI sprites/SimpleShapes/HC_CircleHollow_64.psd",
+  "guid": "dd3a23eab629fb842a2b7c9305738a84",
+  "size": "256x256",
+  "refs": [
+   "ThirdParty/HC_StarterPack/UI Placeholders/SliderRound.prefab"
+  ]
+ },
+ {
+  "path": "ThirdParty/HC_StarterPack/UI sprites/SimpleShapes/HC_CircleInnerFade.png",
+  "guid": "937bf025643e23a48bfc8df9daed54cd",
+  "size": "512x512",
+  "refs": [
+   "_Content/Materils/Particles/Particle_Shockwave.mat"
+  ]
+ },
+ {
+  "path": "ThirdParty/HC_StarterPack/UI sprites/SimpleShapes/HC_CircleSolid_256.png",
+  "guid": "062c1d6ebc9a7384d8bf00a19b25e16a",
+  "size": "256x256",
+  "refs": [
+   "ThirdParty/HC_StarterPack/UI Placeholders/SliderRound.prefab"
+  ]
+ },
+ {
+  "path": "ThirdParty/HC_StarterPack/UI sprites/SimpleShapes/HC_CircleSolid_64.png",
+  "guid": "3747fb232dfde64478b4950635a6c622",
+  "size": "256x256",
+  "refs": [
+   "ThirdParty/HC_StarterPack/Materials/HC_Particle_Circle.mat",
+   "ThirdParty/HC_StarterPack/UI Placeholders/View - RateWindow.prefab",
+   "ThirdParty/HC_StarterPack/UI Placeholders/View - SettingsMenu.prefab",
+   "_Content/Prefab/UI/BonusBox.prefab",
+   "_Content/Prefab/UI/View - CurrentMoney.prefab"
+  ]
+ },
+ {
+  "path": "ThirdParty/HC_StarterPack/UI sprites/SimpleShapes/HC_CircleStretched.png",
+  "guid": "d62dd0a35f9e7c74489983044a8219fb",
+  "size": "256x256",
+  "refs": [
+   "_Content/Materils/Particles/Particle_StretchedCircle.mat"
+  ]
+ },
+ {
+  "path": "ThirdParty/HC_StarterPack/UI sprites/SimpleShapes/HC_SoftShadow.png",
+  "guid": "6955f304d3dc4d640853d6d48a57a407",
+  "size": "256x256",
+  "refs": [
+   "_Content/Materils/Particles/Particle_Glow.mat",
+   "_Content/Prefab/UI/View - BonusBoxes.prefab"
+  ]
+ },
+ {
+  "path": "ThirdParty/HC_StarterPack/UI sprites/SimpleShapes/HC_SolidCircle_hardshadow.png",
+  "guid": "6e25ed953877aa741b80860c05517456",
+  "size": "512x512",
+  "refs": [
+   "ThirdParty/HC_StarterPack/UI Placeholders/View - GDPR.prefab",
+   "ThirdParty/HC_StarterPack/UI Placeholders/View - RateWindow.prefab",
+   "ThirdParty/HC_StarterPack/UI Placeholders/View - SettingsMenu.prefab"
+  ]
+ },
+ {
+  "path": "ThirdParty/HC_StarterPack/UI sprites/SimpleShapes/HC_Superellipse.png",
+  "guid": "92b2dab0d1379744c8db71c9d0f4a307",
+  "size": "512x512",
+  "refs": [
+   "_Content/Prefab/UI/View - UIShop.prefab"
+  ]
+ },
+ {
+  "path": "ThirdParty/HC_StarterPack/UI sprites/SimpleShapes/HC_VerticalGradient.png",
+  "guid": "45775f4d15dbd424c99ad16f9b2911e8",
+  "size": "32x128",
+  "refs": [
+   "_Content/Prefab/UI/View - Loading.prefab",
+   "_Content/Prefab/UI/View - UICompletedLevel.prefab",
+   "_Content/Prefab/UI/View - UIFailedLevel.prefab"
+  ]
+ },
+ {
+  "path": "ThirdParty/Joystick Pack/Sprites/All Axis Backgrounds/AllAxis_Outline.png",
+  "guid": "5b56d9fa0e8bd6e409ed188db38a692c",
+  "size": "512x512",
+  "refs": [
+   "ThirdParty/Joystick Pack/Prefabs/Dynamic Joystick.prefab",
+   "ThirdParty/Joystick Pack/Prefabs/Fixed Joystick.prefab",
+   "ThirdParty/Joystick Pack/Prefabs/Floating Joystick.prefab",
+   "ThirdParty/Joystick Pack/Prefabs/Variable Joystick.prefab"
+  ]
+ },
+ {
+  "path": "ThirdParty/Joystick Pack/Sprites/Handles/Handle_Plain.png",
+  "guid": "010a6e5305fa7004f89c5d317b7b47d4",
+  "size": "257x256",
+  "refs": [
+   "ThirdParty/Joystick Pack/Prefabs/Dynamic Joystick.prefab",
+   "ThirdParty/Joystick Pack/Prefabs/Fixed Joystick.prefab",
+   "ThirdParty/Joystick Pack/Prefabs/Floating Joystick.prefab",
+   "ThirdParty/Joystick Pack/Prefabs/Variable Joystick.prefab"
+  ]
+ },
+ {
+  "path": "ThirdParty/Lean/Common/Examples/Textures/Description.png",
+  "guid": "e3c3aac37d6032c408e6fb79c8b30f96",
+  "size": "536x312",
+  "refs": [
+   "ThirdParty/Lean/Common/Examples/Prefabs/Demo.prefab",
+   "ThirdParty/Lean/Touch+/Examples/Media/Demo.prefab",
+   "ThirdParty/Lean/Touch/Examples/Media/Demo.prefab"
+  ]
+ },
+ {
+  "path": "ThirdParty/Lean/Common/Examples/Textures/Grid.png",
+  "guid": "026cfa8e99aa0914faa770f5d4c58a23",
+  "size": "256x256",
+  "refs": [
+   "ThirdParty/Lean/Common/Examples/Materials/Grid.mat"
+  ]
+ },
+ {
+  "path": "ThirdParty/Lean/Common/Examples/Textures/Heart.png",
+  "guid": "6904a5e63b2f0674e90fe676a13ed777",
+  "size": "392x312",
+  "refs": [
+   "ThirdParty/Lean/Touch+/Examples/Media/Demo.prefab"
+  ]
+ },
+ {
+  "path": "ThirdParty/Lean/Common/Examples/Textures/Left.png",
+  "guid": "8548d034b532fc64f9e26ecfe5f35ff7",
+  "size": "186x190",
+  "refs": [
+   "ThirdParty/Lean/Touch+/Examples/Media/Demo.prefab"
+  ]
+ },
+ {
+  "path": "ThirdParty/Lean/Common/Examples/Textures/Right.png",
+  "guid": "873b489a73575b14fa7f49597735beaa",
+  "size": "186x190",
+  "refs": [
+   "ThirdParty/Lean/Touch+/Examples/Media/Demo.prefab"
+  ]
+ },
+ {
+  "path": "ThirdParty/Lean/Touch+/Examples/Media/ButtonCircle.png",
+  "guid": "a761dc4c77b251f47a51eef9fd12f8cd",
+  "size": "256x256",
+  "refs": [
+   "ThirdParty/Lean/Touch+/Examples/Canvas/01 Finger Down Canvas.unity",
+   "ThirdParty/Lean/Touch+/Examples/Canvas/02    Move.unity",
+   "ThirdParty/Lean/Touch+/Examples/Canvas/04 Multi Update Canvas.unity",
+   "ThirdParty/Lean/Touch+/Examples/Canvas/05    Rotate.unity",
+   "ThirdParty/Lean/Touch+/Examples/Canvas/06       DPad.unity",
+   "ThirdParty/Lean/Touch+/Examples/Canvas/07    Move.unity"
+  ]
+ },
+ {
+  "path": "ThirdParty/Lean/Touch+/Examples/Media/Icon Capsule.png",
+  "guid": "3f1abb350d307d94f96bc3a0365c9ed2",
+  "size": "128x128",
+  "refs": [
+   "ThirdParty/Lean/Touch+/Examples/Canvas/08 Drag To Spawn.unity",
+   "ThirdParty/Lean/Touch+/Examples/Canvas/09    Selectable.unity",
+   "ThirdParty/Lean/Touch+/Examples/Canvas/10       Drop.unity",
+   "ThirdParty/Lean/Touch+/Examples/Canvas/11    Destroy If Blocked.unity",
+   "ThirdParty/Lean/Touch+/Examples/Canvas/12       Required Tag.unity"
+  ]
+ },
+ {
+  "path": "ThirdParty/Lean/Touch+/Examples/Media/Icon Cube.png",
+  "guid": "ee78cfd2a55bd1a4cbe9e23fa4b162c6",
+  "size": "128x128",
+  "refs": [
+   "ThirdParty/Lean/Touch+/Examples/Canvas/08 Drag To Spawn.unity",
+   "ThirdParty/Lean/Touch+/Examples/Canvas/09    Selectable.unity",
+   "ThirdParty/Lean/Touch+/Examples/Canvas/10       Drop.unity",
+   "ThirdParty/Lean/Touch+/Examples/Canvas/11    Destroy If Blocked.unity",
+   "ThirdParty/Lean/Touch+/Examples/Canvas/12       Required Tag.unity",
+   "ThirdParty/Lean/Touch+/Examples/Canvas/15 Swipe Direction Spawn.unity"
+  ]
+ },
+ {
+  "path": "ThirdParty/Lean/Touch+/Examples/Media/Icon Sphere.png",
+  "guid": "bb3b2f9f3db4ee2429c228dbb504e461",
+  "size": "128x128",
+  "refs": [
+   "ThirdParty/Lean/Touch+/Examples/Canvas/08 Drag To Spawn.unity",
+   "ThirdParty/Lean/Touch+/Examples/Canvas/09    Selectable.unity",
+   "ThirdParty/Lean/Touch+/Examples/Canvas/10       Drop.unity",
+   "ThirdParty/Lean/Touch+/Examples/Canvas/11    Destroy If Blocked.unity",
+   "ThirdParty/Lean/Touch+/Examples/Canvas/12       Required Tag.unity",
+   "ThirdParty/Lean/Touch+/Examples/Canvas/15 Swipe Direction Spawn.unity"
+  ]
+ },
+ {
+  "path": "ThirdParty/Lean/Touch+/Examples/Media/Power Indicator.png",
+  "guid": "4f43780b903cd9443977eacb91efd360",
+  "size": "256x128",
+  "refs": [
+   "ThirdParty/Lean/Touch+/Examples/Media/Power Indicator.mat"
+  ]
+ },
+ {
+  "path": "ThirdParty/Lean/Touch+/Examples/Media/SelectionBox.png",
+  "guid": "cc172d709b6e6074eaff8e0ae67fa7e9",
+  "size": "64x64",
+  "refs": [
+   "ThirdParty/Lean/Touch+/Examples/Selection/07 SelectionBox.unity"
+  ]
+ },
+ {
+  "path": "ThirdParty/Lean/Touch+/Examples/Media/SelectionDashesH.png",
+  "guid": "1820159804483e140ad45f5bd8598207",
+  "size": "64x32",
+  "refs": [
+   "ThirdParty/Lean/Touch+/Examples/Selection/08    Dotted.unity"
+  ]
+ },
+ {
+  "path": "ThirdParty/Lean/Touch+/Examples/Media/SelectionDashesV.png",
+  "guid": "272335ba523498c4eb2d90e92f2f643b",
+  "size": "32x64",
+  "refs": [
+   "ThirdParty/Lean/Touch+/Examples/Selection/08    Dotted.unity"
+  ]
+ },
+ {
+  "path": "ThirdParty/Lean/Touch/Examples/Media/ArrowStraight.png",
+  "guid": "f613827a3c667ec40b5b739c13f5524c",
+  "size": "120x276",
+  "refs": [
+   "ThirdParty/Lean/Touch+/Examples/06 Multi Twist.unity",
+   "ThirdParty/Lean/Touch+/Examples/07    One Finger.unity",
+   "ThirdParty/Lean/Touch+/Examples/Canvas/03    Swipe Move.unity",
+   "ThirdParty/Lean/Touch+/Examples/Drag/07 DragMove1D.unity",
+   "ThirdParty/Lean/Touch+/Examples/Drag/08 DragMove2D.unity",
+   "ThirdParty/Lean/Touch+/Examples/Drag/09    Threshold.unity",
+   "ThirdParty/Lean/Touch+/Examples/Drag/17 Direction.unity",
+   "ThirdParty/Lean/Touch+/Examples/Drag/19 DragRescale.unity",
+   "ThirdParty/Lean/Touch+/Examples/Swipe/02    Swap.unity",
+   "ThirdParty/Lean/Touch+/Examples/Swipe/03    Move.unity",
+   "ThirdParty/Lean/Touch+/Examples/Swipe/12    Rotation.unity",
+   "ThirdParty/Lean/Touch/Examples/05    Rotation.unity",
+   "ThirdParty/Lean/Touch/Examples/06    Direction 4.unity",
+   "ThirdParty/Lean/Touch/Examples/07    Direction 8.unity"
+  ]
+ },
+ {
+  "path": "ThirdParty/Lean/Touch/Examples/Media/ArrowTwist.png",
+  "guid": "7b25799558afacf429800c96974fe5e3",
+  "size": "320x320",
+  "refs": [
+   "ThirdParty/Lean/Touch+/Examples/Drag/02    Turn 2D.unity",
+   "ThirdParty/Lean/Touch+/Examples/Drag/03       Reset.unity",
+   "ThirdParty/Lean/Touch+/Examples/Drag/04 DragTurn1D.unity",
+   "ThirdParty/Lean/Touch+/Examples/Drag/05       Step.unity",
+   "ThirdParty/Lean/Touch+/Examples/Drag/16    Turn 2D.unity",
+   "ThirdParty/Lean/Touch+/Examples/Drag/18 DragTorque.unity"
+  ]
+ },
+ {
+  "path": "ThirdParty/Lean/Touch/Examples/Media/BigLogo+.png",
+  "guid": "864e18f746f74c347b411bcb8a69d426",
+  "size": "340x256",
+  "refs": [
+   "ThirdParty/Lean/Touch/Examples/LeanTouch+.unity"
+  ]
+ },
+ {
+  "path": "ThirdParty/Lean/Touch/Examples/Media/Button.png",
+  "guid": "8a0cc84177a110a4085a6fb7ae39a04f",
+  "size": "16x16",
+  "refs": [
+   "ThirdParty/Lean/Touch+/Examples/Canvas/08 Drag To Spawn.unity",
+   "ThirdParty/Lean/Touch+/Examples/Canvas/09    Selectable.unity",
+   "ThirdParty/Lean/Touch+/Examples/Canvas/10       Drop.unity",
+   "ThirdParty/Lean/Touch+/Examples/Canvas/11    Destroy If Blocked.unity",
+   "ThirdParty/Lean/Touch+/Examples/Canvas/12       Required Tag.unity",
+   "ThirdParty/Lean/Touch+/Examples/Canvas/15 Swipe Direction Spawn.unity",
+   "ThirdParty/Lean/Touch/Examples/10       Block.unity",
+   "ThirdParty/Lean/Touch/Examples/13 Transform.unity",
+   "ThirdParty/Lean/Touch/Examples/14    Relative.unity",
+   "ThirdParty/Lean/Touch/Examples/15 Selectable.unity",
+   "ThirdParty/Lean/Touch/Examples/16 Tap To Select.unity",
+   "ThirdParty/Lean/Touch/Examples/17    Transform Relative.unity",
+   "ThirdParty/Lean/Touch/Examples/18    Limit = Stop At Max.unity",
+   "ThirdParty/Lean/Touch/Examples/19    Limit = Deselect First.unity",
+   "ThirdParty/Lean/Touch/Examples/20    Destroy.unity",
+   "ThirdParty/Lean/Touch/Examples/20    Transform Relative.unity",
+   "ThirdParty/Lean/Touch/Examples/21 Tap To Toggle.unity",
+   "ThirdParty/Lean/Touch/Examples/23 Press To Select.unity",
+   "ThirdParty/Lean/Touch/Examples/24    Transform Relative.unity",
+   "ThirdParty/Lean/Touch/Examples/25       Isolate.unity"
+  ]
+ },
+ {
+  "path": "ThirdParty/Lean/Touch/Examples/Media/Circle.png",
+  "guid": "9150d7e95bbb6664f9003b200188f544",
+  "size": "256x256",
+  "refs": [
+   "ThirdParty/Lean/Touch+/Examples/Camera/19 Sidescroll 2D.unity",
+   "ThirdParty/Lean/Touch+/Examples/Camera/20    Zoom.unity",
+   "ThirdParty/Lean/Touch+/Examples/Camera/21       Constrain.unity",
+   "ThirdParty/Lean/Touch+/Examples/Camera/22       Rotate.unity",
+   "ThirdParty/Lean/Touch+/Examples/Camera/23          Map.unity",
+   "ThirdParty/Lean/Touch+/Examples/Dial/07    UI.unity",
+   "ThirdParty/Lean/Touch+/Examples/Drag/DropDestroy.unity",
+   "ThirdParty/Lean/Touch+/Examples/Drag/DropDestroyCount.unity",
+   "ThirdParty/Lean/Touch+/Examples/Line/09 Target 2D.unity",
+   "ThirdParty/Lean/Touch+/Examples/Line/10    Throw.unity",
+   "ThirdParty/Lean/Touch+/Examples/Line/12    Under.unity",
+   "ThirdParty/Lean/Touch+/Examples/PressureScale.unity",
+   "ThirdParty/Lean/Touch+/Examples/Slingshot.unity",
+   "ThirdParty/Lean/Touch+/Examples/Swipe/09    TranslateRigidbody2D.unity",
+   "ThirdParty/Lean/Touch+/Examples/Swipe/10       Under.unity",
+   "ThirdParty/Lean/Touch/Examples/Sidescroll2D.unity"
+  ]
+ },
+ {
+  "path": "ThirdParty/Lean/Touch/Examples/Media/FingerVisualization.png",
+  "guid": "25c48be3a87ea0f489a6d41c9c9a2194",
+  "size": "32x32",
+  "refs": [
+   "ThirdParty/Lean/Touch+/Examples/01 Finger Held.unity",
+   "ThirdParty/Lean/Touch+/Examples/02    Spawn.unity",
+   "ThirdParty/Lean/Touch+/Examples/03 Finger Tap Expired.unity",
+   "ThirdParty/Lean/Touch+/Examples/04    Rotate.unity",
+   "ThirdParty/Lean/Touch+/Examples/05    Isolate.unity",
+   "ThirdParty/Lean/Touch+/Examples/06 Multi Twist.unity",
+   "ThirdParty/Lean/Touch+/Examples/07    One Finger.unity",
+   "ThirdParty/Lean/Touch+/Examples/08    Axis.unity",
+   "ThirdParty/Lean/Touch+/Examples/09       Delay.unity",
+   "ThirdParty/Lean/Touch+/Examples/10 Multi Tap.unity",
+   "ThirdParty/Lean/Touch+/Examples/11 Translate Rigidbody.unity",
+   "ThirdParty/Lean/Touch+/Examples/12    Under.unity",
+   "ThirdParty/Lean/Touch+/Examples/13 Translate Rigidbody2D.unity",
+   "ThirdParty/Lean/Touch+/Examples/14    Under.unity",
+   "ThirdParty/Lean/Touch+/Examples/15 First Down & Last Up.unity",
+   "ThirdParty/Lean/Touch+/Examples/16 Multi Held.unity",
+   "ThirdParty/Lean/Touch+/Examples/Camera/01 Orbit.unity",
+   "ThirdParty/Lean/Touch+/Examples/Camera/02    Zoom.unity",
+   "ThirdParty/Lean/Touch+/Examples/Camera/03       Wheel.unity",
+   "ThirdParty/Lean/Touch+/Examples/Camera/04       Relative.unity",
+   "ThirdParty/Lean/Touch+/Examples/Camera/05    Auto Rotate.unity",
+   "ThirdParty/Lean/Touch+/Examples/Camera/06    Dolly.unity",
+   "ThirdParty/Lean/Touch+/Examples/Camera/07       Collision.unity",
+   "ThirdParty/Lean/Touch+/Examples/Camera/08    Center.unity",
+   "ThirdParty/Lean/Touch+/Examples/Camera/09    Move.unity",
+   "ThirdParty/Lean/Touch+/Examples/Camera/10       TopDown.unity",
+   "ThirdParty/Lean/Touch+/Examples/Camera/11    Swipe.unity",
+   "ThirdParty/Lean/Touch+/Examples/Camera/12    Snap.unity",
+   "ThirdParty/Lean/Touch+/Examples/Camera/13 First Person.unity",
+   "ThirdParty/Lean/Touch+/Examples/Camera/14    Move.unity",
+   "ThirdParty/Lean/Touch+/Examples/Camera/15    Tap Look.unity",
+   "ThirdParty/Lean/Touch+/Examples/Camera/16 Freeflight.unity",
+   "ThirdParty/Lean/Touch+/Examples/Camera/17    Rigidbody.unity",
+   "ThirdParty/Lean/Touch+/Examples/Camera/18    Object.unity",
+   "ThirdParty/Lean/Touch+/Examples/Camera/19 Sidescroll 2D.unity",
+   "ThirdParty/Lean/Touch+/Examples/Camera/20    Zoom.unity",
+   "ThirdParty/Lean/Touch+/Examples/Camera/21       Constrain.unity",
+   "ThirdParty/Lean/Touch+/Examples/Camera/22       Rotate.unity",
+   "ThirdParty/Lean/Touch+/Examples/Camera/23          Map.unity",
+   "ThirdParty/Lean/Touch+/Examples/Camera/24 Sidescroll 3D.unity",
+   "ThirdParty/Lean/Touch+/Examples/Camera/25    Zoom.unity",
+   "ThirdParty/Lean/Touch+/Examples/Camera/26       Rotate.unity",
+   "ThirdParty/Lean/Touch+/Examples/Camera/27 Top Down.unity",
+   "ThirdParty/Lean/Touch+/Examples/Camera/28    SwipeMove.unity",
+   "ThirdParty/Lean/Touch+/Examples/Camera/29       Clamp.unity",
+   "ThirdParty/Lean/Touch+/Examples/Camera/Conflicting Controls.unity",
+   "ThirdParty/Lean/Touch+/Examples/Camera/One Finger Zoom.unity",
+   "ThirdParty/Lean/Touch+/Examples/Canvas/01 Finger Down Canvas.unity",
+   "ThirdParty/Lean/Touch+/Examples/Canvas/02    Move.unity",
+   "ThirdParty/Lean/Touch+/Examples/Canvas/03    Swipe Move.unity",
+   "ThirdParty/Lean/Touch+/Examples/Canvas/04 Multi Update Canvas.unity",
+   "ThirdParty/Lean/Touch+/Examples/Canvas/05    Rotate.unity",
+   "ThirdParty/Lean/Touch+/Examples/Canvas/06       DPad.unity",
+   "ThirdParty/Lean/Touch+/Examples/Canvas/07    Move.unity",
+   "ThirdParty/Lean/Touch+/Examples/Canvas/08 Drag To Spawn.unity",
+   "ThirdParty/Lean/Touch+/Examples/Canvas/09    Selectable.unity",
+   "ThirdParty/Lean/Touch+/Examples/Canvas/10       Drop.unity",
+   "ThirdParty/Lean/Touch+/Examples/Canvas/11    Destroy If Blocked.unity",
+   "ThirdParty/Lean/Touch+/Examples/Canvas/12       Required Tag.unity",
+   "ThirdParty/Lean/Touch+/Examples/Canvas/15 Swipe Direction Spawn.unity",
+   "ThirdParty/Lean/Touch+/Examples/Constrain/01 Constrain Scale.unity",
+   "ThirdParty/Lean/Touch+/Examples/Constrain/02 Constrain To Box.unity",
+   "ThirdParty/Lean/Touch+/Examples/Constrain/03 Constrain To Axis.unity",
+   "ThirdParty/Lean/Touch+/Examples/Constrain/04 Constrain To Collider.unity",
+   "ThirdParty/Lean/Touch+/Examples/Constrain/05 Constrain To Colliders.unity",
+   "ThirdParty/Lean/Touch+/Examples/Constrain/06 Constrain To Direction.unity",
+   "ThirdParty/Lean/Touch+/Examples/Constrain/07 Constrain Rigidbody.unity",
+   "ThirdParty/Lean/Touch+/Examples/Constrain/08 Constrain Rigidbody2D.unity",
+   "ThirdParty/Lean/Touch+/Examples/Dial/01 Dial 3D.unity",
+   "ThirdParty/Lean/Touch+/Examples/Dial/02    Clamp.unity",
+   "ThirdParty/Lean/Touch+/Examples/Dial/03    Lever.unity",
+   "ThirdParty/Lean/Touch+/Examples/Dial/04    Trigger.unity",
+   "ThirdParty/Lean/Touch+/Examples/Dial/05    Angle.unity",
+   "ThirdParty/Lean/Touch+/Examples/Dial/06       0 to 1.unity",
+   "ThirdParty/Lean/Touch+/Examples/Dial/07    UI.unity",
+   "ThirdParty/Lean/Touch+/Examples/Dial/08 Rotate To Position.unity",
+   "ThirdParty/Lean/Touch+/Examples/Dial/09    Under.unity",
+   "ThirdParty/Lean/Touch+/Examples/Drag/01 Drag.unity",
+   "ThirdParty/Lean/Touch+/Examples/Drag/02    Turn 2D.unity",
+   "ThirdParty/Lean/Touch+/Examples/Drag/03       Reset.unity",
+   "ThirdParty/Lean/Touch+/Examples/Drag/04 DragTurn1D.unity",
+   "ThirdParty/Lean/Touch+/Examples/Drag/05       Step.unity",
+   "ThirdParty/Lean/Touch+/Examples/Drag/06 DragDoors.unity",
+   "ThirdParty/Lean/Touch+/Examples/Drag/07 DragMove1D.unity",
+   "ThirdParty/Lean/Touch+/Examples/Drag/08 DragMove2D.unity",
+   "ThirdParty/Lean/Touch+/Examples/Drag/09    Threshold.unity",
+   "ThirdParty/Lean/Touch+/Examples/Drag/10 DragAlongPath.unity",
+   "ThirdParty/Lean/Touch+/Examples/Drag/11    Under.unity",
+   "ThirdParty/Lean/Touch+/Examples/Drag/12    Smooth.unity",
+   "ThirdParty/Lean/Touch+/Examples/Drag/13 DragUnderAlongPlane.unity",
+   "ThirdParty/Lean/Touch+/Examples/Drag/14    Snap.unity",
+   "ThirdParty/Lean/Touch+/Examples/Drag/15 Pull.unity",
+   "ThirdParty/Lean/Touch+/Examples/Drag/16    Turn 2D.unity",
+   "ThirdParty/Lean/Touch+/Examples/Drag/17 Direction.unity",
+   "ThirdParty/Lean/Touch+/Examples/Drag/18 DragTorque.unity",
+   "ThirdParty/Lean/Touch+/Examples/Drag/19 DragRescale.unity",
+   "ThirdParty/Lean/Touch+/Examples/Drag/DragMeshColor.unity",
+   "ThirdParty/Lean/Touch+/Examples/Drag/DragMeshDeform.unity",
+   "ThirdParty/Lean/Touch+/Examples/Drag/DropDestroy.unity",
+   "ThirdParty/Lean/Touch+/Examples/Drag/DropDestroyCount.unity",
+   "ThirdParty/Lean/Touch+/Examples/Follow/01 Chase 3D.unity",
+   "ThirdParty/Lean/Touch+/Examples/Follow/02    Under.unity",
+   "ThirdParty/Lean/Touch+/Examples/Follow/03    Waypoints.unity",
+   "ThirdParty/Lean/Touch+/Examples/Follow/04 Chase Rigidbody.unity",
+   "ThirdParty/Lean/Touch+/Examples/Follow/05    Plane.unity",
+   "ThirdParty/Lean/Touch+/Examples/Follow/06 Chase Rigidbody2D.unity",
+   "ThirdParty/Lean/Touch+/Examples/Follow/07 FollowFinger.unity",
+   "ThirdParty/Lean/Touch+/Examples/Follow/08    Released.unity",
+   "ThirdParty/Lean/Touch+/Examples/Follow/09    Rotation.unity",
+   "ThirdParty/Lean/Touch+/Examples/Follow/10 FollowFingerLine.unity",
+   "ThirdParty/Lean/Touch+/Examples/GrabSpinThrow.unity",
+   "ThirdParty/Lean/Touch+/Examples/Line/01 Line.unity",
+   "ThirdParty/Lean/Touch+/Examples/Line/02    Power.unity",
+   "ThirdParty/Lean/Touch+/Examples/Line/03    Clamp.unity",
+   "ThirdParty/Lean/Touch+/Examples/Line/04    SpawnThrow 3D.unity",
+   "ThirdParty/Lean/Touch+/Examples/Line/05    SpawnThrow 2D.unity",
+   "ThirdParty/Lean/Touch+/Examples/Line/06 Target 3D.unity",
+   "ThirdParty/Lean/Touch+/Examples/Line/07    Throw.unity",
+   "ThirdParty/Lean/Touch+/Examples/Line/08    Under.unity",
+   "ThirdParty/Lean/Touch+/Examples/Line/09 Target 2D.unity",
+   "ThirdParty/Lean/Touch+/Examples/Line/10    Throw.unity",
+   "ThirdParty/Lean/Touch+/Examples/Line/11       Rotate.unity",
+   "ThirdParty/Lean/Touch+/Examples/Line/12    Under.unity",
+   "ThirdParty/Lean/Touch+/Examples/Line/Pong Launch.unity",
+   "ThirdParty/Lean/Touch+/Examples/PressureScale.unity",
+   "ThirdParty/Lean/Touch+/Examples/ReplayFinger.unity",
+   "ThirdParty/Lean/Touch+/Examples/Selection/01 Reselect Count.unity",
+   "ThirdParty/Lean/Touch+/Examples/Selection/02 Selected Time.unity",
+   "ThirdParty/Lean/Touch+/Examples/Selection/03    Action.unity",
+   "ThirdParty/Lean/Touch+/Examples/Selection/04 DragSelect.unity",
+   "ThirdParty/Lean/Touch+/Examples/Selection/05    TransformRelative.unity",
+   "ThirdParty/Lean/Touch+/Examples/Selection/06    WithinRange.unity",
+   "ThirdParty/Lean/Touch+/Examples/Selection/07 SelectionBox.unity",
+   "ThirdParty/Lean/Touch+/Examples/Selection/08    Dotted.unity",
+   "ThirdParty/Lean/Touch+/Examples/Selection/09 Pickable.unity",
+   "ThirdParty/Lean/Touch+/Examples/Selection/10    Down.unity",
+   "ThirdParty/Lean/Touch+/Examples/Selection/11    Press.unity",
+   "ThirdParty/Lean/Touch+/Examples/Selection/Count.unity",
+   "ThirdParty/Lean/Touch+/Examples/Shape/01 ShapeDetector.unity",
+   "ThirdParty/Lean/Touch+/Examples/Shape/02    Loop.unity",
+   "ThirdParty/Lean/Touch+/Examples/Shape/03    Direction.unity",
+   "ThirdParty/Lean/Touch+/Examples/Shape/04    Partial.unity",
+   "ThirdParty/Lean/Touch+/Examples/Slingshot.unity",
+   "ThirdParty/Lean/Touch+/Examples/SwapBlocks2D.unity",
+   "ThirdParty/Lean/Touch+/Examples/Swipe/01 Finger Swipe.unity",
+   "ThirdParty/Lean/Touch+/Examples/Swipe/02    Swap.unity",
+   "ThirdParty/Lean/Touch+/Examples/Swipe/03    Move.unity",
+   "ThirdParty/Lean/Touch+/Examples/Swipe/04    Turn.unity",
+   "ThirdParty/Lean/Touch+/Examples/Swipe/05    Translate.unity",
+   "ThirdParty/Lean/Touch+/Examples/Swipe/06       Under.unity",
+   "ThirdParty/Lean/Touch+/Examples/Swipe/07    Translate Rigidbody.unity",
+   "ThirdParty/Lean/Touch+/Examples/Swipe/08       Under.unity",
+   "ThirdParty/Lean/Touch+/Examples/Swipe/09    TranslateRigidbody2D.unity",
+   "ThirdParty/Lean/Touch+/Examples/Swipe/10       Under.unity",
+   "ThirdParty/Lean/Touch+/Examples/Swipe/11 Finger Flick.unity",
+   "ThirdParty/Lean/Touch+/Examples/Swipe/12    Rotation.unity",
+   "ThirdParty/Lean/Touch+/Examples/Swipe/13    Multiple.unity",
+   "ThirdParty/Lean/Touch+/Examples/Swipe/14 Multi Swipe.unity",
+   "ThirdParty/Lean/Touch+/Examples/TransformRevert.unity",
+   "ThirdParty/Lean/Touch+/Examples/TransformToggle.unity",
+   "ThirdParty/Lean/Touch/Examples/01 Finger Down.unity",
+   "ThirdParty/Lean/Touch/Examples/02    Position.unity",
+   "ThirdParty/Lean/Touch/Examples/03 Finger Up.unity",
+   "ThirdParty/Lean/Touch/Examples/04 Finger Swipe.unity",
+   "ThirdParty/Lean/Touch/Examples/05    Rotation.unity",
+   "ThirdParty/Lean/Touch/Examples/06    Direction 4.unity",
+   "ThirdParty/Lean/Touch/Examples/07    Direction 8.unity",
+   "ThirdParty/Lean/Touch/Examples/08 Finger Tap.unity",
+   "ThirdParty/Lean/Touch/Examples/09    Spawn.unity",
+   "ThirdParty/Lean/Touch/Examples/10       Block.unity",
+   "ThirdParty/Lean/Touch/Examples/11       Double.unity",
+   "ThirdParty/Lean/Touch/Examples/12 Finger Old.unity",
+   "ThirdParty/Lean/Touch/Examples/13 Transform.unity",
+   "ThirdParty/Lean/Touch/Examples/14    Relative.unity",
+   "ThirdParty/Lean/Touch/Examples/15 Selectable.unity",
+   "ThirdParty/Lean/Touch/Examples/16 Tap To Select.unity",
+   "ThirdParty/Lean/Touch/Examples/17    Transform Relative.unity",
+   "ThirdParty/Lean/Touch/Examples/18    Limit = Stop At Max.unity",
+   "ThirdParty/Lean/Touch/Examples/19    Limit = Deselect First.unity",
+   "ThirdParty/Lean/Touch/Examples/20    Destroy.unity",
+   "ThirdParty/Lean/Touch/Examples/20    Transform Relative.unity",
+   "ThirdParty/Lean/Touch/Examples/21 Tap To Toggle.unity",
+   "ThirdParty/Lean/Touch/Examples/23 Press To Select.unity",
+   "ThirdParty/Lean/Touch/Examples/24    Transform Relative.unity",
+   "ThirdParty/Lean/Touch/Examples/25       Isolate.unity",
+   "ThirdParty/Lean/Touch/Examples/Finger Trail.unity",
+   "ThirdParty/Lean/Touch/Examples/LeanTouch+.unity",
+   "ThirdParty/Lean/Touch/Examples/Sidescroll2D.unity",
+   "ThirdParty/Lean/Touch/Examples/Sidescroll3D.unity",
+   "ThirdParty/Lean/Touch/Examples/TouchEvents.unity",
+   "ThirdParty/Lean/Touch/Examples/TwistRotateCustomAxis.unity"
+  ]
+ },
+ {
+  "path": "ThirdParty/Lean/Touch/Examples/Media/GlowingLine.png",
+  "guid": "1e8362097aaf1d5418f5e5a083f842e9",
+  "size": "128x16",
+  "refs": [
+   "ThirdParty/Lean/Touch/Examples/Media/Line.mat"
+  ]
+ },
+ {
+  "path": "ThirdParty/Lean/Touch/Examples/Media/GlowingTrail.png",
+  "guid": "8aa2527d78a48b5429dff156ab3641aa",
+  "size": "128x256",
+  "refs": [
+   "ThirdParty/Lean/Touch/Examples/Media/Trail.mat"
+  ]
+ },
+ {
+  "path": "ThirdParty/Lean/Touch/Examples/Media/Plus.png",
+  "guid": "db2224dd326a6f447817905cfc1a363f",
+  "size": "392x312",
+  "refs": [
+   "ThirdParty/Lean/Touch/Examples/Media/Demo.prefab"
+  ]
+ },
+ {
+  "path": "ThirdParty/Lean/Touch/Examples/Media/Square.png",
+  "guid": "acc73d9fcd4c1f1418c2e41248a0bc6b",
+  "size": "256x256",
+  "refs": [
+   "ThirdParty/Lean/Touch+/Examples/13 Translate Rigidbody2D.unity",
+   "ThirdParty/Lean/Touch+/Examples/14    Under.unity",
+   "ThirdParty/Lean/Touch+/Examples/Camera/21       Constrain.unity",
+   "ThirdParty/Lean/Touch+/Examples/Canvas/03    Swipe Move.unity",
+   "ThirdParty/Lean/Touch+/Examples/Constrain/08 Constrain Rigidbody2D.unity",
+   "ThirdParty/Lean/Touch+/Examples/Dial/07    UI.unity",
+   "ThirdParty/Lean/Touch+/Examples/Follow/06 Chase Rigidbody2D.unity",
+   "ThirdParty/Lean/Touch+/Examples/Line/05    SpawnThrow 2D.unity",
+   "ThirdParty/Lean/Touch+/Examples/Line/11       Rotate.unity",
+   "ThirdParty/Lean/Touch+/Examples/Media/Selectable Block.prefab",
+   "ThirdParty/Lean/Touch+/Examples/Selection/01 Reselect Count.unity",
+   "ThirdParty/Lean/Touch+/Examples/Selection/02 Selected Time.unity",
+   "ThirdParty/Lean/Touch+/Examples/Selection/03    Action.unity",
+   "ThirdParty/Lean/Touch+/Examples/Selection/04 DragSelect.unity",
+   "ThirdParty/Lean/Touch+/Examples/Selection/05    TransformRelative.unity",
+   "ThirdParty/Lean/Touch+/Examples/Slingshot.unity",
+   "ThirdParty/Lean/Touch/Examples/13 Transform.unity",
+   "ThirdParty/Lean/Touch/Examples/14    Relative.unity",
+   "ThirdParty/Lean/Touch/Examples/15 Selectable.unity",
+   "ThirdParty/Lean/Touch/Examples/16 Tap To Select.unity",
+   "ThirdParty/Lean/Touch/Examples/17    Transform Relative.unity",
+   "ThirdParty/Lean/Touch/Examples/18    Limit = Stop At Max.unity",
+   "ThirdParty/Lean/Touch/Examples/19    Limit = Deselect First.unity",
+   "ThirdParty/Lean/Touch/Examples/20    Destroy.unity",
+   "ThirdParty/Lean/Touch/Examples/20    Transform Relative.unity",
+   "ThirdParty/Lean/Touch/Examples/21 Tap To Toggle.unity",
+   "ThirdParty/Lean/Touch/Examples/23 Press To Select.unity",
+   "ThirdParty/Lean/Touch/Examples/24    Transform Relative.unity",
+   "ThirdParty/Lean/Touch/Examples/25       Isolate.unity"
+  ]
+ },
+ {
+  "path": "ThirdParty/NaughtyAttributes/Samples/DemoScene/TestAssets/icon-github.png",
+  "guid": "005888ede18a58e4db8d069cfa3007cb",
+  "size": "512x512",
+  "refs": [
+   "ThirdParty/NaughtyAttributes/Samples/DemoScene/DemoScene.unity"
+  ]
+ },
+ {
+  "path": "_Content/2D/HC_CircleInnerFade_02.png",
+  "guid": "d5091b30c5894c04aa6f042e065281ea",
+  "size": "512x512",
+  "refs": [
+   "_Content/Prefab/Char_Full Root Skins.prefab",
+   "_Content/Prefab/UI/SkinShop/Skin.prefab",
+   "_Content/Prefab/UI/View - MovingTutor.prefab",
+   "_Content/Prefab/_old/Char_Full Root.prefab"
+  ]
+ },
+ {
+  "path": "_Content/2D/HC_CircleStretched_upward.png",
+  "guid": "67ba346c33ee7e64f9d2414cf12b5f68",
+  "size": "256x256",
+  "refs": [
+   "_Content/Prefab/Char_Full Root Skins.prefab",
+   "_Content/Prefab/UI/View - MovingTutor.prefab",
+   "_Content/Prefab/_old/Char_Full Root.prefab"
+  ]
+ },
+ {
+  "path": "_Content/2D/Icons/Hat_CAT.png",
+  "guid": "853cb48a0f14d5f45b0f3ee421a55de6",
+  "size": "512x512",
+  "refs": [
+   "_Content/Prefab/UI/View - UIShop.prefab",
+   "_Content/Skins.asset"
+  ]
+ },
+ {
+  "path": "_Content/2D/Icons/Hat_DEFAULT.png",
+  "guid": "f76287cf5a03c4d4889815cddd68405e",
+  "size": "512x512",
+  "refs": [
+   "_Content/Prefab/UI/SkinShop/Skin.prefab",
+   "_Content/Skins.asset"
+  ]
+ },
+ {
+  "path": "_Content/2D/Icons/Hat_DINO.png",
+  "guid": "b0bee79c54561ff4eb14bbafad279b5f",
+  "size": "512x512",
+  "refs": [
+   "_Content/Prefab/UI/View - UIShop.prefab",
+   "_Content/Skins.asset"
+  ]
+ },
+ {
+  "path": "_Content/2D/Icons/Hat_MOUSE.png",
+  "guid": "75ee6253198e307428a27db9fc781175",
+  "size": "512x512",
+  "refs": [
+   "_Content/Skins.asset"
+  ]
+ },
+ {
+  "path": "_Content/2D/Icons/Hat_PANDA.png",
+  "guid": "73544cd97a91ede4aa0e673490701be4",
+  "size": "512x512",
+  "refs": [
+   "_Content/Prefab/UI/View - UIShop.prefab",
+   "_Content/Skins.asset"
+  ]
+ },
+ {
+  "path": "_Content/2D/Icons/Hat_ROOSTER.png",
+  "guid": "f1812e8861c6f0d4fbeb37c741924035",
+  "size": "512x512",
+  "refs": [
+   "_Content/Prefab/UI/View - UIShop.prefab",
+   "_Content/Skins.asset"
+  ]
+ },
+ {
+  "path": "_Content/2D/LoadingIcon.png",
+  "guid": "98450d86f7d74254fa03a7104638c210",
+  "size": "128x128",
+  "refs": [
+   "_Content/Prefab/UI/View - Loading.prefab"
+  ]
+ },
+ {
+  "path": "_Content/2D/Sprites/Icon_ImageIcon_Gift_Purple.png",
+  "guid": "00ce48f046b039c468e93d6a2a3b8fb8",
+  "size": "76x81",
+  "refs": [
+   "_Content/Prefab/UI/BonusBox.prefab",
+   "_Content/Prefab/UI/View - LevelProgress.prefab"
+  ]
+ },
+ {
+  "path": "_Content/2D/Sprites/Icon_ImageIcon_Glod01_s.png",
+  "guid": "011cc988ebb12c54f8351dcae5ad6daf",
+  "size": "63x65",
+  "refs": [
+   "_Content/Prefab/UI/SkinShop/Skin.prefab"
+  ]
+ },
+ {
+  "path": "_Content/2D/Sprites/Icon_ImageIcon_Glod02.png",
+  "guid": "775a5221f646aa9448682e5efc1f2666",
+  "size": "70x81",
+  "refs": [
+   "_Content/Prefab/Managers.prefab"
+  ]
+ },
+ {
+  "path": "_Content/2D/Sprites/Icon_Key_Gold.png",
+  "guid": "bc382cc9e1b26b048862fbf5861ce00e",
+  "size": "128x128",
+  "refs": [
+   "_Content/Prefab/UI/KeyPrefabUi.prefab",
+   "_Content/Prefab/UI/View - BonusBoxes.prefab",
+   "_Content/Prefab/UI/View - UICompletedLevel.prefab"
+  ]
+ },
+ {
+  "path": "_Content/2D/Sprites/Icon_Reward_Pass_gold.png",
+  "guid": "9aa5ae67a1708584496c5d04ff6c43f4",
+  "size": "256x189",
+  "refs": [
+   "_Content/Prefab/Managers.prefab",
+   "_Content/Prefab/UI/BonusBox.prefab",
+   "_Content/Prefab/UI/View - CurrentMoney.prefab",
+   "_Content/Prefab/UI/View - UICompletedLevel.prefab",
+   "_Content/Prefab/UI/View - UIFailedLevel.prefab"
+  ]
+ },
+ {
+  "path": "_Content/2D/Sprites/Icon_ShopIcon_Gold2.png",
+  "guid": "3e4cbdd68081ab44c9e13237746a04b9",
+  "size": "230x177",
+  "refs": [
+   "_Content/Prefab/Managers.prefab"
+  ]
+ },
+ {
+  "path": "_Content/2D/Sprites/Icon_ShopIcon_Gold4.png",
+  "guid": "ab2ba06101b9f3840a4e0f18a47bd708",
+  "size": "364x292",
+  "refs": [
+   "_Content/Prefab/Managers.prefab"
+  ]
+ },
+ {
+  "path": "_Content/2D/Textures/SkyBox_City.png",
+  "guid": "286f871bfd20022439442364387b61eb",
+  "size": "1024x1024",
+  "refs": [
+   "_Content/Bioms.asset"
+  ]
+ },
+ {
+  "path": "_Content/2D/Textures/SkyBox_Egypt.png",
+  "guid": "34798d7713f6da348ad0ac8057e95b4a",
+  "size": "1024x1024",
+  "refs": [
+   "_Content/Bioms.asset"
+  ]
+ },
+ {
+  "path": "_Content/2D/Textures/SkyBox_Mountains.png",
+  "guid": "63005b8a3f16b524db15d687199e008a",
+  "size": "1024x1024",
+  "refs": [
+   "_Content/Bioms.asset",
+   "_Content/Scenes/MainScene.unity",
+   "_Content/Scenes/icons.unity"
+  ]
+ },
+ {
+  "path": "_Content/2D/Textures/SkyBox_Tropical.png",
+  "guid": "aa69bddb93be35147b2cc423fa76c5c7",
+  "size": "1024x1024",
+  "refs": [
+   "_Content/Bioms.asset"
+  ]
+ },
+ {
+  "path": "_Content/2D/Textures/TEX_Rope.png",
+  "guid": "cd91ddf9074c36444b3e0b96381ed8be",
+  "size": "1024x1024",
+  "refs": [
+   "_Content/Models/Props/Ropes/Rope.mat"
+  ]
+ },
+ {
+  "path": "_Content/Models/Props/Items/KeyTEX.png",
+  "guid": "5d28009fc0e224842b5249088195a76c",
+  "size": "32x16",
+  "refs": [
+   "_Content/Models/Props/Items/Key.mat"
+  ]
+ }
+]

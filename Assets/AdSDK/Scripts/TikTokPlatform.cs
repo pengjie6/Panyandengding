@@ -563,7 +563,7 @@ public class TikTokPlatform : IAdPlatform
         shareJson["extra"]["videoPath"] = "/xxx/xxx.mp4";//录屏分享的话，路径是 OnRecordComplete 拿到的路径
         JsonData videoTopics = new JsonData();
         videoTopics.SetJsonType(JsonType.Array);
-        videoTopics.Add("攀岩我最溜");
+        videoTopics.Add("闯障登顶望川");
         videoTopics.Add("休闲闯关");
         shareJson["extra"]["videoTopics"] = videoTopics;
         shareJson["extra"]["hashtag_list"] = videoTopics;

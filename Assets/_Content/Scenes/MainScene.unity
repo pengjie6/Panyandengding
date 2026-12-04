@@ -1293,6 +1293,7 @@ GameObject:
   - component: {fileID: 933123536}
   - component: {fileID: 933123535}
   - component: {fileID: 933123537}
+  - component: {fileID: 933123538}
   m_Layer: 0
   m_Name: jiliBtn
   m_TagString: Untagged
@@ -1400,19 +1401,20 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 933123535}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 774740146}
-        m_TargetAssemblyTypeName: 
-        m_MethodName: SetActive
-        m_Mode: 6
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 1
-        m_CallState: 2
+      m_Calls: []
+--- !u!114 &933123538
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 933123533}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ba628179380b44c9b31224d2d4107ade, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  rewardAmount: 30
 --- !u!1001 &970068000
 PrefabInstance:
   m_ObjectHideFlags: 0
