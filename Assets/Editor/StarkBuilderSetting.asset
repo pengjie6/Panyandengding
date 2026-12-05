@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   tag: 0
   wasmResourceUrl: http://
-  OutputDir: "D:\\Unity\\project\\Unity2022_\u6500\u5CA9\u6211\u6700\u6E9C\\Unity2022_\u6500\u5CA9\u6211\u6700\u6E9C\\tt-minigame"
+  OutputDir: "D:\\unitystudy\\project\\\u6500\u5CA9\u767B\u9876\\tt-minigame"
   useByteAudioAPI: 0
   wasmMemorySize: 128
   isWebGL2: 1
@@ -55,12 +55,12 @@ MonoBehaviour:
   _appId: tt1ede686380a0448002
   version: 
   autoVersion: 0
-  _webglPackagePath: "D:\\Unity\\project\\Unity2022_\u6500\u5CA9\u6211\u6700\u6E9C\\Unity2022_\u6500\u5CA9\u6211\u6700\u6E9C\\tt-minigame\\tt-minigame"
+  _webglPackagePath: "D:\\unitystudy\\project\\\u6500\u5CA9\u767B\u9876\\tt-minigame\\tt-minigame"
   _orientation: 0
   _iOSPerformancePlus: 0
   _menuButtonStyle: 0
   _publishType: 0
   publishDesc: 
-  idePath: "D:/dykfz/@bytedminiprogram-ide/\u6296\u97F3\u5F00\u53D1\u8005\u5DE5\u5177.exe"
+  idePath: "D:/TikTok_Developer/@bytedminiprogram-ide/\u6296\u97F3\u5F00\u53D1\u8005\u5DE5\u5177.exe"
   isConvert: 0
   isOldBuildFormat: 0
