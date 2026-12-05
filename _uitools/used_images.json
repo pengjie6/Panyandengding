@@ -1,500 +1,3262 @@
-[
- {
-  "path": "AdSDK/Resources/close (2).png",
-  "guid": "a33bf245a4cd2654d932fe8207620e3b",
-  "files": [
-   "AdSDK/Resources/cebianPanel.prefab"
-  ]
- },
- {
-  "path": "AdSDK/Resources/ima1.png",
-  "guid": "b68d8ad9a706b6e428ba05efb1f4e856",
-  "files": [
-   "AdSDK/Resources/cebianPanel.prefab"
-  ]
- },
- {
-  "path": "AdSDK/Resources/ima2.png",
-  "guid": "31aeabf6d581673449719fbaaf60daae",
-  "files": [
-   "AdSDK/Resources/cebianPanel.prefab"
-  ]
- },
- {
-  "path": "AdSDK/Resources/ui_coin.png",
-  "guid": "9cd630039ac498b43bec5aa061009136",
-  "files": [
-   "AdSDK/Resources/AdConfirm.prefab",
-   "AdSDK/Resources/AdSliderBar.prefab"
-  ]
- },
- {
-  "path": "AdSDK/Resources/ui_upgrades_frame.png",
-  "guid": "a93bd9001c13b4a42b5abadb9bfb688c",
-  "files": [
-   "AdSDK/Resources/AdSliderBar.prefab"
-  ]
- },
- {
-  "path": "AdSDK/Resources/vd (2).png",
-  "guid": "577de7411925ce647b687ec305efcc8a",
-  "files": [
-   "AdSDK/Resources/AdConfirm.prefab"
-  ]
- },
- {
-  "path": "AdSDK/Resources/×.png",
-  "guid": "3678a79c2f635d944899fa24f04ec5df",
-  "files": [
-   "AdSDK/Resources/AdSliderBar.prefab"
-  ]
- },
- {
-  "path": "AdSDK/Resources/侧边栏底板.png",
-  "guid": "f5b8203be20c0714381bf52eafafee4f",
-  "files": [
-   "AdSDK/Resources/AdConfirm.prefab",
-   "AdSDK/Resources/cebianPanel.prefab"
-  ]
- },
- {
-  "path": "AdSDK/Resources/修改侧边栏按钮图标 (1).png",
-  "guid": "69e3aef4869ed894dbf0e9fc619e13fc",
-  "files": [
-   "_Content/Scenes/MainScene.unity"
-  ]
- },
- {
-  "path": "AdSDK/Resources/修改侧边栏按钮图标6.png",
-  "guid": "65025462d751ae34aab77963857a2292",
-  "files": [
-   "_Content/Scenes/MainScene.unity"
-  ]
- },
- {
-  "path": "AdSDK/Resources/按钮.png",
-  "guid": "20e3fe07461b9fd4db1dafda0ad886c8",
-  "files": [
-   "AdSDK/Resources/AdConfirm.prefab",
-   "AdSDK/Resources/cebianPanel.prefab"
-  ]
- },
- {
-  "path": "AdSDK/Resources/领取按钮.png",
-  "guid": "66c5a9b5f3e024948a2297188bdb2d51",
-  "files": [
-   "AdSDK/Resources/AdConfirm.prefab"
-  ]
- },
- {
-  "path": "Doozy/Examples/Textures/Shapes/CircleFull@48px.png",
-  "guid": "fe6f592823deaa347bdc4a1c0d11d146",
-  "files": [
-   "_Content/Scene/AndrewProtoScene.unity",
-   "_Content/Scene/AndrewProtoScene2.unity",
-   "_Content/Scene/AndrewProtoScene3.unity",
-   "_Content/Scenes/BasicCharacterScene.unity",
-   "_Content/Scenes/MainScene.unity"
-  ]
- },
- {
-  "path": "Doozy/Examples/Textures/Shapes/SquareFull@48px.png",
-  "guid": "d0b6f38fbbad5384db8ce66ce5d6f660",
-  "files": [
-   "_Content/Scene/AndrewProtoScene.unity",
-   "_Content/Scene/AndrewProtoScene2.unity",
-   "_Content/Scene/AndrewProtoScene3.unity",
-   "_Content/Scenes/BasicCharacterScene.unity",
-   "_Content/Scenes/MainScene.unity"
-  ]
- },
- {
-  "path": "GUI PRO Kit - Casual Game/ResourcesData/Sprite/Demo/Demo_Character/Character_Sample05_m.png",
-  "guid": "c4534b7c1c9584e9e933dfe49af170eb",
-  "files": [
-   "_Content/Prefab/UI/SkinUi/SkinUi.prefab"
-  ]
- },
- {
-  "path": "GUI PRO Kit - Simple Casual/Sprite/Component/Button/Button_Custom/Btn_Rectangle03_White1.png",
-  "guid": "a32adc99db6104fdebad0ae11907ea82",
-  "files": [
-   "_Content/Prefab/UI/SkinUi/SkinUi.prefab"
-  ]
- },
- {
-  "path": "GUI PRO Kit - Simple Casual/Sprite/Component/Frame/Frame_Demo_Light/CardFrame02,03_Focus.png",
-  "guid": "7ede33b050f36496d8af4a88b0880418",
-  "files": [
-   "_Content/Prefab/UI/SkinUi/SkinUi.prefab"
-  ]
- },
- {
-  "path": "GUI PRO Kit - Simple Casual/Sprite/Component/Frame/Frame_Demo_Light/ListFrame07.png",
-  "guid": "c447de450d3976741875ddc23af31544",
-  "files": [
-   "_Content/Prefab/UI/View - UIShop.prefab"
-  ]
- },
- {
-  "path": "GUI PRO Kit - Simple Casual/Sprite/Component/Frame/Frame_Demo_Light/TableFrame04_1.png",
-  "guid": "cdc04d6f168f046e390d7d014456194e",
-  "files": [
-   "_Content/Prefab/UI/SkinUi/SkinUi.prefab"
-  ]
- },
- {
-  "path": "GUI PRO Kit - Simple Casual/Sprite/Component/Icon_ItemIcons_(x2)/ItemIcons_256/itemicon_coin_gold_dollar.png",
-  "guid": "081a94d021c2446efa62fb4e087f30c2",
-  "files": [
-   "_Content/Prefab/UI/SkinUi/SkinUi.prefab"
-  ]
- },
- {
-  "path": "ThirdParty/GUI PRO Kit - Simple Casual/Sprite/Component/Frame/Frame_Custom/BasicFrame_Oval_63_White.png",
-  "guid": "f32c7981c0028414596f980d90380e37",
-  "files": [
-   "_Content/Prefab/UI/View - UICompletedLevel.prefab",
-   "_Content/Prefab/UI/View - UIFailedLevel.prefab"
-  ]
- },
- {
-  "path": "ThirdParty/GUI PRO Kit - Simple Casual/Sprite/Component/Frame/Frame_Demo_Dark/BasicFrame_Rectangle02_s_Gray.png",
-  "guid": "a54a00aa58b9b455c895e9312d25164d",
-  "files": [
-   "_Content/Prefab/UI/View - UICompletedLevel.prefab",
-   "_Content/Prefab/UI/View - UIFailedLevel.prefab"
-  ]
- },
- {
-  "path": "ThirdParty/HC_StarterPack/UI sprites/Backgrounds/HC_TitleBackgrounds01.png",
-  "guid": "5ff798f3044de3c489ab09fae72243e6",
-  "files": [
-   "_Content/Prefab/UI/View - BonusBoxes.prefab"
-  ]
- },
- {
-  "path": "ThirdParty/HC_StarterPack/UI sprites/Buttons/HC_Button03_hardshadow.png",
-  "guid": "5ebf5d53935dce24da8da0aa8ce42ca7",
-  "files": [
-   "_Content/Prefab/UI/View - ShopButton.prefab",
-   "_Content/Prefab/UI/View - UIShop.prefab"
-  ]
- },
- {
-  "path": "ThirdParty/HC_StarterPack/UI sprites/Buttons/HC_Button04.png",
-  "guid": "6f311b19002575c4282975532230f274",
-  "files": [
-   "_Content/Prefab/UI/SkinShop/Skin.prefab",
-   "_Content/Prefab/UI/View - BonusBoxes.prefab",
-   "_Content/Prefab/UI/View - UICompletedLevel.prefab",
-   "_Content/Prefab/UI/View - UIFailedLevel.prefab"
-  ]
- },
- {
-  "path": "ThirdParty/HC_StarterPack/UI sprites/Buttons/HC_Button04_Outline.png",
-  "guid": "ab85b90597ef15846b3df3828c64fa7c",
-  "files": [
-   "_Content/Prefab/UI/View - BonusBoxes.prefab",
-   "_Content/Prefab/UI/View - CheatsUi.prefab",
-   "_Content/Prefab/UI/View - SettingsButton.prefab"
-  ]
- },
- {
-  "path": "ThirdParty/HC_StarterPack/UI sprites/Buttons/HC_RoundedOutlineInnerShadow_Black.psd",
-  "guid": "bef80d6b724d35b4a9a28beb4f80cb97",
-  "files": [
-   "_Content/Prefab/UI/View - LevelProgress.prefab"
-  ]
- },
- {
-  "path": "ThirdParty/HC_StarterPack/UI sprites/Buttons/HC_RoundedShadow_Outline.psd",
-  "guid": "dce2c3c67768c22469a6565d8b223c85",
-  "files": [
-   "_Content/Prefab/UI/LevelProgress/Step.prefab"
-  ]
- },
- {
-  "path": "ThirdParty/HC_StarterPack/UI sprites/Currency/HC_CoinIconShiny.png",
-  "guid": "be566b49a9d1e5c47b3ee4ec12726e42",
-  "files": [
-   "_Content/Prefab/UI/CoinPrefab.prefab"
-  ]
- },
- {
-  "path": "ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_Crown.png",
-  "guid": "e0f0b75fd126f9f46b1aa2a5220e8c45",
-  "files": [
-   "_Content/Prefab/UI/View - UICompletedLevel.prefab"
-  ]
- },
- {
-  "path": "ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_Explosion_01.psd",
-  "guid": "293f78a0e8169704287bf64eeff1515b",
-  "files": [
-   "_Content/Prefab/UI/View - UIFailedLevel.prefab"
-  ]
- },
- {
-  "path": "ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_FatCross.png",
-  "guid": "ee43144c0d68cc041ba5f480f2193380",
-  "files": [
-   "_Content/Prefab/UI/View - UIShop.prefab"
-  ]
- },
- {
-  "path": "ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_Radial_Shine.png",
-  "guid": "12b5e19f20dcf5340a7dc249ca4af841",
-  "files": [
-   "_Content/Prefab/UI/View - BonusBoxes.prefab",
-   "_Content/Prefab/UI/View - UICompletedLevel.prefab"
-  ]
- },
- {
-  "path": "ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_SettingsIcon_Outline.psd",
-  "guid": "7b65b87d83967db469f030fc151c8e74",
-  "files": [
-   "_Content/Prefab/UI/View - SettingsButton.prefab"
-  ]
- },
- {
-  "path": "ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_ShopCartIcon.png",
-  "guid": "b579f502ddf3de94ca266e005ac45f1b",
-  "files": [
-   "_Content/Prefab/UI/View - ShopButton.prefab"
-  ]
- },
- {
-  "path": "ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_Skull.psd",
-  "guid": "3c53b38269d8a6f4891014d6a3abdd5f",
-  "files": [
-   "_Content/Prefab/UI/View - UIFailedLevel.prefab"
-  ]
- },
- {
-  "path": "ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/Pictoicon_Tap.Png",
-  "guid": "0982bfe492b858e45b3589a0fc7d91b1",
-  "files": [
-   "_Content/Prefab/UI/View - MovingTutor.prefab"
-  ]
- },
- {
-  "path": "ThirdParty/HC_StarterPack/UI sprites/SimpleShapes/HC_CircleInnerFade.psd",
-  "guid": "937bf025643e23a48bfc8df9daed54cd",
-  "files": [
-   "_Content/Materils/Particles/Particle_Shockwave.mat"
-  ]
- },
- {
-  "path": "ThirdParty/HC_StarterPack/UI sprites/SimpleShapes/HC_CircleSolid_64.png",
-  "guid": "3747fb232dfde64478b4950635a6c622",
-  "files": [
-   "_Content/Prefab/UI/BonusBox.prefab",
-   "_Content/Prefab/UI/View - CurrentMoney.prefab"
-  ]
- },
- {
-  "path": "ThirdParty/HC_StarterPack/UI sprites/SimpleShapes/HC_CircleStretched.png",
-  "guid": "d62dd0a35f9e7c74489983044a8219fb",
-  "files": [
-   "_Content/Materils/Particles/Particle_StretchedCircle.mat"
-  ]
- },
- {
-  "path": "ThirdParty/HC_StarterPack/UI sprites/SimpleShapes/HC_SoftShadow.psd",
-  "guid": "6955f304d3dc4d640853d6d48a57a407",
-  "files": [
-   "_Content/Materils/Particles/Particle_Glow.mat",
-   "_Content/Prefab/UI/View - BonusBoxes.prefab"
-  ]
- },
- {
-  "path": "ThirdParty/HC_StarterPack/UI sprites/SimpleShapes/HC_Superellipse.png",
-  "guid": "92b2dab0d1379744c8db71c9d0f4a307",
-  "files": [
-   "_Content/Prefab/UI/View - UIShop.prefab"
-  ]
- },
- {
-  "path": "ThirdParty/HC_StarterPack/UI sprites/SimpleShapes/HC_VerticalGradient.psd",
-  "guid": "45775f4d15dbd424c99ad16f9b2911e8",
-  "files": [
-   "_Content/Prefab/UI/View - Loading.prefab",
-   "_Content/Prefab/UI/View - UICompletedLevel.prefab",
-   "_Content/Prefab/UI/View - UIFailedLevel.prefab"
-  ]
- },
- {
-  "path": "_Content/2D/HC_CircleInnerFade_02.psd",
-  "guid": "d5091b30c5894c04aa6f042e065281ea",
-  "files": [
-   "_Content/Prefab/Char_Full Root Skins.prefab",
-   "_Content/Prefab/UI/SkinShop/Skin.prefab",
-   "_Content/Prefab/UI/View - MovingTutor.prefab",
-   "_Content/Prefab/_old/Char_Full Root.prefab"
-  ]
- },
- {
-  "path": "_Content/2D/HC_CircleStretched_upward.png",
-  "guid": "67ba346c33ee7e64f9d2414cf12b5f68",
-  "files": [
-   "_Content/Prefab/Char_Full Root Skins.prefab",
-   "_Content/Prefab/UI/View - MovingTutor.prefab",
-   "_Content/Prefab/_old/Char_Full Root.prefab"
-  ]
- },
- {
-  "path": "_Content/2D/Icons/Hat_CAT.png",
-  "guid": "853cb48a0f14d5f45b0f3ee421a55de6",
-  "files": [
-   "_Content/Prefab/UI/View - UIShop.prefab",
-   "_Content/Skins.asset"
-  ]
- },
- {
-  "path": "_Content/2D/Icons/Hat_DEFAULT.png",
-  "guid": "f76287cf5a03c4d4889815cddd68405e",
-  "files": [
-   "_Content/Prefab/UI/SkinShop/Skin.prefab",
-   "_Content/Skins.asset"
-  ]
- },
- {
-  "path": "_Content/2D/Icons/Hat_DINO.png",
-  "guid": "b0bee79c54561ff4eb14bbafad279b5f",
-  "files": [
-   "_Content/Prefab/UI/View - UIShop.prefab",
-   "_Content/Skins.asset"
-  ]
- },
- {
-  "path": "_Content/2D/Icons/Hat_MOUSE.png",
-  "guid": "75ee6253198e307428a27db9fc781175",
-  "files": [
-   "_Content/Skins.asset"
-  ]
- },
- {
-  "path": "_Content/2D/Icons/Hat_PANDA.png",
-  "guid": "73544cd97a91ede4aa0e673490701be4",
-  "files": [
-   "_Content/Prefab/UI/View - UIShop.prefab",
-   "_Content/Skins.asset"
-  ]
- },
- {
-  "path": "_Content/2D/Icons/Hat_ROOSTER.png",
-  "guid": "f1812e8861c6f0d4fbeb37c741924035",
-  "files": [
-   "_Content/Prefab/UI/View - UIShop.prefab",
-   "_Content/Skins.asset"
-  ]
- },
- {
-  "path": "_Content/2D/LoadingIcon.psd",
-  "guid": "98450d86f7d74254fa03a7104638c210",
-  "files": [
-   "_Content/Prefab/UI/View - Loading.prefab"
-  ]
- },
- {
-  "path": "_Content/2D/Sprites/Icon_ImageIcon_Gift_Purple.png",
-  "guid": "00ce48f046b039c468e93d6a2a3b8fb8",
-  "files": [
-   "_Content/Prefab/UI/BonusBox.prefab",
-   "_Content/Prefab/UI/View - LevelProgress.prefab"
-  ]
- },
- {
-  "path": "_Content/2D/Sprites/Icon_ImageIcon_Glod01_s.png",
-  "guid": "011cc988ebb12c54f8351dcae5ad6daf",
-  "files": [
-   "_Content/Prefab/UI/SkinShop/Skin.prefab"
-  ]
- },
- {
-  "path": "_Content/2D/Sprites/Icon_ImageIcon_Glod02.png",
-  "guid": "775a5221f646aa9448682e5efc1f2666",
-  "files": [
-   "_Content/Prefab/Managers.prefab"
-  ]
- },
- {
-  "path": "_Content/2D/Sprites/Icon_Key_Gold.png",
-  "guid": "bc382cc9e1b26b048862fbf5861ce00e",
-  "files": [
-   "_Content/Prefab/UI/KeyPrefabUi.prefab",
-   "_Content/Prefab/UI/View - BonusBoxes.prefab",
-   "_Content/Prefab/UI/View - UICompletedLevel.prefab"
-  ]
- },
- {
-  "path": "_Content/2D/Sprites/Icon_Reward_Pass_gold.png",
-  "guid": "9aa5ae67a1708584496c5d04ff6c43f4",
-  "files": [
-   "_Content/Prefab/Managers.prefab",
-   "_Content/Prefab/UI/BonusBox.prefab",
-   "_Content/Prefab/UI/View - CurrentMoney.prefab",
-   "_Content/Prefab/UI/View - UICompletedLevel.prefab",
-   "_Content/Prefab/UI/View - UIFailedLevel.prefab"
-  ]
- },
- {
-  "path": "_Content/2D/Sprites/Icon_ShopIcon_Gold2.png",
-  "guid": "3e4cbdd68081ab44c9e13237746a04b9",
-  "files": [
-   "_Content/Prefab/Managers.prefab"
-  ]
- },
- {
-  "path": "_Content/2D/Sprites/Icon_ShopIcon_Gold4.png",
-  "guid": "ab2ba06101b9f3840a4e0f18a47bd708",
-  "files": [
-   "_Content/Prefab/Managers.prefab"
-  ]
- },
- {
-  "path": "_Content/2D/Textures/SkyBox_City.psd",
-  "guid": "286f871bfd20022439442364387b61eb",
-  "files": [
-   "_Content/Bioms.asset"
-  ]
- },
- {
-  "path": "_Content/2D/Textures/SkyBox_Egypt.psd",
-  "guid": "34798d7713f6da348ad0ac8057e95b4a",
-  "files": [
-   "_Content/Bioms.asset"
-  ]
- },
- {
-  "path": "_Content/2D/Textures/SkyBox_Mountains.psd",
-  "guid": "63005b8a3f16b524db15d687199e008a",
-  "files": [
-   "_Content/Bioms.asset",
-   "_Content/Scenes/MainScene.unity",
-   "_Content/Scenes/icons.unity"
-  ]
- },
- {
-  "path": "_Content/2D/Textures/SkyBox_Tropical.psd",
-  "guid": "aa69bddb93be35147b2cc423fa76c5c7",
-  "files": [
-   "_Content/Bioms.asset"
-  ]
- },
- {
-  "path": "_Content/2D/Textures/TEX_Rope.psd",
-  "guid": "cd91ddf9074c36444b3e0b96381ed8be",
-  "files": [
-   "_Content/Models/Props/Ropes/Rope.mat"
-  ]
- },
- {
-  "path": "_Content/Models/Props/Items/KeyTEX.psd",
-  "guid": "5d28009fc0e224842b5249088195a76c",
-  "files": [
-   "_Content/Models/Props/Items/Key.mat"
-  ]
- }
-]
+{
+  "total_images": 3429,
+  "used_count": 426,
+  "categories": {
+    "AdSDK": [
+      {
+        "path": "Assets/AdSDK/Resources/侧边栏底板.png",
+        "ref_count": 3,
+        "referenced_by": [
+          "Assets/AdSDK/Resources/AdSliderBar.prefab",
+          "Assets/AdSDK/Resources/AdSliderBar_Hor.prefab",
+          "Assets/AdSDK/Resources/cebianPanel.prefab"
+        ]
+      },
+      {
+        "path": "Assets/AdSDK/Resources/close (2).png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/AdSDK/Resources/cebianPanel.prefab"
+        ]
+      },
+      {
+        "path": "Assets/AdSDK/Resources/ima1.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/AdSDK/Resources/cebianPanel.prefab"
+        ]
+      },
+      {
+        "path": "Assets/AdSDK/Resources/ima2.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/AdSDK/Resources/cebianPanel.prefab"
+        ]
+      },
+      {
+        "path": "Assets/AdSDK/Resources/ui_btn_gold.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/AdSDK/Resources/AdConfirm.prefab"
+        ]
+      },
+      {
+        "path": "Assets/AdSDK/Resources/ui_btn_jade.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/AdSDK/Resources/AdConfirm.prefab"
+        ]
+      },
+      {
+        "path": "Assets/AdSDK/Resources/ui_coin.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/AdSDK/Resources/AdSliderBar.prefab"
+        ]
+      },
+      {
+        "path": "Assets/AdSDK/Resources/ui_reward_panel.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/AdSDK/Resources/AdConfirm.prefab"
+        ]
+      },
+      {
+        "path": "Assets/AdSDK/Resources/ui_upgrades_frame.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/AdSDK/Resources/AdSliderBar.prefab"
+        ]
+      },
+      {
+        "path": "Assets/AdSDK/Resources/vd (2).png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/AdSDK/Resources/AdConfirm.prefab"
+        ]
+      },
+      {
+        "path": "Assets/AdSDK/Resources/×.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/AdSDK/Resources/AdSliderBar.prefab"
+        ]
+      },
+      {
+        "path": "Assets/AdSDK/Resources/修改侧边栏按钮图标 (1).png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/_Content/Scenes/MainScene.unity"
+        ]
+      },
+      {
+        "path": "Assets/AdSDK/Resources/修改侧边栏按钮图标6.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/_Content/Scenes/MainScene.unity"
+        ]
+      },
+      {
+        "path": "Assets/AdSDK/Resources/按钮.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/AdSDK/Resources/cebianPanel.prefab"
+        ]
+      },
+      {
+        "path": "Assets/AdSDK/Resources/领取按钮.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/AdSDK/Resources/AdSliderBar_Hor.prefab"
+        ]
+      }
+    ],
+    "Content_2D": [
+      {
+        "path": "Assets/_Content/2D/Sprites/Icon_Reward_Pass_gold.png",
+        "ref_count": 6,
+        "referenced_by": [
+          "Assets/AdSDK/Resources/AdConfirm.prefab",
+          "Assets/_Content/Prefab/Managers.prefab",
+          "Assets/_Content/Prefab/UI/BonusBox.prefab",
+          "Assets/_Content/Prefab/UI/View - CurrentMoney.prefab",
+          "Assets/_Content/Prefab/UI/View - UICompletedLevel.prefab",
+          "Assets/_Content/Prefab/UI/View - UIFailedLevel.prefab"
+        ]
+      },
+      {
+        "path": "Assets/_Content/2D/HC_CircleInnerFade_02.png",
+        "ref_count": 4,
+        "referenced_by": [
+          "Assets/_Content/Prefab/Char_Full Root Skins.prefab",
+          "Assets/_Content/Prefab/UI/SkinShop/Skin.prefab",
+          "Assets/_Content/Prefab/UI/View - MovingTutor.prefab",
+          "Assets/_Content/Prefab/_old/Char_Full Root.prefab"
+        ]
+      },
+      {
+        "path": "Assets/_Content/2D/HC_CircleStretched_upward.png",
+        "ref_count": 3,
+        "referenced_by": [
+          "Assets/_Content/Prefab/Char_Full Root Skins.prefab",
+          "Assets/_Content/Prefab/UI/View - MovingTutor.prefab",
+          "Assets/_Content/Prefab/_old/Char_Full Root.prefab"
+        ]
+      },
+      {
+        "path": "Assets/_Content/2D/Sprites/Icon_Key_Gold.png",
+        "ref_count": 3,
+        "referenced_by": [
+          "Assets/_Content/Prefab/UI/KeyPrefabUi.prefab",
+          "Assets/_Content/Prefab/UI/View - BonusBoxes.prefab",
+          "Assets/_Content/Prefab/UI/View - UICompletedLevel.prefab"
+        ]
+      },
+      {
+        "path": "Assets/_Content/2D/Textures/SkyBox_Mountains.png",
+        "ref_count": 3,
+        "referenced_by": [
+          "Assets/_Content/Bioms.asset",
+          "Assets/_Content/Scenes/MainScene.unity",
+          "Assets/_Content/Scenes/icons.unity"
+        ]
+      },
+      {
+        "path": "Assets/_Content/2D/Icons/Hat_CAT.png",
+        "ref_count": 2,
+        "referenced_by": [
+          "Assets/_Content/Prefab/UI/View - UIShop.prefab",
+          "Assets/_Content/Skins.asset"
+        ]
+      },
+      {
+        "path": "Assets/_Content/2D/Icons/Hat_DEFAULT.png",
+        "ref_count": 2,
+        "referenced_by": [
+          "Assets/_Content/Prefab/UI/SkinShop/Skin.prefab",
+          "Assets/_Content/Skins.asset"
+        ]
+      },
+      {
+        "path": "Assets/_Content/2D/Icons/Hat_DINO.png",
+        "ref_count": 2,
+        "referenced_by": [
+          "Assets/_Content/Prefab/UI/View - UIShop.prefab",
+          "Assets/_Content/Skins.asset"
+        ]
+      },
+      {
+        "path": "Assets/_Content/2D/Icons/Hat_PANDA.png",
+        "ref_count": 2,
+        "referenced_by": [
+          "Assets/_Content/Prefab/UI/View - UIShop.prefab",
+          "Assets/_Content/Skins.asset"
+        ]
+      },
+      {
+        "path": "Assets/_Content/2D/Icons/Hat_ROOSTER.png",
+        "ref_count": 2,
+        "referenced_by": [
+          "Assets/_Content/Prefab/UI/View - UIShop.prefab",
+          "Assets/_Content/Skins.asset"
+        ]
+      },
+      {
+        "path": "Assets/_Content/2D/Sprites/Icon_ImageIcon_Gift_Purple.png",
+        "ref_count": 2,
+        "referenced_by": [
+          "Assets/_Content/Prefab/UI/BonusBox.prefab",
+          "Assets/_Content/Prefab/UI/View - LevelProgress.prefab"
+        ]
+      },
+      {
+        "path": "Assets/_Content/2D/Icons/Hat_MOUSE.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/_Content/Skins.asset"
+        ]
+      },
+      {
+        "path": "Assets/_Content/2D/LoadingIcon.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/_Content/Prefab/UI/View - Loading.prefab"
+        ]
+      },
+      {
+        "path": "Assets/_Content/2D/Sprites/Icon_ImageIcon_Glod01_s.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/_Content/Prefab/UI/SkinShop/Skin.prefab"
+        ]
+      },
+      {
+        "path": "Assets/_Content/2D/Sprites/Icon_ImageIcon_Glod02.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/_Content/Prefab/Managers.prefab"
+        ]
+      },
+      {
+        "path": "Assets/_Content/2D/Sprites/Icon_ShopIcon_Gold2.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/_Content/Prefab/Managers.prefab"
+        ]
+      },
+      {
+        "path": "Assets/_Content/2D/Sprites/Icon_ShopIcon_Gold4.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/_Content/Prefab/Managers.prefab"
+        ]
+      },
+      {
+        "path": "Assets/_Content/2D/Textures/SkyBox_City.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/_Content/Bioms.asset"
+        ]
+      },
+      {
+        "path": "Assets/_Content/2D/Textures/SkyBox_Egypt.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/_Content/Bioms.asset"
+        ]
+      },
+      {
+        "path": "Assets/_Content/2D/Textures/SkyBox_Tropical.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/_Content/Bioms.asset"
+        ]
+      },
+      {
+        "path": "Assets/_Content/2D/Textures/TEX_Rope.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/_Content/Models/Props/Ropes/Rope.mat"
+        ]
+      }
+    ],
+    "Content_Other": [
+      {
+        "path": "Assets/_Content/Models/Props/Obstacles/TEX_Cliff_Rock.png",
+        "ref_count": 5,
+        "referenced_by": [
+          "Assets/_Content/Models/Props/Environment/Rock.mat",
+          "Assets/_Content/Models/Props/Obstacles/Wall01 1.mat",
+          "Assets/_Content/Models/Props/Obstacles/Wall01 2.mat",
+          "Assets/_Content/Models/Props/Obstacles/Wall01.mat",
+          "Assets/_Content/Models/Props/Obstacles/Wall02.mat"
+        ]
+      },
+      {
+        "path": "Assets/_Content/Prefab/CharacterSkins/WangChuan/TEX_Outfit_Detail.png",
+        "ref_count": 4,
+        "referenced_by": [
+          "Assets/_Content/Prefab/CharacterSkins/WangChuan/WC_Jeans.mat",
+          "Assets/_Content/Prefab/CharacterSkins/WangChuan/WC_Shoe.mat",
+          "Assets/_Content/Prefab/CharacterSkins/WangChuan/WC_Sole.mat",
+          "Assets/_Content/Prefab/CharacterSkins/WangChuan/WC_Tshirt.mat"
+        ]
+      },
+      {
+        "path": "Assets/_Content/Models/Props/Items/KeyTEX.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/_Content/Models/Props/Items/Key.mat"
+        ]
+      }
+    ],
+    "Doozy": [
+      {
+        "path": "Assets/Doozy/Examples/Textures/Shapes/RoundedSquareFull@96px.png",
+        "ref_count": 8,
+        "referenced_by": [
+          "Assets/Doozy/Examples/Prefabs/Sliders/Animated Slider Blue.prefab",
+          "Assets/Doozy/Examples/Prefabs/Sliders/Animated Slider Gray.prefab",
+          "Assets/Doozy/Examples/Prefabs/Sliders/Animated Slider Orange.prefab",
+          "Assets/Doozy/Examples/Prefabs/Sliders/Animated Slider Purple.prefab",
+          "Assets/Doozy/Examples/Prefabs/Sliders/Animated Slider Red.prefab",
+          "Assets/Doozy/Examples/Prefabs/Sliders/Animated Slider Teal.prefab"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Icons/Awesome/triangle.png",
+        "ref_count": 7,
+        "referenced_by": [
+          "Assets/Doozy/Examples/Prefabs/Sliders/Animated Slider Blue.prefab",
+          "Assets/Doozy/Examples/Prefabs/Sliders/Animated Slider Gray.prefab",
+          "Assets/Doozy/Examples/Prefabs/Sliders/Animated Slider Orange.prefab",
+          "Assets/Doozy/Examples/Prefabs/Sliders/Animated Slider Purple.prefab",
+          "Assets/Doozy/Examples/Prefabs/Sliders/Animated Slider Red.prefab",
+          "Assets/Doozy/Examples/Prefabs/Sliders/Animated Slider Teal.prefab"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Textures/Gradients/Gradient H.png",
+        "ref_count": 7,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E1 - Start - Portrait - 2D.unity",
+          "Assets/Doozy/Examples/_Scenes/E13 - OrientationDetector - 2D.unity",
+          "Assets/Doozy/Examples/_Scenes/E4 - Drawer - Portrait - 2D.unity",
+          "Assets/Doozy/Examples/_Scenes/E5 - Animated Button - Landscape - 2D.unity",
+          "Assets/Doozy/Examples/_Scenes/E6 - Progressors - Landscape - 2D.unity",
+          "Assets/Doozy/Examples/_Scenes/E8 - Quick Portals - Portrait - 2D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Textures/Shapes/SquareFull@48px.png",
+        "ref_count": 7,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E2 - Simple App - Portrait - 2D.unity",
+          "Assets/Doozy/Examples/_Scenes/E7 - Progressors Advanced - Landscape - 3D.unity",
+          "Assets/_Content/Scene/AndrewProtoScene.unity",
+          "Assets/_Content/Scene/AndrewProtoScene2.unity",
+          "Assets/_Content/Scene/AndrewProtoScene3.unity",
+          "Assets/_Content/Scenes/BasicCharacterScene.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Textures/Shapes/CircleFull@32px.png",
+        "ref_count": 6,
+        "referenced_by": [
+          "Assets/Doozy/Examples/Prefabs/Buttons/E5 - Button - Dummy.prefab",
+          "Assets/Doozy/Examples/Prefabs/Popups/E11 - Popup 2.prefab",
+          "Assets/Doozy/Examples/Prefabs/Popups/E11 - Popup 3.prefab",
+          "Assets/Doozy/Examples/_Scenes/E11 - UIPopup - Landscape - 2D.unity",
+          "Assets/Doozy/Examples/_Scenes/E12 - UIPopupManager - Landscape - 2D.unity",
+          "Assets/Doozy/Examples/_Scenes/E4 - Drawer - Portrait - 2D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Textures/Shapes/CircleFull@48px.png",
+        "ref_count": 6,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E2 - Simple App - Portrait - 2D.unity",
+          "Assets/_Content/Scene/AndrewProtoScene.unity",
+          "Assets/_Content/Scene/AndrewProtoScene2.unity",
+          "Assets/_Content/Scene/AndrewProtoScene3.unity",
+          "Assets/_Content/Scenes/BasicCharacterScene.unity",
+          "Assets/_Content/Scenes/MainScene.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Textures/Shapes/CircleFull@128px.png",
+        "ref_count": 4,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E13 - OrientationDetector - 2D.unity",
+          "Assets/Doozy/Examples/_Scenes/E2 - Simple App - Portrait - 2D.unity",
+          "Assets/Doozy/Examples/_Scenes/E6 - Progressors - Landscape - 2D.unity",
+          "Assets/Doozy/Examples/_Scenes/E9 - Slides - Landscape - 2D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Textures/Shapes/CircleFull@256px.png",
+        "ref_count": 4,
+        "referenced_by": [
+          "Assets/Doozy/Examples/Prefabs/Popups/UIPopup - AllYourBase.prefab",
+          "Assets/Doozy/Examples/_Scenes/E13 - OrientationDetector - 2D.unity",
+          "Assets/Doozy/Examples/_Scenes/E6 - Progressors - Landscape - 2D.unity",
+          "Assets/Doozy/Examples/_Scenes/E9 - Slides - Landscape - 2D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Textures/Shapes/CircleStroke_1@256px.png",
+        "ref_count": 3,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E13 - OrientationDetector - 2D.unity",
+          "Assets/Doozy/Examples/_Scenes/E6 - Progressors - Landscape - 2D.unity",
+          "Assets/Doozy/Examples/_Scenes/E9 - Slides - Landscape - 2D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Logos/DoozyUI/Logo - DoozyUI - LogoCompactDark.png",
+        "ref_count": 3,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E1 - Start - Portrait - 2D.unity",
+          "Assets/Doozy/Examples/_Scenes/E3 - 3D Menu - Landscape - 3D.unity",
+          "Assets/Doozy/Examples/_Scenes/E4 - Drawer - Portrait - 2D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Logos/Nody/Logo - Nody - IconWhite.png",
+        "ref_count": 3,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E1 - Start - Portrait - 2D.unity",
+          "Assets/Doozy/Examples/_Scenes/E4 - Drawer - Portrait - 2D.unity",
+          "Assets/Doozy/Examples/_Scenes/E5 - Animated Button - Landscape - 2D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Logos/Soundy/Logo - Soundy - IconWhite.png",
+        "ref_count": 3,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E1 - Start - Portrait - 2D.unity",
+          "Assets/Doozy/Examples/_Scenes/E4 - Drawer - Portrait - 2D.unity",
+          "Assets/Doozy/Examples/_Scenes/E5 - Animated Button - Landscape - 2D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Logos/Touchy/Logo - Touchy - IconWhite.png",
+        "ref_count": 3,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E1 - Start - Portrait - 2D.unity",
+          "Assets/Doozy/Examples/_Scenes/E4 - Drawer - Portrait - 2D.unity",
+          "Assets/Doozy/Examples/_Scenes/E5 - Animated Button - Landscape - 2D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Icons/Awesome/angle-right.png",
+        "ref_count": 2,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E3 - 3D Menu - Landscape - 3D.unity",
+          "Assets/Doozy/Examples/_Scenes/E4 - Drawer - Portrait - 2D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Icons/Awesome/volume.png",
+        "ref_count": 2,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E5 - Animated Button - Landscape - 2D.unity",
+          "Assets/Doozy/Examples/_Scenes/E7 - Progressors Advanced - Landscape - 3D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Icons/Simple/Arrow, left, back.png",
+        "ref_count": 2,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E11 - UIPopup - Landscape - 2D.unity",
+          "Assets/Doozy/Examples/_Scenes/E12 - UIPopupManager - Landscape - 2D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Icons/Simple/Arrow, right, next.png",
+        "ref_count": 2,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E11 - UIPopup - Landscape - 2D.unity",
+          "Assets/Doozy/Examples/_Scenes/E12 - UIPopupManager - Landscape - 2D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Icons/Simple/alien, monster, martian, galaxy.png",
+        "ref_count": 2,
+        "referenced_by": [
+          "Assets/Doozy/Examples/Prefabs/Popups/UIPopup - AllYourBase.prefab",
+          "Assets/Doozy/Examples/_Scenes/E12 - UIPopupManager - Landscape - 2D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Textures/Misc/Glow01.png",
+        "ref_count": 2,
+        "referenced_by": [
+          "Assets/Doozy/Examples/Materials/Effects/Glow01.mat",
+          "Assets/Doozy/Examples/Materials/Effects/Glow01AlphaBlend.mat"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Textures/Misc/Ring.png",
+        "ref_count": 2,
+        "referenced_by": [
+          "Assets/Doozy/Examples/Materials/Effects/RingAdditive.mat",
+          "Assets/Doozy/Examples/Materials/Effects/RingAlphaBlended.mat"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Textures/Misc/SpriteGlow.png",
+        "ref_count": 2,
+        "referenced_by": [
+          "Assets/Doozy/Examples/Materials/SpriteGlow.mat",
+          "Assets/Doozy/Examples/Materials/SpriteGlowDark.mat"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Textures/Shapes/Circle64px 1 Shadow.png",
+        "ref_count": 2,
+        "referenced_by": [
+          "Assets/Doozy/Examples/Prefabs/Buttons/E5 - Button - Dummy.prefab",
+          "Assets/Doozy/Examples/_Scenes/E6 - Progressors - Landscape - 2D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Textures/Shapes/Circle64px 2.png",
+        "ref_count": 2,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E1 - Start - Portrait - 2D.unity",
+          "Assets/Doozy/Examples/_Scenes/E4 - Drawer - Portrait - 2D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Textures/Shapes/CircleFull@64px.png",
+        "ref_count": 2,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E10 - Animated Bars - Landscape - 2D.unity",
+          "Assets/Doozy/Examples/_Scenes/E3 - 3D Menu - Landscape - 3D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Textures/Shapes/RoundedSquareFull@256px.png",
+        "ref_count": 2,
+        "referenced_by": [
+          "Assets/Doozy/Examples/Prefabs/Popups/E11 - Popup 1.prefab",
+          "Assets/Doozy/Examples/Prefabs/Popups/E11 - Popup 2.prefab"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Textures/Shapes/SquareFull@24px.png",
+        "ref_count": 2,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E11 - UIPopup - Landscape - 2D.unity",
+          "Assets/Doozy/Examples/_Scenes/E12 - UIPopupManager - Landscape - 2D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Logos/DoozyUI/Logo - DoozyUI - IconDark.png",
+        "ref_count": 2,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E1 - Start - Portrait - 2D.unity",
+          "Assets/Doozy/Examples/_Scenes/E4 - Drawer - Portrait - 2D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Icons/Awesome/angle-double-up.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/Prefabs/Popups/E12 - Popup - Achievement.prefab"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Icons/Awesome/angle-left.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E3 - 3D Menu - Landscape - 3D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Icons/Awesome/arrow-right.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E4 - Drawer - Portrait - 2D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Icons/Awesome/bat.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E12 - UIPopupManager - Landscape - 2D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Icons/Awesome/brain.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E12 - UIPopupManager - Landscape - 2D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Icons/Awesome/bug.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E11 - UIPopup - Landscape - 2D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Icons/Awesome/chart-network.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E5 - Animated Button - Landscape - 2D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Icons/Awesome/cog.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/Prefabs/Buttons/E5 - Button - Dummy.prefab"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Icons/Awesome/columns.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E7 - Progressors Advanced - Landscape - 3D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Icons/Awesome/crosshairs.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E12 - UIPopupManager - Landscape - 2D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Icons/Awesome/crown.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E12 - UIPopupManager - Landscape - 2D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Icons/Awesome/duck.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E11 - UIPopup - Landscape - 2D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Icons/Awesome/fingerprint.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E5 - Animated Button - Landscape - 2D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Icons/Awesome/gamepad.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E5 - Animated Button - Landscape - 2D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Icons/Awesome/head-side.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E5 - Animated Button - Landscape - 2D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Icons/Awesome/info.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E11 - UIPopup - Landscape - 2D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Icons/Awesome/microphone-alt.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E5 - Animated Button - Landscape - 2D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Icons/Awesome/plus.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/Prefabs/Buttons/E5 - Button - Dummy.prefab"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Icons/Awesome/radiation.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E11 - UIPopup - Landscape - 2D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Icons/Awesome/user.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/Prefabs/Buttons/E5 - Button - Dummy.prefab"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Icons/Simple/360, degree, rotate.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E3 - 3D Menu - Landscape - 3D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Icons/Simple/Favorite, star, rate.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E2 - Simple App - Portrait - 2D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Icons/Simple/List, menu, options.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E4 - Drawer - Portrait - 2D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Icons/Simple/Settings, control, options.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E2 - Simple App - Portrait - 2D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Icons/Simple/constellation, zodiac, astronomy, horoscope.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/Prefabs/Popups/UIPopup - AllYourBase.prefab"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Icons/Simple/delete, close, cancel.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E2 - Simple App - Portrait - 2D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Icons/Simple/eye, scan, retina, biometric.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E7 - Progressors Advanced - Landscape - 3D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Icons/Simple/galaxy, universe, solar, system.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E7 - Progressors Advanced - Landscape - 3D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Icons/Simple/keypad, password, passcode, secure.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E2 - Simple App - Portrait - 2D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Icons/Simple/moon, star, night, moonlight.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E7 - Progressors Advanced - Landscape - 3D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Icons/Simple/spy, hack, incognito, private.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E2 - Simple App - Portrait - 2D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Textures/Artwork/Artwork - Computer.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E4 - Drawer - Portrait - 2D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Textures/Artwork/Artwork - Hand Pointing Left.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E4 - Drawer - Portrait - 2D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Textures/Artwork/Artwork - Laptop.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E4 - Drawer - Portrait - 2D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Textures/Artwork/Artwork - Nody Mesh.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E4 - Drawer - Portrait - 2D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Textures/Artwork/Artwork - Sound Wave Left.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E4 - Drawer - Portrait - 2D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Textures/Artwork/Artwork - VR.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E4 - Drawer - Portrait - 2D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Textures/Gradients/Gradient Circle .png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E8 - Quick Portals - Portrait - 2D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Textures/Gradients/Gradient V.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E4 - Drawer - Portrait - 2D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Textures/Misc/AuroraVertical.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/Materials/Effects/Aurora.mat"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Textures/Misc/Blast.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/Materials/Effects/Blast.mat"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Textures/Misc/Character 1.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E8 - Quick Portals - Portrait - 2D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Textures/Misc/Character 2.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E8 - Quick Portals - Portrait - 2D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Textures/Misc/FireSpikes.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/Materials/Effects/FireSpikes.mat"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Textures/Misc/Frame Picture.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E8 - Quick Portals - Portrait - 2D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Textures/Misc/Glow02.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/Materials/Effects/Glow02.mat"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Textures/Misc/GradientMirrored.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/Materials/GradientMirrored.mat"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Textures/Misc/GradientVertical.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/Materials/GradientVertical.mat"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Textures/Misc/LightBulb 1.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E8 - Quick Portals - Portrait - 2D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Textures/Misc/LightBulb 2.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E8 - Quick Portals - Portrait - 2D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Textures/Misc/LightRay01.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/Materials/Effects/LightRay01.mat"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Textures/Misc/LightRay02.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/Materials/Effects/LightRay02.mat"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Textures/Misc/LightRay03.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/Materials/Effects/LightRay03.mat"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Textures/Misc/NovaLine.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/Materials/Effects/NovaLine.mat"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Textures/Misc/OFF Switch.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E8 - Quick Portals - Portrait - 2D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Textures/Misc/ON Switch.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E8 - Quick Portals - Portrait - 2D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Textures/Misc/Orb01.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/Materials/Effects/Orb01.mat"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Textures/Misc/Orb02.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/Materials/Effects/Orb02.mat"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Textures/Patterns/Pattern Hello.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E1 - Start - Portrait - 2D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Textures/Shapes/Circle64px 1.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/Prefabs/Buttons/E5 - Button - Dummy.prefab"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Textures/Shapes/Circle64px 2 Shadow.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E1 - Start - Portrait - 2D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Textures/Shapes/Circle64px Stroke10px.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/Prefabs/Popups/E11 - Popup 3.prefab"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Textures/Shapes/Circle64px Stroke5px.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E10 - Animated Bars - Landscape - 2D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Textures/Shapes/CircleFull@1024px.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/Prefabs/Popups/UIPopup - AllYourBase.prefab"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Textures/Shapes/CircleStroke_1@32px.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/Prefabs/Buttons/E5 - Button - Dummy.prefab"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Textures/Shapes/CircleStroke_1@64px.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E3 - 3D Menu - Landscape - 3D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Textures/Shapes/CircleStroke_2@256px.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E6 - Progressors - Landscape - 2D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Textures/Shapes/CircleStroke_3@256px.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E6 - Progressors - Landscape - 2D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Textures/Shapes/CircleStroke_4@256px.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E6 - Progressors - Landscape - 2D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Textures/Shapes/CircleStroke_6@256px.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E6 - Progressors - Landscape - 2D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Textures/Shapes/HexagonFull@64px.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E10 - Animated Bars - Landscape - 2D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Textures/Shapes/HexagonStroke_1@64px.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E10 - Animated Bars - Landscape - 2D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Textures/Shapes/RoundedSquareFull@1024px.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E8 - Quick Portals - Portrait - 2D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Textures/Shapes/RoundedSquareFull@128px.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E4 - Drawer - Portrait - 2D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Textures/Shapes/RoundedSquareFull@48px.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E8 - Quick Portals - Portrait - 2D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Textures/Shapes/RoundedTriangleFull@48px.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E8 - Quick Portals - Portrait - 2D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Textures/Shapes/RoundedTriangleFull@64px.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E10 - Animated Bars - Landscape - 2D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Textures/Shapes/RoundedTriangleStroke_1@64px.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E10 - Animated Bars - Landscape - 2D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Textures/Shapes/Square Rounded10px.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E8 - Quick Portals - Portrait - 2D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Textures/Shapes/SquareFull@128px.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/Prefabs/Buttons/E5 - Button - Dummy.prefab"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Textures/Shapes/SquareFull@32px.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E2 - Simple App - Portrait - 2D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Textures/Shapes/SquareFull@96px.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E6 - Progressors - Landscape - 2D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Textures/Shapes/SquareStroke_1@96px.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E6 - Progressors - Landscape - 2D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Textures/Skybox/1.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/Materials/Skybox/BlueSkybox.mat"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Textures/Skybox/2.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/Materials/Skybox/BlueSkybox.mat"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Textures/Skybox/3.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/Materials/Skybox/BlueSkybox.mat"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Textures/Skybox/4.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/Materials/Skybox/BlueSkybox.mat"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Textures/Skybox/5.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/Materials/Skybox/BlueSkybox.mat"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Textures/Skybox/6.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/Materials/Skybox/BlueSkybox.mat"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Textures/Wallpapers/Wallpaper 11.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E4 - Drawer - Portrait - 2D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Textures/Wallpapers/Wallpaper 12.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E2 - Simple App - Portrait - 2D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Examples/Textures/Wallpapers/Wallpaper 15.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E8 - Quick Portals - Portrait - 2D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Logos/Doozy Entertainment/Logo - Doozy Entertainment.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/Prefabs/Buttons/E5 - Button - Dummy.prefab"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Logos/DoozyUI/Logo - DoozyUI - IconLight.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E3 - 3D Menu - Landscape - 3D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Logos/DoozyUI/Logo - DoozyUI - LogoWideDark.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E8 - Quick Portals - Portrait - 2D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Logos/Nody/Logo - Nody - IconWhiteLightBlue.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E3 - 3D Menu - Landscape - 3D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Logos/Nody/Logo - Nody - LogoCompactLightBlue.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E4 - Drawer - Portrait - 2D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Logos/Nody/Logo - Nody - WordmarkLightBlue.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E1 - Start - Portrait - 2D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Logos/Soundy/Logo - Soundy - IconOrange.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E3 - 3D Menu - Landscape - 3D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Logos/Soundy/Logo - Soundy - LogoCompactOrange.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E4 - Drawer - Portrait - 2D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Logos/Soundy/Logo - Soundy - WordmarkOrange.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E1 - Start - Portrait - 2D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Logos/Touchy/Logo - Touchy - IconGreen.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E3 - 3D Menu - Landscape - 3D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Logos/Touchy/Logo - Touchy - LogoCompactGreen.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E4 - Drawer - Portrait - 2D.unity"
+        ]
+      },
+      {
+        "path": "Assets/Doozy/Logos/Touchy/Logo - Touchy - WordmarkGreen.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Doozy/Examples/_Scenes/E1 - Start - Portrait - 2D.unity"
+        ]
+      }
+    ],
+    "Feel": [
+      {
+        "path": "Assets/Feel/MMTools/Tools/MMPrototypeTextures/Textures/MMPlastic/MMPlasticAO.png",
+        "ref_count": 27,
+        "referenced_by": [
+          "Assets/Feel/MMTools/Demos/MMFollowTarget/MMFollowTargetDemoGroundMaterial.mat",
+          "Assets/Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_BlueCrosses.mat",
+          "Assets/Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_BlueDots.mat",
+          "Assets/Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_BlueFrame.mat",
+          "Assets/Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_BlueSquares.mat",
+          "Assets/Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_DarkGreyCrosses.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMTools/Tools/MMPrototypeTextures/Textures/MMPlastic/MMPlasticNormal.png",
+        "ref_count": 27,
+        "referenced_by": [
+          "Assets/Feel/MMTools/Demos/MMFollowTarget/MMFollowTargetDemoGroundMaterial.mat",
+          "Assets/Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_BlueCrosses.mat",
+          "Assets/Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_BlueDots.mat",
+          "Assets/Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_BlueFrame.mat",
+          "Assets/Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_BlueSquares.mat",
+          "Assets/Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_DarkGreyCrosses.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMFeedbacks/Demos/MMFeedbacksDemo/Textures/Paper/PaperNormal.png",
+        "ref_count": 11,
+        "referenced_by": [
+          "Assets/Feel/MMFeedbacks/Demos/MMFeedbacksDemo/Materials/FeedbacksDemoBackgroundCube.mat",
+          "Assets/Feel/MMFeedbacks/Demos/MMFeedbacksDemo/Materials/FeedbacksDemoBurger.mat",
+          "Assets/Feel/MMFeedbacks/Demos/MMFeedbacksDemo/Materials/FeedbacksDemoCheese.mat",
+          "Assets/Feel/MMFeedbacks/Demos/MMFeedbacksDemo/Materials/FeedbacksDemoCupcakeMaterial.mat",
+          "Assets/Feel/MMFeedbacks/Demos/MMFeedbacksDemo/Materials/FeedbacksDemoDudeBody.mat",
+          "Assets/Feel/MMFeedbacks/Demos/MMFeedbacksDemo/Materials/FeedbacksDemoEyes.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMFeedbacks/Demos/MMFeedbacksDemo/Textures/Paper/PaperDisp.png",
+        "ref_count": 9,
+        "referenced_by": [
+          "Assets/Feel/MMFeedbacks/Demos/MMFeedbacksDemo/Materials/FeedbacksDemoBackgroundCube.mat",
+          "Assets/Feel/MMFeedbacks/Demos/MMFeedbacksDemo/Materials/FeedbacksDemoBurger.mat",
+          "Assets/Feel/MMFeedbacks/Demos/MMFeedbacksDemo/Materials/FeedbacksDemoCheese.mat",
+          "Assets/Feel/MMFeedbacks/Demos/MMFeedbacksDemo/Materials/FeedbacksDemoCupcakeMaterial.mat",
+          "Assets/Feel/MMFeedbacks/Demos/MMFeedbacksDemo/Materials/FeedbacksDemoDudeBody.mat",
+          "Assets/Feel/MMFeedbacks/Demos/MMFeedbacksDemo/Materials/FeedbacksDemoEyes.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMFeedbacks/Demos/MMFeedbacksDemo/Textures/Paper/PaperRoughness.png",
+        "ref_count": 9,
+        "referenced_by": [
+          "Assets/Feel/MMFeedbacks/Demos/MMFeedbacksDemo/Materials/FeedbacksDemoBackgroundCube.mat",
+          "Assets/Feel/MMFeedbacks/Demos/MMFeedbacksDemo/Materials/FeedbacksDemoBurger.mat",
+          "Assets/Feel/MMFeedbacks/Demos/MMFeedbacksDemo/Materials/FeedbacksDemoCheese.mat",
+          "Assets/Feel/MMFeedbacks/Demos/MMFeedbacksDemo/Materials/FeedbacksDemoCupcakeMaterial.mat",
+          "Assets/Feel/MMFeedbacks/Demos/MMFeedbacksDemo/Materials/FeedbacksDemoDudeBody.mat",
+          "Assets/Feel/MMFeedbacks/Demos/MMFeedbacksDemo/Materials/FeedbacksDemoEyes.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMTools/Tools/MMDebugMenu/Sprites/MMDebugMenuSpritesheet.png",
+        "ref_count": 8,
+        "referenced_by": [
+          "Assets/Feel/MMTools/Tools/MMDebugMenu/Prefabs/MMDebugMenu.prefab",
+          "Assets/Feel/MMTools/Tools/MMDebugMenu/Prefabs/MMDebugMenuButtonBorder.prefab",
+          "Assets/Feel/MMTools/Tools/MMDebugMenu/Prefabs/MMDebugMenuCheckbox.prefab",
+          "Assets/Feel/MMTools/Tools/MMDebugMenu/Prefabs/MMDebugMenuChoicesThree.prefab",
+          "Assets/Feel/MMTools/Tools/MMDebugMenu/Prefabs/MMDebugMenuChoicesTwo.prefab",
+          "Assets/Feel/MMTools/Tools/MMDebugMenu/Prefabs/MMDebugMenuSlider.prefab"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMTools/Tools/MMSceneLoading/Sprites/MoreMountainsLogo.png",
+        "ref_count": 7,
+        "referenced_by": [
+          "Assets/Feel/MMFeedbacks/Demos/MMFeedbacksDemo/MMF_PlayerDemo.unity",
+          "Assets/Feel/MMFeedbacks/Demos/MMFeedbacksDemo/MMFeedbacksDemo.unity",
+          "Assets/Feel/MMTools/Tools/MMDebugMenu/Prefabs/MMDebugMenu.prefab",
+          "Assets/Feel/MMTools/Tools/MMSceneLoading/LoadingScreens/LoadingScreen.unity",
+          "Assets/Feel/MMTools/Tools/MMSceneLoading/LoadingScreens/MMAdditiveLoadingScreen.unity",
+          "Assets/Feel/MMTools/Tools/MMSceneLoading/LoadingScreens/MMAdditiveLoadingScreenBigText.unity"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMTools/Tools/MMSceneLoading/Sprites/LoadingAnimation.png",
+        "ref_count": 5,
+        "referenced_by": [
+          "Assets/Feel/MMTools/Tools/MMSceneLoading/LoadingScreens/LoadingScreen.unity",
+          "Assets/Feel/MMTools/Tools/MMSceneLoading/LoadingScreens/MMAdditiveLoadingScreen.unity",
+          "Assets/Feel/MMTools/Tools/MMSceneLoading/LoadingScreens/MMAdditiveLoadingScreenBigText.unity",
+          "Assets/Feel/MMTools/Tools/MMSceneLoading/LoadingScreens/MMAdditiveLoadingScreenSimple.unity",
+          "Assets/Feel/MMTools/Tools/MMSceneLoading/Sprites/LoadingAnimation.anim"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMTools/Tools/MMSceneLoading/Sprites/LoadingCompleteAnimation.png",
+        "ref_count": 5,
+        "referenced_by": [
+          "Assets/Feel/MMTools/Tools/MMSceneLoading/LoadingScreens/LoadingScreen.unity",
+          "Assets/Feel/MMTools/Tools/MMSceneLoading/LoadingScreens/MMAdditiveLoadingScreen.unity",
+          "Assets/Feel/MMTools/Tools/MMSceneLoading/LoadingScreens/MMAdditiveLoadingScreenBigText.unity",
+          "Assets/Feel/MMTools/Tools/MMSceneLoading/LoadingScreens/MMAdditiveLoadingScreenSimple.unity",
+          "Assets/Feel/MMTools/Tools/MMSceneLoading/Sprites/LoadingAnimationComplete.anim"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMFeedbacks/Demos/MMFeedbacksDemo/Textures/FeedbacksDemo1px.png",
+        "ref_count": 4,
+        "referenced_by": [
+          "Assets/Feel/MMFeedbacks/Demos/MMFeedbacksDemo/MMF_PlayerDemo.unity",
+          "Assets/Feel/MMFeedbacks/Demos/MMFeedbacksDemo/MMFeedbacksDemo.unity",
+          "Assets/Feel/MMFeedbacks/Demos/MMFeedbacksDemo/UI/Button.prefab",
+          "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/SequencerDemo.unity"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMTools/Tools/MMGUI/Sprites/MMTools_GUI_1x1.png",
+        "ref_count": 4,
+        "referenced_by": [
+          "Assets/Feel/MMFeedbacks/Demos/MMFeedbacksDemo/MMF_PlayerDemo.unity",
+          "Assets/Feel/MMFeedbacks/Demos/MMFeedbacksDemo/MMFeedbacksDemo.unity",
+          "Assets/Feel/MMTools/Tools/MMSceneLoading/LoadingScreens/MMAdditiveLoadingScreen.unity",
+          "Assets/Feel/MMTools/Tools/MMSceneLoading/LoadingScreens/MMAdditiveLoadingScreenSimple.unity"
+        ]
+      },
+      {
+        "path": "Assets/Feel/NiceVibrations/Demo/_Common/Sprites/NV1x1White.png",
+        "ref_count": 4,
+        "referenced_by": [
+          "Assets/Feel/MMTools/Demos/MMSceneLoading/MMSceneLoadingDemoSceneA.unity",
+          "Assets/Feel/MMTools/Demos/MMSceneLoading/MMSceneLoadingDemoSceneB.unity",
+          "Assets/Feel/NiceVibrations/Demo/NiceVibrationsDemo.unity",
+          "Assets/Feel/NiceVibrations/Demo/_Common/Prefabs/VerticalProgressBar.prefab"
+        ]
+      },
+      {
+        "path": "Assets/Feel/NiceVibrations/Demo/_Common/Sprites/NVRoundedCorners.png",
+        "ref_count": 4,
+        "referenced_by": [
+          "Assets/Feel/NiceVibrations/Demo/DemoAssets/WobbleDemo/Prefabs/WobbleButton.prefab",
+          "Assets/Feel/NiceVibrations/Demo/NiceVibrationsDemo.unity",
+          "Assets/Feel/NiceVibrations/Demo/_Common/Prefabs/HorizontalSliderComponent.prefab",
+          "Assets/Feel/NiceVibrations/Demo/_Common/Prefabs/VerticalSliderComponent.prefab"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMTools/Tools/MMPrototypeTextures/Textures/MMCheckers/MMCheckers.png",
+        "ref_count": 3,
+        "referenced_by": [
+          "Assets/Feel/MMFeedbacks/Demos/MMFeedbacksDemo/Materials/FeedbacksDemoCupcakeMaterial.mat",
+          "Assets/Feel/MMFeedbacks/Demos/MMFeedbacksDemo/Materials/FeedbacksDemoGreen.mat",
+          "Assets/Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/Neutral/MMBRP_NeutralCheckers.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMFeedbacks/Demos/MMFeedbacksDemo/Textures/FeedbacksDemoFaderMask.png",
+        "ref_count": 2,
+        "referenced_by": [
+          "Assets/Feel/MMFeedbacks/Demos/MMFeedbacksDemo/MMF_PlayerDemo.unity",
+          "Assets/Feel/MMFeedbacks/Demos/MMFeedbacksDemo/MMFeedbacksDemo.unity"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMFeedbacks/Demos/MMFeedbacksDemo/Textures/FeedbacksDemoGhost.png",
+        "ref_count": 2,
+        "referenced_by": [
+          "Assets/Feel/MMFeedbacks/Demos/MMFeedbacksDemo/MMF_PlayerDemo.unity",
+          "Assets/Feel/MMFeedbacks/Demos/MMFeedbacksDemo/MMFeedbacksDemo.unity"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMTools/Tools/MMAchievements/Sprites/AchievementBackground.png",
+        "ref_count": 2,
+        "referenced_by": [
+          "Assets/Feel/MMTools/Tools/MMAchievements/Prefabs/AchievementDisplay.prefab",
+          "Assets/Feel/MMTools/Tools/MMAchievements/Resources/AchievementDisplay.prefab"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMTools/Tools/MMAchievements/Sprites/AchievementBackgroundUnlocked.png",
+        "ref_count": 2,
+        "referenced_by": [
+          "Assets/Feel/MMTools/Tools/MMAchievements/Prefabs/AchievementDisplay.prefab",
+          "Assets/Feel/MMTools/Tools/MMAchievements/Resources/AchievementDisplay.prefab"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMTools/Tools/MMAchievements/Sprites/AchievementIcon.png",
+        "ref_count": 2,
+        "referenced_by": [
+          "Assets/Feel/MMTools/Tools/MMAchievements/Prefabs/AchievementDisplay.prefab",
+          "Assets/Feel/MMTools/Tools/MMAchievements/Resources/AchievementDisplay.prefab"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMTools/Tools/MMPrototypeTextures/Textures/MMPlastic/MMPlasticMetal.png",
+        "ref_count": 2,
+        "referenced_by": [
+          "Assets/Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/Neutral/MMBRP_NeutralBlack.mat",
+          "Assets/Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/Neutral/MMBRP_NeutralCheckers.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMTools/Tools/MMPrototypeTextures/Textures/MMProtoTextures/MMProtoTextures_DarkGreySquares.png",
+        "ref_count": 2,
+        "referenced_by": [
+          "Assets/Feel/MMTools/Demos/MMFollowTarget/MMFollowTargetDemoGroundMaterial.mat",
+          "Assets/Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_DarkGreySquares.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMTools/Tools/MMPrototypeTextures/Textures/MMProtoTextures/MMProtoTextures_YellowCrosses.png",
+        "ref_count": 2,
+        "referenced_by": [
+          "Assets/Feel/MMFeedbacks/Demos/MMFeedbacksDemo/Materials/FeedbacksDemoGround.mat",
+          "Assets/Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_YellowCrosses.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMTools/Tools/MMSceneLoading/Sprites/LoadingProgressBar.png",
+        "ref_count": 2,
+        "referenced_by": [
+          "Assets/Feel/MMTools/Tools/MMSceneLoading/LoadingScreens/LoadingScreen.unity",
+          "Assets/Feel/MMTools/Tools/MMSceneLoading/LoadingScreens/MMAdditiveLoadingScreenBigText.unity"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMTools/Tools/MMVFX/MMRipple/MMRippleSaw1NM.png",
+        "ref_count": 2,
+        "referenced_by": [
+          "Assets/Feel/MMTools/Tools/MMVFX/MMRipple/MMRippleSaw1.mat",
+          "Assets/Feel/MMTools/Tools/MMVFX/MMRipple/MMRippleSaw2.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/NiceVibrations/Demo/_Common/Sprites/NVPaginationDot.png",
+        "ref_count": 2,
+        "referenced_by": [
+          "Assets/Feel/NiceVibrations/Demo/NiceVibrationsDemo.unity",
+          "Assets/Feel/NiceVibrations/Demo/_Common/Prefabs/PaginationDot.prefab"
+        ]
+      },
+      {
+        "path": "Assets/Feel/NiceVibrations/Demo/_Common/Sprites/NVRoundedCornersBig.png",
+        "ref_count": 2,
+        "referenced_by": [
+          "Assets/Feel/NiceVibrations/Demo/NiceVibrationsDemo.unity",
+          "Assets/Feel/NiceVibrations/Demo/_Common/Prefabs/VerticalProgressBar.prefab"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMFeedbacks/Demos/MMFeedbacksDemo/Textures/Paper/PaperCol.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMFeedbacks/Demos/MMFeedbacksDemo/Materials/FeedbacksDemoDudeBody.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Carpet05_AO.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerCarpet05.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Carpet05_col.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerCarpet05.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Carpet05_nrm.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerCarpet05.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Carpet05_rgh.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerCarpet05.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Carpet06_AO.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerCarpet06.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Carpet06_col.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerCarpet06.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Carpet06_nrm.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerCarpet06.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Carpet06_rgh.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerCarpet06.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Carpet10_AO.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerCarpet.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Carpet10_col.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerCarpet.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Carpet10_nrm.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerCarpet.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Carpet10_rgh.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerCarpet.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Chip03_col.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerChip.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Chip03_met.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerChip.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Chip03_nrm.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerChip.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Textures/ChristmasTreeOrnament01_col.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerChristmasTree.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Textures/ChristmasTreeOrnament01_met.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerChristmasTree.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Textures/ChristmasTreeOrnament01_nrm.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerChristmasTree.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Fabric06_col.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerFabric06.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Fabric06_mask.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerFabric06.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Fabric06_nrm.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerFabric06.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Fabric06_rgh.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerFabric06.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Fabric09_AO.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerFabric09.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Fabric09_col.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerFabric09.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Fabric09_mask1.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerFabric09.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Fabric09_mask2.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerFabric09.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Fabric09_nrm.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerFabric09.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Fabric09_rgh.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerFabric09.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Facade02_col.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerFacade.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Facade02_emi.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerFacade.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Facade02_mask.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerFacade.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Facade02_met.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerFacade.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Facade02_nrm.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerFacade.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Metal03_col.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerMetal.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Metal03_met.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerMetal.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Metal03_nrm.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerMetal.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Textures/PaintedMetal02_col.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerPaintedMetal.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Textures/PaintedMetal02_mask.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerPaintedMetal.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Textures/PaintedMetal02_met.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerPaintedMetal.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Textures/PaintedMetal02_nrm.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerPaintedMetal.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Tiles12_col.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerTiles12.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Tiles12_nrm.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerTiles12.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Tiles12_rgh.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerTiles12.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Tiles31_col.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerTiles31.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Tiles31_nrm.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerTiles31.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Tiles31_rgh.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerTiles31.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Tiles33_col.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerTiles33.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Tiles33_nrm.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerTiles33.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Tiles33_rgh.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerTiles33.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Tiles44_col.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerTiles44.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Tiles44_nrm.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerTiles44.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Tiles44_rgh.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerTiles44.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Tiles60_col.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerTiles60.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Tiles60_met.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerTiles60.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Tiles60_nrm.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerTiles60.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Tiles65_AO.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerTiles65.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Tiles65_col.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerTiles65.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Tiles65_nrm.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerTiles65.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Tiles65_rgh.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerTiles65.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Tiles67_AO.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerTiles67.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Tiles67_col.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerTiles67.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Tiles67_nrm.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerTiles67.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Tiles67_rgh.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerTiles67.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Tiles69_AO.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerTiles69.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Tiles69_col.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerTiles69.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Tiles69_nrm.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerTiles69.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Textures/Tiles69_rgh.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerTiles69.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Textures/WoodFloor20_AO.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerWood.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Textures/WoodFloor20_col.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerWood.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Textures/WoodFloor20_nrm.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerWood.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Textures/WoodFloor20_rgh.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMFeedbacks/Demos/SequencingDemo/Materials/SequencerWood.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMTools/Demos/MMBezierLineRenderer/MMBezierLineRendererDemoDude.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMTools/Demos/MMBezierLineRenderer/MMBezierLineRenderer.unity"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMTools/Demos/MMBezierLineRenderer/MMBezierLineRendererDemoDudeHand.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMTools/Demos/MMBezierLineRenderer/MMBezierLineRenderer.unity"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMTools/Demos/MMControls/Sprites/MMControlsDemoSpritesheet.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMTools/Demos/MMControls/MMControlsDemo.unity"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMTools/Demos/MMTween/Textures/PlotterAxis.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMTools/Demos/MMTween/Prefabs/PlotterAxisCanvas.prefab"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMTools/Tools/MMDebugOnScreen/Sprites/MMLogo16x16.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMTools/Tools/MMDebugOnScreen/Resources/MMDebugOnScreenConsole.prefab"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMTools/Tools/MMPrototypeTextures/Textures/MMProtoTextures/MMProtoTextures_BlueCrosses.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_BlueCrosses.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMTools/Tools/MMPrototypeTextures/Textures/MMProtoTextures/MMProtoTextures_BlueDots.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_BlueDots.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMTools/Tools/MMPrototypeTextures/Textures/MMProtoTextures/MMProtoTextures_BlueFrame.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_BlueFrame.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMTools/Tools/MMPrototypeTextures/Textures/MMProtoTextures/MMProtoTextures_BlueSquares.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_BlueSquares.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMTools/Tools/MMPrototypeTextures/Textures/MMProtoTextures/MMProtoTextures_DarkGreyCrosses.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_DarkGreyCrosses.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMTools/Tools/MMPrototypeTextures/Textures/MMProtoTextures/MMProtoTextures_DarkGreyDots.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_DarkGreyDots.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMTools/Tools/MMPrototypeTextures/Textures/MMProtoTextures/MMProtoTextures_DarkGreyFrame.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_DarkGreyFrame.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMTools/Tools/MMPrototypeTextures/Textures/MMProtoTextures/MMProtoTextures_GreenCrosses.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_GreenCrosses.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMTools/Tools/MMPrototypeTextures/Textures/MMProtoTextures/MMProtoTextures_GreenDots.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_GreenDots.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMTools/Tools/MMPrototypeTextures/Textures/MMProtoTextures/MMProtoTextures_GreenFrame.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_GreenFrame.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMTools/Tools/MMPrototypeTextures/Textures/MMProtoTextures/MMProtoTextures_GreenSquares.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_GreenSquares.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMTools/Tools/MMPrototypeTextures/Textures/MMProtoTextures/MMProtoTextures_LightGreyCrosses.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_LightGreyCrosses.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMTools/Tools/MMPrototypeTextures/Textures/MMProtoTextures/MMProtoTextures_LightGreyDots.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_LightGreyDots.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMTools/Tools/MMPrototypeTextures/Textures/MMProtoTextures/MMProtoTextures_LightGreyFrame.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_LightGreyFrame.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMTools/Tools/MMPrototypeTextures/Textures/MMProtoTextures/MMProtoTextures_LightGreySquares.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_LightGreySquares.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMTools/Tools/MMPrototypeTextures/Textures/MMProtoTextures/MMProtoTextures_RedCrosses.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_RedCrosses.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMTools/Tools/MMPrototypeTextures/Textures/MMProtoTextures/MMProtoTextures_RedDots.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_RedDots.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMTools/Tools/MMPrototypeTextures/Textures/MMProtoTextures/MMProtoTextures_RedFrame.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_RedFrame.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMTools/Tools/MMPrototypeTextures/Textures/MMProtoTextures/MMProtoTextures_RedSquares.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_RedSquares.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMTools/Tools/MMPrototypeTextures/Textures/MMProtoTextures/MMProtoTextures_YellowDots.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_YellowDots.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMTools/Tools/MMPrototypeTextures/Textures/MMProtoTextures/MMProtoTextures_YellowFrame.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_YellowFrame.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMTools/Tools/MMPrototypeTextures/Textures/MMProtoTextures/MMProtoTextures_YellowSquares.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMTools/Tools/MMPrototypeTextures/MMBRP_Materials/MMBPR_YellowSquares.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMTools/Tools/MMVFX/MMRamps/MMRamp0.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMFeedbacks/Demos/MMFeedbacksDemo/Materials/FeedbacksDemoGreen.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMTools/Tools/MMVFX/MMRipple/MMRippleBubble1NM.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMTools/Tools/MMVFX/MMRipple/MMRippleBubble1.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMTools/Tools/MMVFX/MMRipple/MMRippleCircle1NM.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMTools/Tools/MMVFX/MMRipple/MMRippleCircle1.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMTools/Tools/MMVFX/MMRipple/MMRippleCircle2NM.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMTools/Tools/MMVFX/MMRipple/MMRippleCircle2.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMTools/Tools/MMVFX/MMRipple/MMRippleCircle3NM.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMTools/Tools/MMVFX/MMRipple/MMRippleCircle3.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMTools/Tools/MMVFX/MMRipple/MMRippleRosace1NM.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMTools/Tools/MMVFX/MMRipple/MMRippleRosace1.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMTools/Tools/MMVFX/MMRipple/MMRippleSpiral1NM.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMTools/Tools/MMVFX/MMRipple/MMRippleSpiral1.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMTools/Tools/MMVFX/MMRipple/MMRippleSpiral2NM.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMTools/Tools/MMVFX/MMRipple/MMRippleSpiral2.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMTools/Tools/MMVFX/MMRipple/MMRippleSquare1NM.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMTools/Tools/MMVFX/MMRipple/MMRippleSquare1.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/MMTools/Tools/MMVFX/MMRipple/MMRippleWaves1NM.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/MMTools/Tools/MMVFX/MMRipple/MMRippleWaves1.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/NiceVibrations/Demo/DemoAssets/BallDemo/Sprites/NVBall.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/NiceVibrations/Demo/NiceVibrationsDemo.unity"
+        ]
+      },
+      {
+        "path": "Assets/Feel/NiceVibrations/Demo/DemoAssets/BallDemo/Sprites/NVBallParticle.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/NiceVibrations/Demo/DemoAssets/BallDemo/Sprites/NVBallParticle.mat"
+        ]
+      },
+      {
+        "path": "Assets/Feel/NiceVibrations/Demo/DemoAssets/CarDemo/Sprites/NVCar.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/NiceVibrations/Demo/NiceVibrationsDemo.unity"
+        ]
+      },
+      {
+        "path": "Assets/Feel/NiceVibrations/Demo/DemoAssets/CarDemo/Sprites/NVCarWheel.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/NiceVibrations/Demo/NiceVibrationsDemo.unity"
+        ]
+      },
+      {
+        "path": "Assets/Feel/NiceVibrations/Demo/DemoAssets/HapticClipsDemo/Sprites/NVPresetsIcons.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/NiceVibrations/Demo/NiceVibrationsDemo.unity"
+        ]
+      },
+      {
+        "path": "Assets/Feel/NiceVibrations/Demo/DemoAssets/RegularPresetsDemo/Sprites/RegularPresetsIcons.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/NiceVibrations/Demo/NiceVibrationsDemo.unity"
+        ]
+      },
+      {
+        "path": "Assets/Feel/NiceVibrations/Demo/_Common/Sprites/NV3Cols.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/NiceVibrations/Demo/_Common/Prefabs/VerticalSliderComponent.prefab"
+        ]
+      },
+      {
+        "path": "Assets/Feel/NiceVibrations/Demo/_Common/Sprites/NV3Dots.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/NiceVibrations/Demo/NiceVibrationsDemo.unity"
+        ]
+      },
+      {
+        "path": "Assets/Feel/NiceVibrations/Demo/_Common/Sprites/NV7Dots.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/NiceVibrations/Demo/NiceVibrationsDemo.unity"
+        ]
+      },
+      {
+        "path": "Assets/Feel/NiceVibrations/Demo/_Common/Sprites/NVArrow.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/NiceVibrations/Demo/NiceVibrationsDemo.unity"
+        ]
+      },
+      {
+        "path": "Assets/Feel/NiceVibrations/Demo/_Common/Sprites/NVDottedPattern.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/NiceVibrations/Demo/NiceVibrationsDemo.unity"
+        ]
+      },
+      {
+        "path": "Assets/Feel/NiceVibrations/Demo/_Common/Sprites/NVKnob.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/NiceVibrations/Demo/NiceVibrationsDemo.unity"
+        ]
+      },
+      {
+        "path": "Assets/Feel/NiceVibrations/Demo/_Common/Sprites/NVLogoNice.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/NiceVibrations/Demo/NiceVibrationsDemo.unity"
+        ]
+      },
+      {
+        "path": "Assets/Feel/NiceVibrations/Demo/_Common/Sprites/NVLogoVibrations.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/NiceVibrations/Demo/NiceVibrationsDemo.unity"
+        ]
+      },
+      {
+        "path": "Assets/Feel/NiceVibrations/Demo/_Common/Sprites/NVSwitchBackground.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/NiceVibrations/Demo/NiceVibrationsDemo.unity"
+        ]
+      },
+      {
+        "path": "Assets/Feel/NiceVibrations/Demo/_Common/Sprites/NVSwitchIndicator.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/NiceVibrations/Demo/NiceVibrationsDemo.unity"
+        ]
+      },
+      {
+        "path": "Assets/Feel/NiceVibrations/Demo/_Common/Sprites/NVSwitchKnob.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/NiceVibrations/Demo/NiceVibrationsDemo.unity"
+        ]
+      },
+      {
+        "path": "Assets/Feel/NiceVibrations/Demo/_Common/Sprites/NVVerticalProgressBar.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Feel/NiceVibrations/Demo/_Common/Shaders/MaskedUI.mat"
+        ]
+      }
+    ],
+    "Other": [
+      {
+        "path": "Assets/ThirdParty/Lean/Touch/Examples/Media/FingerVisualization.png",
+        "ref_count": 191,
+        "referenced_by": [
+          "Assets/ThirdParty/Lean/Touch+/Examples/01 Finger Held.unity",
+          "Assets/ThirdParty/Lean/Touch+/Examples/02    Spawn.unity",
+          "Assets/ThirdParty/Lean/Touch+/Examples/03 Finger Tap Expired.unity",
+          "Assets/ThirdParty/Lean/Touch+/Examples/04    Rotate.unity",
+          "Assets/ThirdParty/Lean/Touch+/Examples/05    Isolate.unity",
+          "Assets/ThirdParty/Lean/Touch+/Examples/06 Multi Twist.unity"
+        ]
+      },
+      {
+        "path": "Assets/ThirdParty/Lean/Touch/Examples/Media/Square.png",
+        "ref_count": 29,
+        "referenced_by": [
+          "Assets/ThirdParty/Lean/Touch+/Examples/13 Translate Rigidbody2D.unity",
+          "Assets/ThirdParty/Lean/Touch+/Examples/14    Under.unity",
+          "Assets/ThirdParty/Lean/Touch+/Examples/Camera/21       Constrain.unity",
+          "Assets/ThirdParty/Lean/Touch+/Examples/Canvas/03    Swipe Move.unity",
+          "Assets/ThirdParty/Lean/Touch+/Examples/Constrain/08 Constrain Rigidbody2D.unity",
+          "Assets/ThirdParty/Lean/Touch+/Examples/Dial/07    UI.unity"
+        ]
+      },
+      {
+        "path": "Assets/ThirdParty/Lean/Touch/Examples/Media/Button.png",
+        "ref_count": 20,
+        "referenced_by": [
+          "Assets/ThirdParty/Lean/Touch+/Examples/Canvas/08 Drag To Spawn.unity",
+          "Assets/ThirdParty/Lean/Touch+/Examples/Canvas/09    Selectable.unity",
+          "Assets/ThirdParty/Lean/Touch+/Examples/Canvas/10       Drop.unity",
+          "Assets/ThirdParty/Lean/Touch+/Examples/Canvas/11    Destroy If Blocked.unity",
+          "Assets/ThirdParty/Lean/Touch+/Examples/Canvas/12       Required Tag.unity",
+          "Assets/ThirdParty/Lean/Touch+/Examples/Canvas/15 Swipe Direction Spawn.unity"
+        ]
+      },
+      {
+        "path": "Assets/ThirdParty/Lean/Touch/Examples/Media/Circle.png",
+        "ref_count": 16,
+        "referenced_by": [
+          "Assets/ThirdParty/Lean/Touch+/Examples/Camera/19 Sidescroll 2D.unity",
+          "Assets/ThirdParty/Lean/Touch+/Examples/Camera/20    Zoom.unity",
+          "Assets/ThirdParty/Lean/Touch+/Examples/Camera/21       Constrain.unity",
+          "Assets/ThirdParty/Lean/Touch+/Examples/Camera/22       Rotate.unity",
+          "Assets/ThirdParty/Lean/Touch+/Examples/Camera/23          Map.unity",
+          "Assets/ThirdParty/Lean/Touch+/Examples/Dial/07    UI.unity"
+        ]
+      },
+      {
+        "path": "Assets/ThirdParty/Lean/Touch/Examples/Media/ArrowStraight.png",
+        "ref_count": 14,
+        "referenced_by": [
+          "Assets/ThirdParty/Lean/Touch+/Examples/06 Multi Twist.unity",
+          "Assets/ThirdParty/Lean/Touch+/Examples/07    One Finger.unity",
+          "Assets/ThirdParty/Lean/Touch+/Examples/Canvas/03    Swipe Move.unity",
+          "Assets/ThirdParty/Lean/Touch+/Examples/Drag/07 DragMove1D.unity",
+          "Assets/ThirdParty/Lean/Touch+/Examples/Drag/08 DragMove2D.unity",
+          "Assets/ThirdParty/Lean/Touch+/Examples/Drag/09    Threshold.unity"
+        ]
+      },
+      {
+        "path": "Assets/ThirdParty/Lean/Touch+/Examples/Media/ButtonCircle.png",
+        "ref_count": 6,
+        "referenced_by": [
+          "Assets/ThirdParty/Lean/Touch+/Examples/Canvas/01 Finger Down Canvas.unity",
+          "Assets/ThirdParty/Lean/Touch+/Examples/Canvas/02    Move.unity",
+          "Assets/ThirdParty/Lean/Touch+/Examples/Canvas/04 Multi Update Canvas.unity",
+          "Assets/ThirdParty/Lean/Touch+/Examples/Canvas/05    Rotate.unity",
+          "Assets/ThirdParty/Lean/Touch+/Examples/Canvas/06       DPad.unity",
+          "Assets/ThirdParty/Lean/Touch+/Examples/Canvas/07    Move.unity"
+        ]
+      },
+      {
+        "path": "Assets/ThirdParty/Lean/Touch+/Examples/Media/Icon Cube.png",
+        "ref_count": 6,
+        "referenced_by": [
+          "Assets/ThirdParty/Lean/Touch+/Examples/Canvas/08 Drag To Spawn.unity",
+          "Assets/ThirdParty/Lean/Touch+/Examples/Canvas/09    Selectable.unity",
+          "Assets/ThirdParty/Lean/Touch+/Examples/Canvas/10       Drop.unity",
+          "Assets/ThirdParty/Lean/Touch+/Examples/Canvas/11    Destroy If Blocked.unity",
+          "Assets/ThirdParty/Lean/Touch+/Examples/Canvas/12       Required Tag.unity",
+          "Assets/ThirdParty/Lean/Touch+/Examples/Canvas/15 Swipe Direction Spawn.unity"
+        ]
+      },
+      {
+        "path": "Assets/ThirdParty/Lean/Touch+/Examples/Media/Icon Sphere.png",
+        "ref_count": 6,
+        "referenced_by": [
+          "Assets/ThirdParty/Lean/Touch+/Examples/Canvas/08 Drag To Spawn.unity",
+          "Assets/ThirdParty/Lean/Touch+/Examples/Canvas/09    Selectable.unity",
+          "Assets/ThirdParty/Lean/Touch+/Examples/Canvas/10       Drop.unity",
+          "Assets/ThirdParty/Lean/Touch+/Examples/Canvas/11    Destroy If Blocked.unity",
+          "Assets/ThirdParty/Lean/Touch+/Examples/Canvas/12       Required Tag.unity",
+          "Assets/ThirdParty/Lean/Touch+/Examples/Canvas/15 Swipe Direction Spawn.unity"
+        ]
+      },
+      {
+        "path": "Assets/ThirdParty/Lean/Touch/Examples/Media/ArrowTwist.png",
+        "ref_count": 6,
+        "referenced_by": [
+          "Assets/ThirdParty/Lean/Touch+/Examples/Drag/02    Turn 2D.unity",
+          "Assets/ThirdParty/Lean/Touch+/Examples/Drag/03       Reset.unity",
+          "Assets/ThirdParty/Lean/Touch+/Examples/Drag/04 DragTurn1D.unity",
+          "Assets/ThirdParty/Lean/Touch+/Examples/Drag/05       Step.unity",
+          "Assets/ThirdParty/Lean/Touch+/Examples/Drag/16    Turn 2D.unity",
+          "Assets/ThirdParty/Lean/Touch+/Examples/Drag/18 DragTorque.unity"
+        ]
+      },
+      {
+        "path": "Assets/ThirdParty/Lean/Touch+/Examples/Media/Icon Capsule.png",
+        "ref_count": 5,
+        "referenced_by": [
+          "Assets/ThirdParty/Lean/Touch+/Examples/Canvas/08 Drag To Spawn.unity",
+          "Assets/ThirdParty/Lean/Touch+/Examples/Canvas/09    Selectable.unity",
+          "Assets/ThirdParty/Lean/Touch+/Examples/Canvas/10       Drop.unity",
+          "Assets/ThirdParty/Lean/Touch+/Examples/Canvas/11    Destroy If Blocked.unity",
+          "Assets/ThirdParty/Lean/Touch+/Examples/Canvas/12       Required Tag.unity"
+        ]
+      },
+      {
+        "path": "Assets/ThirdParty/Graphy - Ultimate Stats Monitor/Textures/Rounded_Rect_10px.png",
+        "ref_count": 4,
+        "referenced_by": [
+          "Assets/ThirdParty/Graphy - Ultimate Stats Monitor/Prefab/Internal/ADVANCED - Module.prefab",
+          "Assets/ThirdParty/Graphy - Ultimate Stats Monitor/Prefab/Internal/AUDIO - Module.prefab",
+          "Assets/ThirdParty/Graphy - Ultimate Stats Monitor/Prefab/Internal/FPS - Module.prefab",
+          "Assets/ThirdParty/Graphy - Ultimate Stats Monitor/Prefab/Internal/RAM - Module.prefab"
+        ]
+      },
+      {
+        "path": "Assets/ThirdParty/Joystick Pack/Sprites/All Axis Backgrounds/AllAxis_Outline.png",
+        "ref_count": 4,
+        "referenced_by": [
+          "Assets/ThirdParty/Joystick Pack/Prefabs/Dynamic Joystick.prefab",
+          "Assets/ThirdParty/Joystick Pack/Prefabs/Fixed Joystick.prefab",
+          "Assets/ThirdParty/Joystick Pack/Prefabs/Floating Joystick.prefab",
+          "Assets/ThirdParty/Joystick Pack/Prefabs/Variable Joystick.prefab"
+        ]
+      },
+      {
+        "path": "Assets/ThirdParty/Joystick Pack/Sprites/Handles/Handle_Plain.png",
+        "ref_count": 4,
+        "referenced_by": [
+          "Assets/ThirdParty/Joystick Pack/Prefabs/Dynamic Joystick.prefab",
+          "Assets/ThirdParty/Joystick Pack/Prefabs/Fixed Joystick.prefab",
+          "Assets/ThirdParty/Joystick Pack/Prefabs/Floating Joystick.prefab",
+          "Assets/ThirdParty/Joystick Pack/Prefabs/Variable Joystick.prefab"
+        ]
+      },
+      {
+        "path": "Assets/ThirdParty/Graphy - Ultimate Stats Monitor/Textures/2x2_Texture.png",
+        "ref_count": 3,
+        "referenced_by": [
+          "Assets/ThirdParty/Graphy - Ultimate Stats Monitor/Prefab/Internal/AUDIO - Module.prefab",
+          "Assets/ThirdParty/Graphy - Ultimate Stats Monitor/Prefab/Internal/FPS - Module.prefab",
+          "Assets/ThirdParty/Graphy - Ultimate Stats Monitor/Prefab/Internal/RAM - Module.prefab"
+        ]
+      },
+      {
+        "path": "Assets/ThirdParty/Lean/Common/Examples/Textures/Description.png",
+        "ref_count": 3,
+        "referenced_by": [
+          "Assets/ThirdParty/Lean/Common/Examples/Prefabs/Demo.prefab",
+          "Assets/ThirdParty/Lean/Touch+/Examples/Media/Demo.prefab",
+          "Assets/ThirdParty/Lean/Touch/Examples/Media/Demo.prefab"
+        ]
+      },
+      {
+        "path": "Assets/ThirdParty/GUI PRO Kit - Simple Casual/Sprite/Component/Frame/Frame_Custom/BasicFrame_Oval_63_White.png",
+        "ref_count": 2,
+        "referenced_by": [
+          "Assets/_Content/Prefab/UI/View - UICompletedLevel.prefab",
+          "Assets/_Content/Prefab/UI/View - UIFailedLevel.prefab"
+        ]
+      },
+      {
+        "path": "Assets/ThirdParty/GUI PRO Kit - Simple Casual/Sprite/Component/Frame/Frame_Demo_Dark/BasicFrame_Rectangle02_s_Gray.png",
+        "ref_count": 2,
+        "referenced_by": [
+          "Assets/_Content/Prefab/UI/View - UICompletedLevel.prefab",
+          "Assets/_Content/Prefab/UI/View - UIFailedLevel.prefab"
+        ]
+      },
+      {
+        "path": "Assets/TextMesh Pro/Sprites/EmojiOne.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/TextMesh Pro/Resources/Sprite Assets/EmojiOne.asset"
+        ]
+      },
+      {
+        "path": "Assets/ThirdParty/GUI PRO Kit - Casual Game/ResourcesData/Fonts/LilitaOne-Regular Outline_Extended ASCII_72 SDF Atlas.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/ThirdParty/GUI PRO Kit - Casual Game/ResourcesData/Fonts/LilitaOne-Regular Outline_Extended ASCII_72 SDF.asset"
+        ]
+      },
+      {
+        "path": "Assets/ThirdParty/Lean/Common/Examples/Textures/Grid.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/ThirdParty/Lean/Common/Examples/Materials/Grid.mat"
+        ]
+      },
+      {
+        "path": "Assets/ThirdParty/Lean/Common/Examples/Textures/Heart.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/ThirdParty/Lean/Touch+/Examples/Media/Demo.prefab"
+        ]
+      },
+      {
+        "path": "Assets/ThirdParty/Lean/Common/Examples/Textures/Left.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/ThirdParty/Lean/Touch+/Examples/Media/Demo.prefab"
+        ]
+      },
+      {
+        "path": "Assets/ThirdParty/Lean/Common/Examples/Textures/Right.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/ThirdParty/Lean/Touch+/Examples/Media/Demo.prefab"
+        ]
+      },
+      {
+        "path": "Assets/ThirdParty/Lean/Touch+/Examples/Media/Power Indicator.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/ThirdParty/Lean/Touch+/Examples/Media/Power Indicator.mat"
+        ]
+      },
+      {
+        "path": "Assets/ThirdParty/Lean/Touch+/Examples/Media/SelectionBox.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/ThirdParty/Lean/Touch+/Examples/Selection/07 SelectionBox.unity"
+        ]
+      },
+      {
+        "path": "Assets/ThirdParty/Lean/Touch+/Examples/Media/SelectionDashesH.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/ThirdParty/Lean/Touch+/Examples/Selection/08    Dotted.unity"
+        ]
+      },
+      {
+        "path": "Assets/ThirdParty/Lean/Touch+/Examples/Media/SelectionDashesV.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/ThirdParty/Lean/Touch+/Examples/Selection/08    Dotted.unity"
+        ]
+      },
+      {
+        "path": "Assets/ThirdParty/Lean/Touch/Examples/Media/BigLogo+.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/ThirdParty/Lean/Touch/Examples/LeanTouch+.unity"
+        ]
+      },
+      {
+        "path": "Assets/ThirdParty/Lean/Touch/Examples/Media/GlowingLine.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/ThirdParty/Lean/Touch/Examples/Media/Line.mat"
+        ]
+      },
+      {
+        "path": "Assets/ThirdParty/Lean/Touch/Examples/Media/GlowingTrail.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/ThirdParty/Lean/Touch/Examples/Media/Trail.mat"
+        ]
+      },
+      {
+        "path": "Assets/ThirdParty/Lean/Touch/Examples/Media/Plus.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/ThirdParty/Lean/Touch/Examples/Media/Demo.prefab"
+        ]
+      },
+      {
+        "path": "Assets/ThirdParty/NaughtyAttributes/Samples/DemoScene/TestAssets/icon-github.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/ThirdParty/NaughtyAttributes/Samples/DemoScene/DemoScene.unity"
+        ]
+      }
+    ],
+    "Plugins": [
+      {
+        "path": "Assets/Plugins/RootMotion/PuppetMaster/_DEMOS/Assets/FX/Blood/Blood 2.png",
+        "ref_count": 3,
+        "referenced_by": [
+          "Assets/Plugins/RootMotion/PuppetMaster/_DEMOS/Assets/FX/Blood/Blood Particles 2.mat",
+          "Assets/Plugins/RootMotion/PuppetMaster/_DEMOS/Assets/FX/Bone Splinters/Bone Splinters 1.mat",
+          "Assets/Plugins/RootMotion/PuppetMaster/_DEMOS/Assets/FX/Bone Splinters/Bone Splinters 2.mat"
+        ]
+      },
+      {
+        "path": "Assets/Plugins/RootMotion/Shared Demo Assets/Characters/Dummy/Textures/Dummy.png",
+        "ref_count": 2,
+        "referenced_by": [
+          "Assets/Plugins/RootMotion/Shared Demo Assets/Characters/Dummy/Materials/Dummy Ghost.mat",
+          "Assets/Plugins/RootMotion/Shared Demo Assets/Characters/Dummy/Materials/Dummy0000.mat"
+        ]
+      },
+      {
+        "path": "Assets/Plugins/RootMotion/Shared Demo Assets/Characters/Pilot/Textures/Pilot Body.tga",
+        "ref_count": 2,
+        "referenced_by": [
+          "Assets/Plugins/RootMotion/Shared Demo Assets/Characters/Pilot/Materials/Pilot Body Ghost.mat",
+          "Assets/Plugins/RootMotion/Shared Demo Assets/Characters/Pilot/Materials/Pilot Body.mat"
+        ]
+      },
+      {
+        "path": "Assets/Plugins/RootMotion/Shared Demo Assets/Characters/Pilot/Textures/Pilot Head.tga",
+        "ref_count": 2,
+        "referenced_by": [
+          "Assets/Plugins/RootMotion/Shared Demo Assets/Characters/Pilot/Materials/Pilot Head Ghost.mat",
+          "Assets/Plugins/RootMotion/Shared Demo Assets/Characters/Pilot/Materials/Pilot Head.mat"
+        ]
+      },
+      {
+        "path": "Assets/Plugins/Demigiant/DOTweenPro Examples/Examples Assets/dotweenpro_logo.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Plugins/Demigiant/DOTweenPro Examples/DOTweenAnimation_Basics.unity"
+        ]
+      },
+      {
+        "path": "Assets/Plugins/RootMotion/FinalIK/_DEMOS/Assets/Car Interior/Textures/Car Interior.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Plugins/RootMotion/FinalIK/_DEMOS/Assets/Car Interior/Materials/Car Interior.mat"
+        ]
+      },
+      {
+        "path": "Assets/Plugins/RootMotion/FinalIK/_DEMOS/Assets/Mech Spider/Textures/Mech Spider.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Plugins/RootMotion/FinalIK/_DEMOS/Assets/Mech Spider/Materials/Mech Spider.mat"
+        ]
+      },
+      {
+        "path": "Assets/Plugins/RootMotion/PuppetMaster/_DEMOS/Assets/Characters/Cowboy/Textures/PalletteSkeletons.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Plugins/RootMotion/PuppetMaster/_DEMOS/Assets/Characters/Cowboy/Materials/PalletteSkeletons.mat"
+        ]
+      },
+      {
+        "path": "Assets/Plugins/RootMotion/PuppetMaster/_DEMOS/Assets/FX/Blood/Blood 1.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Plugins/RootMotion/PuppetMaster/_DEMOS/Assets/FX/Blood/Blood Particles 1.mat"
+        ]
+      },
+      {
+        "path": "Assets/Plugins/RootMotion/Shared Demo Assets/Characters/Teddy/Textures/Teddy_DIF.psd",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Plugins/RootMotion/Shared Demo Assets/Characters/Teddy/Materials/Teddy_DIF.mat"
+        ]
+      },
+      {
+        "path": "Assets/Plugins/RootMotion/Shared Demo Assets/Characters/Teddy/Textures/Teddy_Eye.psd",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Plugins/RootMotion/Shared Demo Assets/Characters/Teddy/Materials/Teddy_Eye.mat"
+        ]
+      },
+      {
+        "path": "Assets/Plugins/RootMotion/Shared Demo Assets/Characters/Teddy/Textures/Teddy_NM.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Plugins/RootMotion/Shared Demo Assets/Characters/Teddy/Materials/Teddy_DIF.mat"
+        ]
+      },
+      {
+        "path": "Assets/Plugins/RootMotion/Shared Demo Assets/Characters/Viking/Textures/Viking Shield and Axe.tga",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Plugins/RootMotion/Shared Demo Assets/Characters/Viking/Materials/Viking Shield and Axe.mat"
+        ]
+      },
+      {
+        "path": "Assets/Plugins/RootMotion/Shared Demo Assets/Characters/Viking/Textures/Viking.TGA",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Plugins/RootMotion/Shared Demo Assets/Characters/Viking/Materials/Viking.mat"
+        ]
+      },
+      {
+        "path": "Assets/Plugins/RootMotion/Shared Demo Assets/Props/M4/Textures/M4 Diffuse.tga",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Plugins/RootMotion/Shared Demo Assets/Props/M4/Materials/M4.mat"
+        ]
+      },
+      {
+        "path": "Assets/Plugins/RootMotion/Shared Demo Assets/Props/M4/Textures/M4 Normal.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Plugins/RootMotion/Shared Demo Assets/Props/M4/Materials/M4.mat"
+        ]
+      },
+      {
+        "path": "Assets/Plugins/RootMotion/Shared Demo Assets/Prototyping/Textures/Prototype Black.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Plugins/RootMotion/Shared Demo Assets/Prototyping/Materials/Prototype Black Grid.mat"
+        ]
+      },
+      {
+        "path": "Assets/Plugins/RootMotion/Shared Demo Assets/Prototyping/Textures/Prototype Blue.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Plugins/RootMotion/Shared Demo Assets/Prototyping/Materials/Prototype Blue Grid.mat"
+        ]
+      },
+      {
+        "path": "Assets/Plugins/RootMotion/Shared Demo Assets/Prototyping/Textures/Prototype Green.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/Plugins/RootMotion/Shared Demo Assets/Prototyping/Materials/Prototype Green Grid.mat"
+        ]
+      }
+    ],
+    "Resources": [
+      {
+        "path": "Assets/Resources/UI/wq_logo.png",
+        "ref_count": 2,
+        "referenced_by": [
+          "Assets/AdSDK/Resources/AdSliderBar.prefab",
+          "Assets/AdSDK/Resources/AdSliderBar_Hor.prefab"
+        ]
+      }
+    ],
+    "ThirdPartyUI": [
+      {
+        "path": "Assets/ThirdParty/HC_StarterPack/UI sprites/Buttons/HC_Button04.png",
+        "ref_count": 7,
+        "referenced_by": [
+          "Assets/ThirdParty/HC_StarterPack/UI Placeholders/UIButton - Simple02.prefab",
+          "Assets/ThirdParty/HC_StarterPack/UI Placeholders/View - IngameButtons.prefab",
+          "Assets/ThirdParty/HC_StarterPack/UI Placeholders/View - RateWindow.prefab",
+          "Assets/_Content/Prefab/UI/SkinShop/Skin.prefab",
+          "Assets/_Content/Prefab/UI/View - BonusBoxes.prefab",
+          "Assets/_Content/Prefab/UI/View - UICompletedLevel.prefab"
+        ]
+      },
+      {
+        "path": "Assets/ThirdParty/HC_StarterPack/UI sprites/SimpleShapes/HC_CircleSolid_64.png",
+        "ref_count": 5,
+        "referenced_by": [
+          "Assets/ThirdParty/HC_StarterPack/Materials/HC_Particle_Circle.mat",
+          "Assets/ThirdParty/HC_StarterPack/UI Placeholders/View - RateWindow.prefab",
+          "Assets/ThirdParty/HC_StarterPack/UI Placeholders/View - SettingsMenu.prefab",
+          "Assets/_Content/Prefab/UI/BonusBox.prefab",
+          "Assets/_Content/Prefab/UI/View - CurrentMoney.prefab"
+        ]
+      },
+      {
+        "path": "Assets/ThirdParty/HC_StarterPack/UI sprites/Buttons/HC_Button04_Outline.png",
+        "ref_count": 4,
+        "referenced_by": [
+          "Assets/ThirdParty/HC_StarterPack/UI Placeholders/View - IngameButtons.prefab",
+          "Assets/_Content/Prefab/UI/View - BonusBoxes.prefab",
+          "Assets/_Content/Prefab/UI/View - CheatsUi.prefab",
+          "Assets/_Content/Prefab/UI/View - SettingsButton.prefab"
+        ]
+      },
+      {
+        "path": "Assets/ThirdParty/HC_StarterPack/UI sprites/Buttons/HC_Button03_hardshadow.png",
+        "ref_count": 3,
+        "referenced_by": [
+          "Assets/ThirdParty/HC_StarterPack/UI Placeholders/View - SettingsMenu.prefab",
+          "Assets/_Content/Prefab/UI/View - ShopButton.prefab",
+          "Assets/_Content/Prefab/UI/View - UIShop.prefab"
+        ]
+      },
+      {
+        "path": "Assets/ThirdParty/HC_StarterPack/UI sprites/Buttons/HC_RoundedShadow_Outline.png",
+        "ref_count": 3,
+        "referenced_by": [
+          "Assets/ThirdParty/HC_StarterPack/UI Placeholders/UIButton - RewardedAd01.prefab",
+          "Assets/ThirdParty/HC_StarterPack/UI Placeholders/UIButton - Simple01.prefab",
+          "Assets/_Content/Prefab/UI/LevelProgress/Step.prefab"
+        ]
+      },
+      {
+        "path": "Assets/ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_FatCross.png",
+        "ref_count": 3,
+        "referenced_by": [
+          "Assets/ThirdParty/HC_StarterPack/UI Placeholders/View - RateWindow.prefab",
+          "Assets/ThirdParty/HC_StarterPack/UI Placeholders/View - SettingsMenu.prefab",
+          "Assets/_Content/Prefab/UI/View - UIShop.prefab"
+        ]
+      },
+      {
+        "path": "Assets/ThirdParty/HC_StarterPack/UI sprites/SimpleShapes/HC_SolidCircle_hardshadow.png",
+        "ref_count": 3,
+        "referenced_by": [
+          "Assets/ThirdParty/HC_StarterPack/UI Placeholders/View - GDPR.prefab",
+          "Assets/ThirdParty/HC_StarterPack/UI Placeholders/View - RateWindow.prefab",
+          "Assets/ThirdParty/HC_StarterPack/UI Placeholders/View - SettingsMenu.prefab"
+        ]
+      },
+      {
+        "path": "Assets/ThirdParty/HC_StarterPack/UI sprites/SimpleShapes/HC_VerticalGradient.png",
+        "ref_count": 3,
+        "referenced_by": [
+          "Assets/_Content/Prefab/UI/View - Loading.prefab",
+          "Assets/_Content/Prefab/UI/View - UICompletedLevel.prefab",
+          "Assets/_Content/Prefab/UI/View - UIFailedLevel.prefab"
+        ]
+      },
+      {
+        "path": "Assets/ThirdParty/HC_StarterPack/UI sprites/Backgrounds/HC_TitleBackgrounds01.png",
+        "ref_count": 2,
+        "referenced_by": [
+          "Assets/ThirdParty/HC_StarterPack/UI Placeholders/View - IngameCurrency.prefab",
+          "Assets/_Content/Prefab/UI/View - BonusBoxes.prefab"
+        ]
+      },
+      {
+        "path": "Assets/ThirdParty/HC_StarterPack/UI sprites/Buttons/HC_Button05.png",
+        "ref_count": 2,
+        "referenced_by": [
+          "Assets/ThirdParty/HC_StarterPack/UI Placeholders/UIButton - RewardedAd02.prefab",
+          "Assets/ThirdParty/HC_StarterPack/UI Placeholders/View - RateWindow.prefab"
+        ]
+      },
+      {
+        "path": "Assets/ThirdParty/HC_StarterPack/UI sprites/Currency/HC_CurrencyCrystal_whiteoutline.psd",
+        "ref_count": 2,
+        "referenced_by": [
+          "Assets/ThirdParty/HC_StarterPack/UI Placeholders/View - IngameCurrency.prefab",
+          "Assets/ThirdParty/HC_StarterPack/UI sprites/Currency/HC_CurrencyCrystal_whiteoutline.asset"
+        ]
+      },
+      {
+        "path": "Assets/ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_Radial_Shine.png",
+        "ref_count": 2,
+        "referenced_by": [
+          "Assets/_Content/Prefab/UI/View - BonusBoxes.prefab",
+          "Assets/_Content/Prefab/UI/View - UICompletedLevel.prefab"
+        ]
+      },
+      {
+        "path": "Assets/ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_VideoAdIcon_hardshadow_0.5K.png",
+        "ref_count": 2,
+        "referenced_by": [
+          "Assets/ThirdParty/HC_StarterPack/UI Placeholders/UIButton - RewardedAd01.prefab",
+          "Assets/ThirdParty/HC_StarterPack/UI Placeholders/UIButton - RewardedAd02.prefab"
+        ]
+      },
+      {
+        "path": "Assets/ThirdParty/HC_StarterPack/UI sprites/SimpleShapes/HC_SoftShadow.png",
+        "ref_count": 2,
+        "referenced_by": [
+          "Assets/_Content/Materils/Particles/Particle_Glow.mat",
+          "Assets/_Content/Prefab/UI/View - BonusBoxes.prefab"
+        ]
+      },
+      {
+        "path": "Assets/GUI PRO Kit - Casual Game/ResourcesData/Fonts/LilitaOne-Regular Outline 210 SDF Atlas.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/GUI PRO Kit - Casual Game/ResourcesData/Fonts/LilitaOne-Regular Outline 210 SDF.asset"
+        ]
+      },
+      {
+        "path": "Assets/GUI PRO Kit - Casual Game/ResourcesData/Fonts/LilitaOne-Regular Outline_Extended ASCII_120 SDF Atlas.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/GUI PRO Kit - Casual Game/ResourcesData/Fonts/LilitaOne-Regular Outline_Extended ASCII_120 SDF.asset"
+        ]
+      },
+      {
+        "path": "Assets/GUI PRO Kit - Casual Game/ResourcesData/Sprite/Demo/Demo_Character/Character_Sample05_m.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/_Content/Prefab/UI/SkinUi/SkinUi.prefab"
+        ]
+      },
+      {
+        "path": "Assets/GUI PRO Kit - Simple Casual/Sprite/Component/Button/Button_Custom/Btn_Rectangle03_White1.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/_Content/Prefab/UI/SkinUi/SkinUi.prefab"
+        ]
+      },
+      {
+        "path": "Assets/GUI PRO Kit - Simple Casual/Sprite/Component/Frame/Frame_Demo_Light/CardFrame02,03_Focus.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/_Content/Prefab/UI/SkinUi/SkinUi.prefab"
+        ]
+      },
+      {
+        "path": "Assets/GUI PRO Kit - Simple Casual/Sprite/Component/Frame/Frame_Demo_Light/ListFrame07.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/_Content/Prefab/UI/View - UIShop.prefab"
+        ]
+      },
+      {
+        "path": "Assets/GUI PRO Kit - Simple Casual/Sprite/Component/Frame/Frame_Demo_Light/TableFrame04_1.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/_Content/Prefab/UI/SkinUi/SkinUi.prefab"
+        ]
+      },
+      {
+        "path": "Assets/GUI PRO Kit - Simple Casual/Sprite/Component/Icon_ItemIcons_(x2)/ItemIcons_256/itemicon_coin_gold_dollar.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/_Content/Prefab/UI/SkinUi/SkinUi.prefab"
+        ]
+      },
+      {
+        "path": "Assets/ThirdParty/HC_StarterPack/Textures/HC_Fence_01.psd",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/ThirdParty/HC_StarterPack/Materials/HC_Fence_01.mat"
+        ]
+      },
+      {
+        "path": "Assets/ThirdParty/HC_StarterPack/Textures/HC_Fence_02.psd",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/ThirdParty/HC_StarterPack/Materials/HC_Fence_02.mat"
+        ]
+      },
+      {
+        "path": "Assets/ThirdParty/HC_StarterPack/Textures/HC_FlatColors.psd",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/ThirdParty/HC_StarterPack/Materials/HC_FlatColors.mat"
+        ]
+      },
+      {
+        "path": "Assets/ThirdParty/HC_StarterPack/Textures/HC_SkyBox_01.psd",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/ThirdParty/HC_StarterPack/Materials/HC_SkyBox_01.mat"
+        ]
+      },
+      {
+        "path": "Assets/ThirdParty/HC_StarterPack/Textures/HC_SkyBox_02.psd",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/ThirdParty/HC_StarterPack/Materials/HC_SkyBox_02.mat"
+        ]
+      },
+      {
+        "path": "Assets/ThirdParty/HC_StarterPack/Textures/HC_SkyBox_03.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/ThirdParty/HC_StarterPack/Materials/HC_SkyBox_03.mat"
+        ]
+      },
+      {
+        "path": "Assets/ThirdParty/HC_StarterPack/Textures/HC_WoodCrate.psd",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/ThirdParty/HC_StarterPack/Materials/HC_WoodCrate.mat"
+        ]
+      },
+      {
+        "path": "Assets/ThirdParty/HC_StarterPack/UI sprites/AzurGamesLogo.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/ThirdParty/HC_StarterPack/UI Placeholders/View - GDPR.prefab"
+        ]
+      },
+      {
+        "path": "Assets/ThirdParty/HC_StarterPack/UI sprites/Buttons/HC_RoundedOutlineInnerShadow_Black.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/_Content/Prefab/UI/View - LevelProgress.prefab"
+        ]
+      },
+      {
+        "path": "Assets/ThirdParty/HC_StarterPack/UI sprites/Currency/HC_CoinIconShiny.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/_Content/Prefab/UI/CoinPrefab.prefab"
+        ]
+      },
+      {
+        "path": "Assets/ThirdParty/HC_StarterPack/UI sprites/Currency/HC_CurrencyCrystal.psd",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/ThirdParty/HC_StarterPack/UI sprites/Currency/HC_CurrencyCrystal.asset"
+        ]
+      },
+      {
+        "path": "Assets/ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_Crown.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/_Content/Prefab/UI/View - UICompletedLevel.prefab"
+        ]
+      },
+      {
+        "path": "Assets/ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_ExclamationMark.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/_Content/Prefab/UI/View - ShopButton.prefab"
+        ]
+      },
+      {
+        "path": "Assets/ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_Explosion_01.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/_Content/Prefab/UI/View - UIFailedLevel.prefab"
+        ]
+      },
+      {
+        "path": "Assets/ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_PauseIcon.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/ThirdParty/HC_StarterPack/UI Placeholders/View - IngameButtons.prefab"
+        ]
+      },
+      {
+        "path": "Assets/ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_RestartIcon.psd",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/ThirdParty/HC_StarterPack/UI Placeholders/View - IngameButtons.prefab"
+        ]
+      },
+      {
+        "path": "Assets/ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_RestartIcon_2.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/ThirdParty/HC_StarterPack/Scene/DefaultScene.unity"
+        ]
+      },
+      {
+        "path": "Assets/ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_SettingsGearIcon.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/ThirdParty/HC_StarterPack/Scene/DefaultScene.unity"
+        ]
+      },
+      {
+        "path": "Assets/ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_SettingsIcon.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/ThirdParty/HC_StarterPack/UI Placeholders/View - IngameButtons.prefab"
+        ]
+      },
+      {
+        "path": "Assets/ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_SettingsIcon_Outline.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/_Content/Prefab/UI/View - SettingsButton.prefab"
+        ]
+      },
+      {
+        "path": "Assets/ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_ShopCartIcon.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/_Content/Prefab/UI/View - ShopButton.prefab"
+        ]
+      },
+      {
+        "path": "Assets/ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_Skull.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/_Content/Prefab/UI/View - UIFailedLevel.prefab"
+        ]
+      },
+      {
+        "path": "Assets/ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_Star.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/ThirdParty/HC_StarterPack/UI Placeholders/View - RateWindow.prefab"
+        ]
+      },
+      {
+        "path": "Assets/ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/Pictoicon_Tap.Png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/_Content/Prefab/UI/View - MovingTutor.prefab"
+        ]
+      },
+      {
+        "path": "Assets/ThirdParty/HC_StarterPack/UI sprites/SimpleShapes/HC_CircleHollow_64.psd",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/ThirdParty/HC_StarterPack/UI Placeholders/SliderRound.prefab"
+        ]
+      },
+      {
+        "path": "Assets/ThirdParty/HC_StarterPack/UI sprites/SimpleShapes/HC_CircleInnerFade.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/_Content/Materils/Particles/Particle_Shockwave.mat"
+        ]
+      },
+      {
+        "path": "Assets/ThirdParty/HC_StarterPack/UI sprites/SimpleShapes/HC_CircleSolid_256.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/ThirdParty/HC_StarterPack/UI Placeholders/SliderRound.prefab"
+        ]
+      },
+      {
+        "path": "Assets/ThirdParty/HC_StarterPack/UI sprites/SimpleShapes/HC_CircleStretched.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/_Content/Materils/Particles/Particle_StretchedCircle.mat"
+        ]
+      },
+      {
+        "path": "Assets/ThirdParty/HC_StarterPack/UI sprites/SimpleShapes/HC_Superellipse.png",
+        "ref_count": 1,
+        "referenced_by": [
+          "Assets/_Content/Prefab/UI/View - UIShop.prefab"
+        ]
+      }
+    ]
+  }
+}

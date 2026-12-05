@@ -1,0 +1,134 @@
+[
+  {
+    "path": "Assets/Doozy/Examples/Textures/Shapes/CircleFull@48px.png",
+    "flag": "FUNC_MASK",
+    "trans": 40.10416666666667,
+    "btrans": 40.10416666666667
+  },
+  {
+    "path": "Assets/Doozy/Examples/Textures/Shapes/SquareFull@48px.png",
+    "flag": "FUNC_MASK",
+    "trans": 23.4375,
+    "btrans": 23.4375
+  },
+  {
+    "path": "Assets/ThirdParty/HC_StarterPack/UI sprites/SimpleShapes/HC_CircleSolid_64.png",
+    "flag": "FUNC_MASK",
+    "trans": 25.1708984375,
+    "btrans": 25.1708984375
+  },
+  {
+    "path": "Assets/ThirdParty/HC_StarterPack/UI sprites/Buttons/HC_Button04_Outline.png",
+    "flag": "FUNC_MASK",
+    "trans": 87.0025634765625,
+    "btrans": 87.00790405273438
+  },
+  {
+    "path": "Assets/ThirdParty/Joystick Pack/Sprites/All Axis Backgrounds/AllAxis_Outline.png",
+    "flag": "FUNC_MASK",
+    "trans": 93.21861267089844,
+    "btrans": 93.21861267089844
+  },
+  {
+    "path": "Assets/ThirdParty/Joystick Pack/Sprites/Handles/Handle_Plain.png",
+    "flag": "FUNC_MASK",
+    "trans": 21.014713035019454,
+    "btrans": 21.014713035019454
+  },
+  {
+    "path": "Assets/_Content/2D/HC_CircleInnerFade_02.png",
+    "flag": "FUNC_MASK",
+    "trans": 0.0095367431640625,
+    "btrans": 0.0095367431640625
+  },
+  {
+    "path": "Assets/ThirdParty/HC_StarterPack/UI sprites/Buttons/HC_Button03_hardshadow.png",
+    "flag": "FUNC_MASK",
+    "trans": 22.356414794921875,
+    "btrans": 22.356414794921875
+  },
+  {
+    "path": "Assets/ThirdParty/HC_StarterPack/UI sprites/Buttons/HC_RoundedShadow_Outline.png",
+    "flag": "FUNC_MASK",
+    "trans": 22.613525390625,
+    "btrans": 22.613525390625
+  },
+  {
+    "path": "Assets/ThirdParty/HC_StarterPack/UI sprites/SimpleShapes/HC_SolidCircle_hardshadow.png",
+    "flag": "FUNC_MASK",
+    "trans": 69.04678344726562,
+    "btrans": 69.04678344726562
+  },
+  {
+    "path": "Assets/ThirdParty/HC_StarterPack/UI sprites/SimpleShapes/HC_VerticalGradient.png",
+    "flag": "FUNC_MASK",
+    "trans": 0.0,
+    "btrans": 0.0
+  },
+  {
+    "path": "Assets/_Content/2D/HC_CircleStretched_upward.png",
+    "flag": "FUNC_MASK",
+    "trans": 69.146728515625,
+    "btrans": 69.146728515625
+  },
+  {
+    "path": "Assets/ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_Radial_Shine.png",
+    "flag": "FUNC_MASK",
+    "trans": 0.0,
+    "btrans": 0.0
+  },
+  {
+    "path": "Assets/ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_VideoAdIcon_hardshadow_0.5K.png",
+    "flag": "FUNC_MASK",
+    "trans": 48.513031005859375,
+    "btrans": 52.909088134765625
+  },
+  {
+    "path": "Assets/ThirdParty/HC_StarterPack/UI sprites/SimpleShapes/HC_SoftShadow.png",
+    "flag": "FUNC_MASK",
+    "trans": 0.0,
+    "btrans": 0.0
+  },
+  {
+    "path": "Assets/GUI PRO Kit - Casual Game/ResourcesData/Fonts/LilitaOne-Regular Outline 210 SDF Atlas.png",
+    "flag": "FUNC_MASK",
+    "trans": 68.27414035797119,
+    "btrans": 68.27414035797119
+  },
+  {
+    "path": "Assets/GUI PRO Kit - Casual Game/ResourcesData/Fonts/LilitaOne-Regular Outline_Extended ASCII_120 SDF Atlas.png",
+    "flag": "FUNC_MASK",
+    "trans": 52.50997543334961,
+    "btrans": 52.50997543334961
+  },
+  {
+    "path": "Assets/ThirdParty/HC_StarterPack/UI sprites/Buttons/HC_RoundedOutlineInnerShadow_Black.png",
+    "flag": "FUNC_MASK",
+    "trans": 4.217529296875,
+    "btrans": 4.217529296875
+  },
+  {
+    "path": "Assets/ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_SettingsIcon_Outline.png",
+    "flag": "FUNC_MASK",
+    "trans": 55.0048828125,
+    "btrans": 63.26904296875
+  },
+  {
+    "path": "Assets/ThirdParty/HC_StarterPack/UI sprites/SimpleShapes/HC_CircleInnerFade.png",
+    "flag": "FUNC_MASK",
+    "trans": 0.0095367431640625,
+    "btrans": 0.0095367431640625
+  },
+  {
+    "path": "Assets/ThirdParty/HC_StarterPack/UI sprites/SimpleShapes/HC_CircleSolid_256.png",
+    "flag": "FUNC_MASK",
+    "trans": 27.996826171875,
+    "btrans": 27.996826171875
+  },
+  {
+    "path": "Assets/ThirdParty/HC_StarterPack/UI sprites/SimpleShapes/HC_CircleStretched.png",
+    "flag": "FUNC_MASK",
+    "trans": 75.5859375,
+    "btrans": 75.5859375
+  }
+]

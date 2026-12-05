@@ -1,0 +1,402 @@
+{
+  "changed": [
+    [
+      "Assets/ThirdParty/HC_StarterPack/UI sprites/Buttons/HC_Button04.png",
+      "BUTTON"
+    ],
+    [
+      "Assets/_Content/2D/Sprites/Icon_Reward_Pass_gold.png",
+      "ICON"
+    ],
+    [
+      "Assets/Doozy/Examples/Textures/Shapes/CircleFull@48px.png",
+      "SHAPE"
+    ],
+    [
+      "Assets/Doozy/Examples/Textures/Shapes/SquareFull@48px.png",
+      "SHAPE"
+    ],
+    [
+      "Assets/ThirdParty/HC_StarterPack/UI sprites/SimpleShapes/HC_CircleSolid_64.png",
+      "SHAPE"
+    ],
+    [
+      "Assets/_Content/Models/Props/Obstacles/TEX_Cliff_Rock.png",
+      "ROCK"
+    ],
+    [
+      "Assets/ThirdParty/HC_StarterPack/UI sprites/Buttons/HC_Button04_Outline.png",
+      "BUTTON"
+    ],
+    [
+      "Assets/ThirdParty/Joystick Pack/Sprites/All Axis Backgrounds/AllAxis_Outline.png",
+      "SHAPE"
+    ],
+    [
+      "Assets/ThirdParty/Joystick Pack/Sprites/Handles/Handle_Plain.png",
+      "SHAPE"
+    ],
+    [
+      "Assets/_Content/2D/HC_CircleInnerFade_02.png",
+      "SHAPE"
+    ],
+    [
+      "Assets/_Content/Prefab/CharacterSkins/WangChuan/TEX_Outfit_Detail.png",
+      "OUTFIT"
+    ],
+    [
+      "Assets/AdSDK/Resources/侧边栏底板.png",
+      "PANEL"
+    ],
+    [
+      "Assets/ThirdParty/HC_StarterPack/UI sprites/Buttons/HC_Button03_hardshadow.png",
+      "BUTTON"
+    ],
+    [
+      "Assets/ThirdParty/HC_StarterPack/UI sprites/Buttons/HC_RoundedShadow_Outline.png",
+      "SHAPE"
+    ],
+    [
+      "Assets/ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_FatCross.png",
+      "SHAPE"
+    ],
+    [
+      "Assets/ThirdParty/HC_StarterPack/UI sprites/SimpleShapes/HC_SolidCircle_hardshadow.png",
+      "SHAPE"
+    ],
+    [
+      "Assets/ThirdParty/HC_StarterPack/UI sprites/SimpleShapes/HC_VerticalGradient.png",
+      "SHAPE"
+    ],
+    [
+      "Assets/_Content/2D/HC_CircleStretched_upward.png",
+      "SHAPE"
+    ],
+    [
+      "Assets/_Content/2D/Sprites/Icon_Key_Gold.png",
+      "ICON"
+    ],
+    [
+      "Assets/_Content/2D/Textures/SkyBox_Mountains.png",
+      "SKY"
+    ],
+    [
+      "Assets/AdSDK/Resources/+.png",
+      "SHAPE"
+    ],
+    [
+      "Assets/ThirdParty/GUI PRO Kit - Simple Casual/Sprite/Component/Frame/Frame_Custom/BasicFrame_Oval_63_White.png",
+      "PANEL"
+    ],
+    [
+      "Assets/ThirdParty/GUI PRO Kit - Simple Casual/Sprite/Component/Frame/Frame_Demo_Dark/BasicFrame_Rectangle02_s_Gray.png",
+      "PANEL"
+    ],
+    [
+      "Assets/ThirdParty/HC_StarterPack/UI sprites/Backgrounds/HC_TitleBackgrounds01.png",
+      "SKY"
+    ],
+    [
+      "Assets/ThirdParty/HC_StarterPack/UI sprites/Buttons/HC_Button05.png",
+      "BUTTON"
+    ],
+    [
+      "Assets/ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_Radial_Shine.png",
+      "SHAPE"
+    ],
+    [
+      "Assets/ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_VideoAdIcon_hardshadow_0.5K.png",
+      "ICON"
+    ],
+    [
+      "Assets/ThirdParty/HC_StarterPack/UI sprites/SimpleShapes/HC_SoftShadow.png",
+      "SHAPE"
+    ],
+    [
+      "Assets/_Content/2D/Icons/Hat_CAT.png",
+      "ICON"
+    ],
+    [
+      "Assets/_Content/2D/Icons/Hat_DEFAULT.png",
+      "ICON"
+    ],
+    [
+      "Assets/_Content/2D/Icons/Hat_DINO.png",
+      "ICON"
+    ],
+    [
+      "Assets/_Content/2D/Icons/Hat_PANDA.png",
+      "ICON"
+    ],
+    [
+      "Assets/_Content/2D/Icons/Hat_ROOSTER.png",
+      "ICON"
+    ],
+    [
+      "Assets/_Content/2D/Sprites/Icon_ImageIcon_Gift_Purple.png",
+      "ICON"
+    ],
+    [
+      "Assets/AdSDK/Resources/close (2).png",
+      "SHAPE"
+    ],
+    [
+      "Assets/AdSDK/Resources/ui_btn_gold.png",
+      "BUTTON"
+    ],
+    [
+      "Assets/AdSDK/Resources/ui_btn_jade.png",
+      "BUTTON"
+    ],
+    [
+      "Assets/AdSDK/Resources/ui_coin.png",
+      "ICON"
+    ],
+    [
+      "Assets/AdSDK/Resources/ui_reward_panel.png",
+      "PANEL"
+    ],
+    [
+      "Assets/AdSDK/Resources/ui_upgrades_frame.png",
+      "PANEL"
+    ],
+    [
+      "Assets/AdSDK/Resources/vd (2).png",
+      "SHAPE"
+    ],
+    [
+      "Assets/AdSDK/Resources/×.png",
+      "SHAPE"
+    ],
+    [
+      "Assets/AdSDK/Resources/修改侧边栏按钮图标 (1).png",
+      "BUTTON"
+    ],
+    [
+      "Assets/AdSDK/Resources/修改侧边栏按钮图标6.png",
+      "BUTTON"
+    ],
+    [
+      "Assets/AdSDK/Resources/按钮.png",
+      "BUTTON"
+    ],
+    [
+      "Assets/AdSDK/Resources/领取按钮.png",
+      "BUTTON"
+    ],
+    [
+      "Assets/Doozy/Examples/Icons/Awesome/camera.png",
+      "SHAPE"
+    ],
+    [
+      "Assets/GUI PRO Kit - Casual Game/ResourcesData/Fonts/LilitaOne-Regular Outline 210 SDF Atlas.png",
+      "SHAPE"
+    ],
+    [
+      "Assets/GUI PRO Kit - Casual Game/ResourcesData/Fonts/LilitaOne-Regular Outline_Extended ASCII_120 SDF Atlas.png",
+      "SHAPE"
+    ],
+    [
+      "Assets/GUI PRO Kit - Casual Game/ResourcesData/Sprite/Demo/Demo_Character/Character_Sample05_m.png",
+      "HERO"
+    ],
+    [
+      "Assets/GUI PRO Kit - Simple Casual/Sprite/Component/Button/Button_Custom/Btn_Rectangle03_White1.png",
+      "BUTTON"
+    ],
+    [
+      "Assets/GUI PRO Kit - Simple Casual/Sprite/Component/Frame/Frame_Demo_Light/CardFrame02,03_Focus.png",
+      "PANEL"
+    ],
+    [
+      "Assets/GUI PRO Kit - Simple Casual/Sprite/Component/Frame/Frame_Demo_Light/ListFrame07.png",
+      "PANEL"
+    ],
+    [
+      "Assets/GUI PRO Kit - Simple Casual/Sprite/Component/Frame/Frame_Demo_Light/TableFrame04_1.png",
+      "PANEL"
+    ],
+    [
+      "Assets/GUI PRO Kit - Simple Casual/Sprite/Component/Icon_ItemIcons_(x2)/ItemIcons_256/itemicon_coin_gold_dollar.png",
+      "ICON"
+    ],
+    [
+      "Assets/ThirdParty/HC_StarterPack/Textures/HC_SkyBox_03.png",
+      "SKY"
+    ],
+    [
+      "Assets/ThirdParty/HC_StarterPack/UI sprites/AzurGamesLogo.png",
+      "SHAPE"
+    ],
+    [
+      "Assets/ThirdParty/HC_StarterPack/UI sprites/Buttons/HC_RoundedOutlineInnerShadow_Black.png",
+      "SHAPE"
+    ],
+    [
+      "Assets/ThirdParty/HC_StarterPack/UI sprites/Currency/HC_CoinIconShiny.png",
+      "ICON"
+    ],
+    [
+      "Assets/ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_Crown.png",
+      "ICON"
+    ],
+    [
+      "Assets/ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_ExclamationMark.png",
+      "SHAPE"
+    ],
+    [
+      "Assets/ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_Explosion_01.png",
+      "SHAPE"
+    ],
+    [
+      "Assets/ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_PauseIcon.png",
+      "ICON"
+    ],
+    [
+      "Assets/ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_RestartIcon_2.png",
+      "ICON"
+    ],
+    [
+      "Assets/ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_SettingsGearIcon.png",
+      "ICON"
+    ],
+    [
+      "Assets/ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_SettingsIcon.png",
+      "ICON"
+    ],
+    [
+      "Assets/ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_SettingsIcon_Outline.png",
+      "ICON"
+    ],
+    [
+      "Assets/ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_ShopCartIcon.png",
+      "ICON"
+    ],
+    [
+      "Assets/ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_Skull.png",
+      "SHAPE"
+    ],
+    [
+      "Assets/ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_Star.png",
+      "ICON"
+    ],
+    [
+      "Assets/ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/Pictoicon_Tap.Png",
+      "ICON"
+    ],
+    [
+      "Assets/ThirdParty/HC_StarterPack/UI sprites/SimpleShapes/HC_CircleInnerFade.png",
+      "SHAPE"
+    ],
+    [
+      "Assets/ThirdParty/HC_StarterPack/UI sprites/SimpleShapes/HC_CircleSolid_256.png",
+      "SHAPE"
+    ],
+    [
+      "Assets/ThirdParty/HC_StarterPack/UI sprites/SimpleShapes/HC_CircleStretched.png",
+      "SHAPE"
+    ],
+    [
+      "Assets/ThirdParty/HC_StarterPack/UI sprites/SimpleShapes/HC_Superellipse.png",
+      "SHAPE"
+    ],
+    [
+      "Assets/_Content/2D/Icons/Hat_MOUSE.png",
+      "ICON"
+    ],
+    [
+      "Assets/_Content/2D/LoadingIcon.png",
+      "ICON"
+    ],
+    [
+      "Assets/_Content/2D/Sprites/Icon_ImageIcon_Glod01_s.png",
+      "ICON"
+    ],
+    [
+      "Assets/_Content/2D/Sprites/Icon_ImageIcon_Glod02.png",
+      "ICON"
+    ],
+    [
+      "Assets/_Content/2D/Sprites/Icon_ShopIcon_Gold2.png",
+      "ICON"
+    ],
+    [
+      "Assets/_Content/2D/Sprites/Icon_ShopIcon_Gold4.png",
+      "ICON"
+    ],
+    [
+      "Assets/_Content/2D/Textures/SkyBox_City.png",
+      "SKY"
+    ],
+    [
+      "Assets/_Content/2D/Textures/SkyBox_Egypt.png",
+      "SKY"
+    ],
+    [
+      "Assets/_Content/2D/Textures/SkyBox_Tropical.png",
+      "SKY"
+    ],
+    [
+      "Assets/_Content/2D/Textures/TEX_Rope.png",
+      "ROPE"
+    ],
+    [
+      "Assets/_Content/Models/Props/Items/KeyTEX.png",
+      "KEY"
+    ]
+  ],
+  "skipped": [
+    [
+      "Assets/Resources/UI/wq_logo.png",
+      "保持不动"
+    ],
+    [
+      "Assets/ThirdParty/HC_StarterPack/UI sprites/Currency/HC_CurrencyCrystal_whiteoutline.psd",
+      "失败: 'PSD'"
+    ],
+    [
+      "Assets/AdSDK/Resources/ima1.png",
+      "保持不动"
+    ],
+    [
+      "Assets/AdSDK/Resources/ima2.png",
+      "保持不动"
+    ],
+    [
+      "Assets/ThirdParty/HC_StarterPack/Textures/HC_Fence_01.psd",
+      "失败: 'PSD'"
+    ],
+    [
+      "Assets/ThirdParty/HC_StarterPack/Textures/HC_Fence_02.psd",
+      "失败: 'PSD'"
+    ],
+    [
+      "Assets/ThirdParty/HC_StarterPack/Textures/HC_FlatColors.psd",
+      "失败: 'PSD'"
+    ],
+    [
+      "Assets/ThirdParty/HC_StarterPack/Textures/HC_SkyBox_01.psd",
+      "失败: 'PSD'"
+    ],
+    [
+      "Assets/ThirdParty/HC_StarterPack/Textures/HC_SkyBox_02.psd",
+      "失败: 'PSD'"
+    ],
+    [
+      "Assets/ThirdParty/HC_StarterPack/Textures/HC_WoodCrate.psd",
+      "失败: 'PSD'"
+    ],
+    [
+      "Assets/ThirdParty/HC_StarterPack/UI sprites/Currency/HC_CurrencyCrystal.psd",
+      "失败: 'PSD'"
+    ],
+    [
+      "Assets/ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_RestartIcon.psd",
+      "失败: 'PSD'"
+    ],
+    [
+      "Assets/ThirdParty/HC_StarterPack/UI sprites/SimpleShapes/HC_CircleHollow_64.psd",
+      "失败: 'PSD'"
+    ]
+  ]
+}

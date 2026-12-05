@@ -1,0 +1,101 @@
+游戏相关消费者文件数: 283
+精确引用的图片数: 99
+[ 7] Assets/ThirdParty/HC_StarterPack/UI sprites/Buttons/HC_Button04.png
+[ 6] Assets/_Content/2D/Sprites/Icon_Reward_Pass_gold.png
+[ 5] Assets/Doozy/Examples/Textures/Shapes/CircleFull@48px.png
+[ 5] Assets/Doozy/Examples/Textures/Shapes/SquareFull@48px.png
+[ 5] Assets/ThirdParty/HC_StarterPack/UI sprites/SimpleShapes/HC_CircleSolid_64.png
+[ 5] Assets/_Content/Models/Props/Obstacles/TEX_Cliff_Rock.png
+[ 4] Assets/ThirdParty/HC_StarterPack/UI sprites/Buttons/HC_Button04_Outline.png
+[ 4] Assets/ThirdParty/Joystick Pack/Sprites/All Axis Backgrounds/AllAxis_Outline.png
+[ 4] Assets/ThirdParty/Joystick Pack/Sprites/Handles/Handle_Plain.png
+[ 4] Assets/_Content/2D/HC_CircleInnerFade_02.png
+[ 4] Assets/_Content/Prefab/CharacterSkins/WangChuan/TEX_Outfit_Detail.png
+[ 3] Assets/AdSDK/Resources/侧边栏底板.png
+[ 3] Assets/ThirdParty/HC_StarterPack/UI sprites/Buttons/HC_Button03_hardshadow.png
+[ 3] Assets/ThirdParty/HC_StarterPack/UI sprites/Buttons/HC_RoundedShadow_Outline.png
+[ 3] Assets/ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_FatCross.png
+[ 3] Assets/ThirdParty/HC_StarterPack/UI sprites/SimpleShapes/HC_SolidCircle_hardshadow.png
+[ 3] Assets/ThirdParty/HC_StarterPack/UI sprites/SimpleShapes/HC_VerticalGradient.png
+[ 3] Assets/_Content/2D/HC_CircleStretched_upward.png
+[ 3] Assets/_Content/2D/Sprites/Icon_Key_Gold.png
+[ 3] Assets/_Content/2D/Textures/SkyBox_Mountains.png
+[ 2] Assets/AdSDK/Resources/+.png
+[ 2] Assets/Resources/UI/wq_logo.png
+[ 2] Assets/ThirdParty/GUI PRO Kit - Simple Casual/Sprite/Component/Frame/Frame_Custom/BasicFrame_Oval_63_White.png
+[ 2] Assets/ThirdParty/GUI PRO Kit - Simple Casual/Sprite/Component/Frame/Frame_Demo_Dark/BasicFrame_Rectangle02_s_Gray.png
+[ 2] Assets/ThirdParty/HC_StarterPack/UI sprites/Backgrounds/HC_TitleBackgrounds01.png
+[ 2] Assets/ThirdParty/HC_StarterPack/UI sprites/Buttons/HC_Button05.png
+[ 2] Assets/ThirdParty/HC_StarterPack/UI sprites/Currency/HC_CurrencyCrystal_whiteoutline.psd
+[ 2] Assets/ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_Radial_Shine.png
+[ 2] Assets/ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_VideoAdIcon_hardshadow_0.5K.png
+[ 2] Assets/ThirdParty/HC_StarterPack/UI sprites/SimpleShapes/HC_SoftShadow.png
+[ 2] Assets/_Content/2D/Icons/Hat_CAT.png
+[ 2] Assets/_Content/2D/Icons/Hat_DEFAULT.png
+[ 2] Assets/_Content/2D/Icons/Hat_DINO.png
+[ 2] Assets/_Content/2D/Icons/Hat_PANDA.png
+[ 2] Assets/_Content/2D/Icons/Hat_ROOSTER.png
+[ 2] Assets/_Content/2D/Sprites/Icon_ImageIcon_Gift_Purple.png
+[ 1] Assets/AdSDK/Resources/close (2).png
+[ 1] Assets/AdSDK/Resources/ima1.png
+[ 1] Assets/AdSDK/Resources/ima2.png
+[ 1] Assets/AdSDK/Resources/ui_btn_gold.png
+[ 1] Assets/AdSDK/Resources/ui_btn_jade.png
+[ 1] Assets/AdSDK/Resources/ui_coin.png
+[ 1] Assets/AdSDK/Resources/ui_reward_panel.png
+[ 1] Assets/AdSDK/Resources/ui_upgrades_frame.png
+[ 1] Assets/AdSDK/Resources/vd (2).png
+[ 1] Assets/AdSDK/Resources/×.png
+[ 1] Assets/AdSDK/Resources/修改侧边栏按钮图标 (1).png
+[ 1] Assets/AdSDK/Resources/修改侧边栏按钮图标6.png
+[ 1] Assets/AdSDK/Resources/按钮.png
+[ 1] Assets/AdSDK/Resources/领取按钮.png
+[ 1] Assets/Doozy/Examples/Icons/Awesome/camera.png
+[ 1] Assets/GUI PRO Kit - Casual Game/ResourcesData/Fonts/LilitaOne-Regular Outline 210 SDF Atlas.png
+[ 1] Assets/GUI PRO Kit - Casual Game/ResourcesData/Fonts/LilitaOne-Regular Outline_Extended ASCII_120 SDF Atlas.png
+[ 1] Assets/GUI PRO Kit - Casual Game/ResourcesData/Sprite/Demo/Demo_Character/Character_Sample05_m.png
+[ 1] Assets/GUI PRO Kit - Simple Casual/Sprite/Component/Button/Button_Custom/Btn_Rectangle03_White1.png
+[ 1] Assets/GUI PRO Kit - Simple Casual/Sprite/Component/Frame/Frame_Demo_Light/CardFrame02,03_Focus.png
+[ 1] Assets/GUI PRO Kit - Simple Casual/Sprite/Component/Frame/Frame_Demo_Light/ListFrame07.png
+[ 1] Assets/GUI PRO Kit - Simple Casual/Sprite/Component/Frame/Frame_Demo_Light/TableFrame04_1.png
+[ 1] Assets/GUI PRO Kit - Simple Casual/Sprite/Component/Icon_ItemIcons_(x2)/ItemIcons_256/itemicon_coin_gold_dollar.png
+[ 1] Assets/ThirdParty/HC_StarterPack/Textures/HC_Fence_01.psd
+[ 1] Assets/ThirdParty/HC_StarterPack/Textures/HC_Fence_02.psd
+[ 1] Assets/ThirdParty/HC_StarterPack/Textures/HC_FlatColors.psd
+[ 1] Assets/ThirdParty/HC_StarterPack/Textures/HC_SkyBox_01.psd
+[ 1] Assets/ThirdParty/HC_StarterPack/Textures/HC_SkyBox_02.psd
+[ 1] Assets/ThirdParty/HC_StarterPack/Textures/HC_SkyBox_03.png
+[ 1] Assets/ThirdParty/HC_StarterPack/Textures/HC_WoodCrate.psd
+[ 1] Assets/ThirdParty/HC_StarterPack/UI sprites/AzurGamesLogo.png
+[ 1] Assets/ThirdParty/HC_StarterPack/UI sprites/Buttons/HC_RoundedOutlineInnerShadow_Black.png
+[ 1] Assets/ThirdParty/HC_StarterPack/UI sprites/Currency/HC_CoinIconShiny.png
+[ 1] Assets/ThirdParty/HC_StarterPack/UI sprites/Currency/HC_CurrencyCrystal.psd
+[ 1] Assets/ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_Crown.png
+[ 1] Assets/ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_ExclamationMark.png
+[ 1] Assets/ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_Explosion_01.png
+[ 1] Assets/ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_PauseIcon.png
+[ 1] Assets/ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_RestartIcon.psd
+[ 1] Assets/ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_RestartIcon_2.png
+[ 1] Assets/ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_SettingsGearIcon.png
+[ 1] Assets/ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_SettingsIcon.png
+[ 1] Assets/ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_SettingsIcon_Outline.png
+[ 1] Assets/ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_ShopCartIcon.png
+[ 1] Assets/ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_Skull.png
+[ 1] Assets/ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_Star.png
+[ 1] Assets/ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/Pictoicon_Tap.Png
+[ 1] Assets/ThirdParty/HC_StarterPack/UI sprites/SimpleShapes/HC_CircleHollow_64.psd
+[ 1] Assets/ThirdParty/HC_StarterPack/UI sprites/SimpleShapes/HC_CircleInnerFade.png
+[ 1] Assets/ThirdParty/HC_StarterPack/UI sprites/SimpleShapes/HC_CircleSolid_256.png
+[ 1] Assets/ThirdParty/HC_StarterPack/UI sprites/SimpleShapes/HC_CircleStretched.png
+[ 1] Assets/ThirdParty/HC_StarterPack/UI sprites/SimpleShapes/HC_Superellipse.png
+[ 1] Assets/_Content/2D/Icons/Hat_MOUSE.png
+[ 1] Assets/_Content/2D/LoadingIcon.png
+[ 1] Assets/_Content/2D/Sprites/Icon_ImageIcon_Glod01_s.png
+[ 1] Assets/_Content/2D/Sprites/Icon_ImageIcon_Glod02.png
+[ 1] Assets/_Content/2D/Sprites/Icon_ShopIcon_Gold2.png
+[ 1] Assets/_Content/2D/Sprites/Icon_ShopIcon_Gold4.png
+[ 1] Assets/_Content/2D/Textures/SkyBox_City.png
+[ 1] Assets/_Content/2D/Textures/SkyBox_Egypt.png
+[ 1] Assets/_Content/2D/Textures/SkyBox_Tropical.png
+[ 1] Assets/_Content/2D/Textures/TEX_Rope.png
+[ 1] Assets/_Content/Models/Props/Items/KeyTEX.png

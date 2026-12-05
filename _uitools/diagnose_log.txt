@@ -1,0 +1,111 @@
+IDX  MODE    ALPHA       TRANSP    PATH
+0    RGBA      0-255  22.4%-> 22.4%  Assets/ThirdParty/HC_StarterPack/UI sprites/Buttons/HC_Button04.png
+1    RGBA      0-255   9.1%->  9.1%  Assets/_Content/2D/Sprites/Icon_Reward_Pass_gold.png
+2    RGBA      0-255  40.1%-> 40.1% FUNC_MASK Assets/Doozy/Examples/Textures/Shapes/CircleFull@48px.png
+3    RGBA      0-255  23.4%-> 23.4% FUNC_MASK Assets/Doozy/Examples/Textures/Shapes/SquareFull@48px.png
+4    RGBA      0-255  25.2%-> 25.2% FUNC_MASK Assets/ThirdParty/HC_StarterPack/UI sprites/SimpleShapes/HC_CircleSolid_64.png
+5    RGBA    255-255   0.0%->  0.0%  Assets/_Content/Models/Props/Obstacles/TEX_Cliff_Rock.png
+6    RGBA      0-255  87.0%-> 87.0% FUNC_MASK Assets/ThirdParty/HC_StarterPack/UI sprites/Buttons/HC_Button04_Outline.png
+7    RGBA      0-255  93.2%-> 93.2% FUNC_MASK Assets/ThirdParty/Joystick Pack/Sprites/All Axis Backgrounds/AllAxis_Outline.png
+8    RGBA      0-255  21.0%-> 21.0% FUNC_MASK Assets/ThirdParty/Joystick Pack/Sprites/Handles/Handle_Plain.png
+9    RGBA      0-150   0.0%->  0.0% FUNC_MASK Assets/_Content/2D/HC_CircleInnerFade_02.png
+10   RGBA    255-255   0.0%->  0.0%  Assets/_Content/Prefab/CharacterSkins/WangChuan/TEX_Outfit_Detail.png
+11   RGBA      0-255   3.4%->  3.4%  Assets/AdSDK/Resources/侧边栏底板.png
+12   RGBA      0-255  22.4%-> 22.4% FUNC_MASK Assets/ThirdParty/HC_StarterPack/UI sprites/Buttons/HC_Button03_hardshadow.png
+13   RGBA      0-255  22.6%-> 22.6% FUNC_MASK Assets/ThirdParty/HC_StarterPack/UI sprites/Buttons/HC_RoundedShadow_Outline.png
+14   RGBA      0-255  83.0%-> 83.0%  Assets/ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_FatCross.png
+15   RGBA      0-255  69.0%-> 69.0% FUNC_MASK Assets/ThirdParty/HC_StarterPack/UI sprites/SimpleShapes/HC_SolidCircle_hardshadow.png
+16   RGBA     20-230   0.0%->  0.0% FUNC_MASK Assets/ThirdParty/HC_StarterPack/UI sprites/SimpleShapes/HC_VerticalGradient.png
+17   RGBA      0-150  69.1%-> 69.1% FUNC_MASK Assets/_Content/2D/HC_CircleStretched_upward.png
+18   RGBA      0-255  87.0%-> 78.3%  Assets/_Content/2D/Sprites/Icon_Key_Gold.png
+19   RGBA    255-255   0.0%->  0.0%  Assets/_Content/2D/Textures/SkyBox_Mountains.png
+20   RGBA      0-255   1.7%->  1.7%  Assets/AdSDK/Resources/+.png
+21   RGBA      0-255  40.3%-> 40.3%  Assets/ThirdParty/GUI PRO Kit - Simple Casual/Sprite/Component/Frame/Frame_Custom/BasicFrame_Oval_63_White.png
+22   RGBA      0-255   2.5%->  2.5%  Assets/ThirdParty/GUI PRO Kit - Simple Casual/Sprite/Component/Frame/Frame_Demo_Dark/BasicFrame_Rectangle02_s_Gray.png
+23   RGBA    255-255   0.0%->  0.0%  Assets/ThirdParty/HC_StarterPack/UI sprites/Backgrounds/HC_TitleBackgrounds01.png
+24   RGBA      0-255  12.9%-> 12.9%  Assets/ThirdParty/HC_StarterPack/UI sprites/Buttons/HC_Button05.png
+25   RGBA      4- 92   0.0%->  0.0% FUNC_MASK Assets/ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_Radial_Shine.png
+26   RGBA      0-255  52.9%-> 48.5% FUNC_MASK Assets/ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_VideoAdIcon_hardshadow_0.5K.png
+27   RGBA      4- 56   0.0%->  0.0% FUNC_MASK Assets/ThirdParty/HC_StarterPack/UI sprites/SimpleShapes/HC_SoftShadow.png
+28   RGBA      0-255  79.2%-> 70.3%  Assets/_Content/2D/Icons/Hat_CAT.png
+29   RGBA      0-255  82.1%-> 73.1%  Assets/_Content/2D/Icons/Hat_DEFAULT.png
+30   RGBA      0-255  78.1%-> 69.1%  Assets/_Content/2D/Icons/Hat_DINO.png
+31   RGBA      0-255  76.6%-> 67.6%  Assets/_Content/2D/Icons/Hat_PANDA.png
+32   RGBA      0-255  78.7%-> 69.8%  Assets/_Content/2D/Icons/Hat_ROOSTER.png
+33   RGBA      0-255  60.7%-> 55.0%  Assets/_Content/2D/Sprites/Icon_ImageIcon_Gift_Purple.png
+34   RGBA      0-255   0.9%->  0.9%  Assets/AdSDK/Resources/close (2).png
+35   RGBA      0-255  11.1%-> 11.1%  Assets/AdSDK/Resources/ui_btn_gold.png
+36   RGBA      0-255  11.1%-> 11.1%  Assets/AdSDK/Resources/ui_btn_jade.png
+37   RGBA      0-255  70.0%-> 60.7%  Assets/AdSDK/Resources/ui_coin.png
+38   RGBA      0-255   0.5%->  0.5%  Assets/AdSDK/Resources/ui_reward_panel.png
+39   RGBA      0-255   5.6%->  5.6%  Assets/AdSDK/Resources/ui_upgrades_frame.png
+40   RGBA      0-255   9.4%->  9.4%  Assets/AdSDK/Resources/vd (2).png
+41   RGBA      0-255  40.8%-> 40.8%  Assets/AdSDK/Resources/×.png
+42   RGBA     71-255  13.9%->  0.0%  Assets/AdSDK/Resources/修改侧边栏按钮图标 (1).png
+43   RGBA     88-255  27.5%->  0.0%  Assets/AdSDK/Resources/修改侧边栏按钮图标6.png
+44   RGBA      0-255  12.0%-> 12.0%  Assets/AdSDK/Resources/按钮.png
+45   RGBA      0-255  10.9%-> 10.9%  Assets/AdSDK/Resources/领取按钮.png
+46   RGBA      0-255  65.7%-> 65.7%  Assets/Doozy/Examples/Icons/Awesome/camera.png
+47   RGBA      0-255  68.3%-> 68.3% FUNC_MASK Assets/GUI PRO Kit - Casual Game/ResourcesData/Fonts/LilitaOne-Regular Outline 210 SDF Atlas.png
+48   RGBA      0-255  52.5%-> 52.5% FUNC_MASK Assets/GUI PRO Kit - Casual Game/ResourcesData/Fonts/LilitaOne-Regular Outline_Extended ASCII_120 SDF Atlas.png
+49   RGBA      0-255  59.6%-> 59.3%  Assets/GUI PRO Kit - Casual Game/ResourcesData/Sprite/Demo/Demo_Character/Character_Sample05_m.png
+50   RGBA      0-255  39.8%-> 39.8%  Assets/GUI PRO Kit - Simple Casual/Sprite/Component/Button/Button_Custom/Btn_Rectangle03_White1.png
+51   RGBA      0-255  13.8%-> 13.8%  Assets/GUI PRO Kit - Simple Casual/Sprite/Component/Frame/Frame_Demo_Light/CardFrame02,03_Focus.png
+52   RGBA      0-255  15.7%-> 15.7%  Assets/GUI PRO Kit - Simple Casual/Sprite/Component/Frame/Frame_Demo_Light/ListFrame07.png
+53   RGBA      0-120   2.2%->  2.2%  Assets/GUI PRO Kit - Simple Casual/Sprite/Component/Frame/Frame_Demo_Light/TableFrame04_1.png
+54   RGBA      0-255  49.2%-> 49.2%  Assets/GUI PRO Kit - Simple Casual/Sprite/Component/Icon_ItemIcons_(x2)/ItemIcons_256/itemicon_coin_gold_dollar.png
+55   RGBA    255-255   0.0%->  0.0%  Assets/ThirdParty/HC_StarterPack/Textures/HC_SkyBox_03.png
+56   RGBA      0-255  87.5%-> 87.5%  Assets/ThirdParty/HC_StarterPack/UI sprites/AzurGamesLogo.png
+57   RGBA      0-255   4.2%->  4.2% FUNC_MASK Assets/ThirdParty/HC_StarterPack/UI sprites/Buttons/HC_RoundedOutlineInnerShadow_Black.png
+58   RGBA      0-255   9.1%->  9.1%  Assets/ThirdParty/HC_StarterPack/UI sprites/Currency/HC_CoinIconShiny.png
+59   RGBA      0-255  69.0%-> 62.0%  Assets/ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_Crown.png
+60   RGBA      0-255  92.7%-> 92.7%  Assets/ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_ExclamationMark.png
+61   RGBA      0-255  84.9%-> 84.9%  Assets/ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_Explosion_01.png
+62   RGBA      0-255  56.1%-> 52.7%  Assets/ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_PauseIcon.png
+63   RGBA      0-255  59.7%-> 57.4%  Assets/ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_RestartIcon_2.png
+64   RGBA      0-255  50.6%-> 47.5%  Assets/ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_SettingsGearIcon.png
+65   RGBA      0-255  41.9%-> 41.9%  Assets/ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_SettingsIcon.png
+66   RGBA      0-255  63.3%-> 55.0% FUNC_MASK Assets/ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_SettingsIcon_Outline.png
+67   RGBA      0-255  75.5%-> 65.7%  Assets/ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_ShopCartIcon.png
+68   RGBA      0-255  58.6%-> 58.6%  Assets/ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_Skull.png
+69   RGBA      0-255  47.8%-> 43.4%  Assets/ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_Star.png
+70   RGBA      0-255  72.7%-> 64.4%  Assets/ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/Pictoicon_Tap.Png
+71   RGBA      0-150   0.0%->  0.0% FUNC_MASK Assets/ThirdParty/HC_StarterPack/UI sprites/SimpleShapes/HC_CircleInnerFade.png
+72   RGBA      0-255  28.0%-> 28.0% FUNC_MASK Assets/ThirdParty/HC_StarterPack/UI sprites/SimpleShapes/HC_CircleSolid_256.png
+73   RGBA      0-150  75.6%-> 75.6% FUNC_MASK Assets/ThirdParty/HC_StarterPack/UI sprites/SimpleShapes/HC_CircleStretched.png
+74   RGBA      0-255  14.5%-> 14.5%  Assets/ThirdParty/HC_StarterPack/UI sprites/SimpleShapes/HC_Superellipse.png
+75   RGBA      0-255  76.1%-> 67.2%  Assets/_Content/2D/Icons/Hat_MOUSE.png
+76   RGBA      0-255  83.0%-> 76.8%  Assets/_Content/2D/LoadingIcon.png
+77   RGBA      0-255  11.0%-> 11.0%  Assets/_Content/2D/Sprites/Icon_ImageIcon_Glod01_s.png
+78   RGBA      0-255  79.7%-> 73.6%  Assets/_Content/2D/Sprites/Icon_ImageIcon_Glod02.png
+79   RGBA      0-255  60.6%-> 53.2%  Assets/_Content/2D/Sprites/Icon_ShopIcon_Gold2.png
+80   RGBA      0-255  82.1%-> 71.2%  Assets/_Content/2D/Sprites/Icon_ShopIcon_Gold4.png
+81   RGBA    255-255   0.0%->  0.0%  Assets/_Content/2D/Textures/SkyBox_City.png
+82   RGBA    255-255   0.0%->  0.0%  Assets/_Content/2D/Textures/SkyBox_Egypt.png
+83   RGBA    255-255   0.0%->  0.0%  Assets/_Content/2D/Textures/SkyBox_Tropical.png
+84   RGBA      0-255   0.0%-> 50.0%  Assets/_Content/2D/Textures/TEX_Rope.png
+85   RGBA     66-255   0.0%->  0.0%  Assets/_Content/Models/Props/Items/KeyTEX.png
+
+===== 疑似问题汇总 (22) =====
+[FUNC_MASK] 透明40.1%->40.1% Assets/Doozy/Examples/Textures/Shapes/CircleFull@48px.png
+[FUNC_MASK] 透明23.4%->23.4% Assets/Doozy/Examples/Textures/Shapes/SquareFull@48px.png
+[FUNC_MASK] 透明25.2%->25.2% Assets/ThirdParty/HC_StarterPack/UI sprites/SimpleShapes/HC_CircleSolid_64.png
+[FUNC_MASK] 透明87.0%->87.0% Assets/ThirdParty/HC_StarterPack/UI sprites/Buttons/HC_Button04_Outline.png
+[FUNC_MASK] 透明93.2%->93.2% Assets/ThirdParty/Joystick Pack/Sprites/All Axis Backgrounds/AllAxis_Outline.png
+[FUNC_MASK] 透明21.0%->21.0% Assets/ThirdParty/Joystick Pack/Sprites/Handles/Handle_Plain.png
+[FUNC_MASK] 透明0.0%->0.0% Assets/_Content/2D/HC_CircleInnerFade_02.png
+[FUNC_MASK] 透明22.4%->22.4% Assets/ThirdParty/HC_StarterPack/UI sprites/Buttons/HC_Button03_hardshadow.png
+[FUNC_MASK] 透明22.6%->22.6% Assets/ThirdParty/HC_StarterPack/UI sprites/Buttons/HC_RoundedShadow_Outline.png
+[FUNC_MASK] 透明69.0%->69.0% Assets/ThirdParty/HC_StarterPack/UI sprites/SimpleShapes/HC_SolidCircle_hardshadow.png
+[FUNC_MASK] 透明0.0%->0.0% Assets/ThirdParty/HC_StarterPack/UI sprites/SimpleShapes/HC_VerticalGradient.png
+[FUNC_MASK] 透明69.1%->69.1% Assets/_Content/2D/HC_CircleStretched_upward.png
+[FUNC_MASK] 透明0.0%->0.0% Assets/ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_Radial_Shine.png
+[FUNC_MASK] 透明52.9%->48.5% Assets/ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_VideoAdIcon_hardshadow_0.5K.png
+[FUNC_MASK] 透明0.0%->0.0% Assets/ThirdParty/HC_StarterPack/UI sprites/SimpleShapes/HC_SoftShadow.png
+[FUNC_MASK] 透明68.3%->68.3% Assets/GUI PRO Kit - Casual Game/ResourcesData/Fonts/LilitaOne-Regular Outline 210 SDF Atlas.png
+[FUNC_MASK] 透明52.5%->52.5% Assets/GUI PRO Kit - Casual Game/ResourcesData/Fonts/LilitaOne-Regular Outline_Extended ASCII_120 SDF Atlas.png
+[FUNC_MASK] 透明4.2%->4.2% Assets/ThirdParty/HC_StarterPack/UI sprites/Buttons/HC_RoundedOutlineInnerShadow_Black.png
+[FUNC_MASK] 透明63.3%->55.0% Assets/ThirdParty/HC_StarterPack/UI sprites/Icons&Objects/HC_SettingsIcon_Outline.png
+[FUNC_MASK] 透明0.0%->0.0% Assets/ThirdParty/HC_StarterPack/UI sprites/SimpleShapes/HC_CircleInnerFade.png
+[FUNC_MASK] 透明28.0%->28.0% Assets/ThirdParty/HC_StarterPack/UI sprites/SimpleShapes/HC_CircleSolid_256.png
+[FUNC_MASK] 透明75.6%->75.6% Assets/ThirdParty/HC_StarterPack/UI sprites/SimpleShapes/HC_CircleStretched.png
