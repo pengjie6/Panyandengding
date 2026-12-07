@@ -474,6 +474,12 @@ PrefabInstance:
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
       value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
+    - target: {fileID: 2355152399712804049, guid: 45c5541ea8cbd194f8138524693fa094,
+        type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 158f57fc9ed20b54a9cf0377ef56ef0a,
+        type: 3}
     - target: {fileID: 8793823573447025109, guid: 45c5541ea8cbd194f8138524693fa094,
         type: 3}
       propertyPath: m_Pivot.x
@@ -4578,11 +4584,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 377d2a8a7dec8874d871a4cbdedf7229, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  AppId: tt1ede686380a0448002
+  AppId: ttf0ba86076ec9718307
   videoAdIdList:
-  - 13a9ij4f853g9a1abm
+  - di1l6psgge549rflct
   interAdIdList:
-  - 267opbvkyti6chi55t
+  - 1cguhl2d2do1lmld86
 --- !u!4 &1659758846
 Transform:
   m_ObjectHideFlags: 0

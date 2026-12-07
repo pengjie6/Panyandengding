@@ -18,6 +18,8 @@ namespace _Content.InGame.UI.Main
 		public override void ShowView(bool force = false)
 		{
 			base.ShowView(force);
+			// 失败时展示抖音插屏广告（抖音平台有启动 15s / 间隔 30s 频控，未到间隔时不会真正展示）
+			AdManager.Instance?.ShowInterstitialAd();
 			UpdateInfo();
 		}
 

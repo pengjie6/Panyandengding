@@ -26,7 +26,8 @@ public class AdConfirm : MonoBehaviour
     /// <param name="onCancel">点「返回」，不看广告</param>
     /// <param name="onFail">广告未完成 / 失败</param>
     /// <param name="rewardValue">弹窗上展示的奖励数值，小于 0 表示不修改预制体里的默认值</param>
-    public static void Show(Action onCompleted, Action onCancel = null, Action<string> onFail = null, int rewardValue = -1)
+    /// <param name="customTips">自定义提示文案；null 表示沿用默认的「看广告双倍领取」（通关翻倍场景）</param>
+    public static void Show(Action onCompleted, Action onCancel = null, Action<string> onFail = null, int rewardValue = -1, string customTips = null)
     {
         if (instance == null)
         {
@@ -55,7 +56,7 @@ public class AdConfirm : MonoBehaviour
         instance.onCompleted = onCompleted;
         instance.onCancel = onCancel;
         instance.onFail = onFail;
-        instance.SetRewardValue(rewardValue);
+        instance.SetRewardValue(rewardValue, customTips);
         instance.gameObject.SetActive(true);
     }
 
@@ -97,7 +98,7 @@ public class AdConfirm : MonoBehaviour
         return null;
     }
 
-    private void SetRewardValue(int rewardValue)
+    private void SetRewardValue(int rewardValue, string customTips = null)
     {
         if (rewardValue < 0)
             return;
@@ -106,7 +107,7 @@ public class AdConfirm : MonoBehaviour
         if (valueText != null)
             valueText.text = rewardValue.ToString();
         if (tipsText != null)
-            tipsText.text = "看视频奖励翻倍";
+            tipsText.text = string.IsNullOrEmpty(customTips) ? "看广告双倍领取" : customTips;
     }
 
     /// <summary>
