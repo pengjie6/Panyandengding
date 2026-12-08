@@ -1,0 +1,124 @@
+总对象体积:   124.18 MB  对象数: 37311
+
+== 按类型汇总 ==
+      72.00 MB  x1     Cubemap
+      39.07 MB  x202   Texture2D
+       4.23 MB  x7     Font
+       2.46 MB  x3788  MonoBehaviour
+       1.20 MB  x47    Mesh
+       1.15 MB  x98    Shader
+        980 KB  x2613  ConfigurableJoint
+        534 KB  x6981  Transform
+        479 KB  x7708  GameObject
+        430 KB  x2684  MeshRenderer
+        386 KB  x3323  MonoScript
+        228 KB  x2656  Rigidbody
+        162 KB  x1     ResourceManager
+        146 KB  x116   Material
+        145 KB  x1     MonoManager
+        112 KB  x6     ComputeShader
+        110 KB  x90    Sprite
+        105 KB  x1797  SphereCollider
+         85 KB  x727   RectTransform
+         63 KB  x2684  MeshFilter
+         40 KB  x604   CapsuleCollider
+         36 KB  x109   SkinnedMeshRenderer
+         22 KB  x3     ParticleSystem
+         17 KB  x19    PreloadData
+         14 KB  x215   BoxCollider
+         12 KB  x1     ScriptMapper
+          9 KB  x61    HingeJoint
+          7 KB  x560   CanvasRenderer
+          7 KB  x2     AnimationClip
+          6 KB  x18    RenderSettings
+          5 KB  x1     Avatar
+          3 KB  x6     TextAsset
+          3 KB  x1     InputManager
+          2 KB  x39    Canvas
+          1 KB  x18    LightmapSettings
+          1 KB  x12    AudioClip
+          1 KB  x1     BuildSettings
+         964 B  x2     AnimatorController
+         888 B  x3     ParticleSystemRenderer
+         840 B  x35    CanvasGroup
+         808 B  x1     PlayerSettings
+         762 B  x1     GraphicsSettings
+         604 B  x1     QualitySettings
+         576 B  x18    LightProbes
+         404 B  x1     AudioMixerController
+         372 B  x1     NavMeshProjectSettings
+         368 B  x2     CharacterJoint
+         316 B  x1     TagManager
+         280 B  x1     Physics2DSettings
+         272 B  x1     PhysicsManager
+         264 B  x1     Light
+         224 B  x4     Animator
+         216 B  x18    NavMeshSettings
+         204 B  x4     AudioMixerGroupController
+         196 B  x1     SpriteRenderer
+         184 B  x1     Camera
+         112 B  x2     FixedJoint
+         100 B  x1     VFXManager
+          64 B  x1     MeshCollider
+          52 B  x1     LightingSettings
+          48 B  x1     AudioManager
+          40 B  x1     PhysicMaterial
+          40 B  x1     AudioMixerSnapshotController
+          16 B  x1     TimeManager
+          16 B  x1     AudioListener
+          16 B  x1     FlareLayer
+           0 B  x1     DelayedCallManager
+           0 B  x1     RuntimeInitializeOnLoadManager
+           0 B  x1     StreamingManager
+
+== Top 50 最大对象 ==
+      72.00 MB  [Cubemap     ] HC_SkyBox_03  
+       3.04 MB  [Font        ] DroidSansFallback  
+       3.00 MB  [Texture2D   ] SkyBox_Mountains  1024x1024 fmt=3
+       3.00 MB  [Texture2D   ] SkyBox_Tropical  1024x1024 fmt=3
+       3.00 MB  [Texture2D   ] SkyBox_City  1024x1024 fmt=3
+       3.00 MB  [Texture2D   ] SkyBox_Egypt  1024x1024 fmt=3
+       2.67 MB  [Texture2D   ] Splash Screen Unity Logo  2048x1024 fmt=12
+       1.41 MB  [Texture2D   ] 修改侧边栏按钮图标 (1)  860x430 fmt=4
+       1.00 MB  [Texture2D   ] DroidSansFallback SDF Atlas  1024x1024 fmt=1
+       1.00 MB  [Texture2D   ] HC_TitleBackgrounds01  1024x1024 fmt=12
+       1.00 MB  [Texture2D   ] LiberationSans SDF Atlas  1024x1024 fmt=1
+       1.00 MB  [Texture2D   ] CircleFull@1024px  1024x1024 fmt=12
+       1.00 MB  [Texture2D   ] ui_upgrades_frame  512x512 fmt=4
+       1.00 MB  [Texture2D   ] HC_Radial_Shine  1024x1024 fmt=12
+       1.00 MB  [Texture2D   ] wq_logo  1024x1024 fmt=12
+        785 KB  [Texture2D   ] 领取按钮  952x211 fmt=4
+        683 KB  [Texture2D   ] HC_FlatColors  1024x1024 fmt=10
+        683 KB  [Texture2D   ] TEX_Rope  1024x1024 fmt=10
+        654 KB  [Font        ] Lato-Semibold  
+        553 KB  [Texture2D   ] Icon_ShopIcon_Gold4  364x292 fmt=4
+        345 KB  [Texture2D   ] 侧边栏底板  312x283 fmt=4
+        344 KB  [Font        ] LiberationSans  
+        341 KB  [Texture2D   ] HC_CircleInnerFade_02  512x512 fmt=12
+        341 KB  [Texture2D   ] GridBox_Collider  512x512 fmt=12
+        341 KB  [Texture2D   ] GridBox_Trigger  512x512 fmt=12
+        341 KB  [Texture2D   ] EmojiOne  512x512 fmt=12
+        320 KB  [Texture2D   ] wq_logo_bar  1024x320 fmt=12
+        316 KB  [Texture2D   ] angle-double-up  237x256 fmt=4
+        300 KB  [Texture2D   ] constellation, zodiac, astronomy, horoscope  240x240 fmt=4
+        300 KB  [Texture2D   ] alien, monster, martian, galaxy  240x240 fmt=4
+        263 KB  [Texture2D   ] AreaTex  160x560 fmt=3
+        256 KB  [Texture2D   ] HC_Button03_hardshadow  512x512 fmt=12
+        256 KB  [Texture2D   ] HC_Button04_Outline  512x512 fmt=12
+        256 KB  [Texture2D   ] HC_CircleInnerFade  512x512 fmt=12
+        256 KB  [Texture2D   ] HC_Superellipse  512x512 fmt=12
+        256 KB  [Texture2D   ] HC_ShopCartIcon  512x512 fmt=12
+        256 KB  [Texture2D   ] ui_button_blue  256x256 fmt=4
+        256 KB  [Texture2D   ] ui_button_brown  256x256 fmt=4
+        256 KB  [Texture2D   ] HC_Button04  512x512 fmt=12
+        256 KB  [Texture2D   ] Hat_PANDA  512x512 fmt=12
+        256 KB  [Texture2D   ] Hat_MOUSE  512x512 fmt=12
+        256 KB  [Texture2D   ] HC_FatCross  512x512 fmt=12
+        256 KB  [Texture2D   ] Hat_ROOSTER  512x512 fmt=12
+        256 KB  [Texture2D   ] Hat_DEFAULT  512x512 fmt=12
+        256 KB  [Texture2D   ] Medium01  512x512 fmt=1
+        256 KB  [Texture2D   ] Medium05  512x512 fmt=1
+        256 KB  [Texture2D   ] Large02  512x512 fmt=1
+        256 KB  [Texture2D   ] Thin01  512x512 fmt=1
+        256 KB  [Texture2D   ] Medium03  512x512 fmt=1
+        256 KB  [Texture2D   ] Medium06  512x512 fmt=1

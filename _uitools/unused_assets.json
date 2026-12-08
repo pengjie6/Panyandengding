@@ -1,0 +1,6126 @@
+[
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\Textures\\HC_SkyBox_04.psd",
+  "size": 78430052
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\Textures\\HC_SkyBox_01.psd",
+  "size": 50014508
+ },
+ {
+  "path": "Assets\\_Content\\2D\\Icons\\AppIcon\\AppIcon_final_source.psd",
+  "size": 19817281
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\Textures\\HC_SkyBox_02.psd",
+  "size": 13884669
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\Plugins\\iOS\\LofeltHaptics.framework\\LofeltHaptics",
+  "size": 13828232
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\Shared Demo Assets\\Characters\\Teddy\\Textures\\Teddy_DIF.psd",
+  "size": 10379775
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\MMFeedbacksDemo\\MMF_PlayerDemo.unity",
+  "size": 9656594
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\PuppetMaster\\_DEMOS\\Assets\\Characters\\Cowboy\\CowboyAnimationTarget.FBX",
+  "size": 9508311
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Tools\\MMVFX\\MMBloomDirt\\MMBloomDirt2.png",
+  "size": 8524297
+ },
+ {
+  "path": "Assets\\GUI PRO Kit - Casual Game\\ResourcesData\\Fonts\\LilitaOne-Regular Outline 210 SDF.asset",
+  "size": 8444767
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\MMFeedbacksDemo\\TestScene\\LightingData.asset",
+  "size": 7654388
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Demos\\MMPrototypeTextures\\MMPrototypeTexturesDemo\\LightingData.asset",
+  "size": 6855620
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\MMFeedbacksDemo\\Sounds\\MMFeedbacksDemoTrack.wav",
+  "size": 6727724
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\Baker\\Baked Clips\\AimIK\\Idle_Aiming.anim",
+  "size": 5804243
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\Shared Demo Assets\\Humanoid Animations\\Crouch.fbx",
+  "size": 5727792
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\OlderVersions\\v2.0.1\\NiceVibrations-v-2-0-1.unitypackage",
+  "size": 5725920
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\_Scenes\\E7 - Progressors Advanced - Landscape - 3D.unity",
+  "size": 5428096
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Tools\\MMVFX\\MMBloomDirt\\MMBloomDirt4.png",
+  "size": 5230447
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\OlderVersions\\v3.9\\NiceVibrations-v-3-9-0.unitypackage",
+  "size": 5202638
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Tools\\MMVFX\\MMBloomDirt\\MMBloomDirt1.png",
+  "size": 5030733
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\PuppetMaster\\_DEMOS\\Assets\\Humanoid Animations\\PuppetMaster.FBX",
+  "size": 4642528
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Tools\\MMPrototypeTextures\\Textures\\MMPlastic\\MMPlasticNormal.png",
+  "size": 4608398
+ },
+ {
+  "path": "Assets\\GUI PRO Kit - Casual Game\\ResourcesData\\Fonts\\LilitaOne-Regular Outline_Extended ASCII_120 SDF.asset",
+  "size": 4306959
+ },
+ {
+  "path": "Assets\\ThirdParty\\GUI PRO Kit - Casual Game\\ResourcesData\\Fonts\\LilitaOne-Regular Outline_Extended ASCII_72 SDF.asset",
+  "size": 4300464
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\Shared Demo Assets\\Characters\\Viking\\Textures\\Viking.TGA",
+  "size": 4194348
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Icons&Objects\\HC_PuffCloud.psd",
+  "size": 4094997
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\_Scenes\\E3 - 3D Menu - Landscape - 3D.unity",
+  "size": 3899972
+ },
+ {
+  "path": "Assets\\_Content\\Models\\_source\\char_source.blend1",
+  "size": 3843804
+ },
+ {
+  "path": "Assets\\_Content\\Models\\_source\\char_source.blend",
+  "size": 3843804
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\MMFeedbacksDemo\\Textures\\Paper\\PaperNormal.png",
+  "size": 3693326
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\Shared Demo Assets\\Characters\\Teddy\\Textures\\Teddy_NM.png",
+  "size": 3579088
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\Shared Demo Assets\\Characters\\Dummy\\Textures\\Dummy.png",
+  "size": 3523210
+ },
+ {
+  "path": "Assets\\AdSDK\\Font\\汉仪蝶语体简 1.TTF",
+  "size": 3485272
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\Shared Demo Assets\\Characters\\Pilot\\Pilot.FBX",
+  "size": 3423392
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\Shared Demo Assets\\Humanoid Animations\\Walk and Run In Place.FBX",
+  "size": 3160480
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\Shared Demo Assets\\Characters\\Viking\\Textures\\Viking Shield and Axe.tga",
+  "size": 3145772
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Tools\\MMVFX\\MMBloomDirt\\MMBloomDirt3.png",
+  "size": 3114406
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\Shared Demo Assets\\Humanoid Animations\\Idles.fbx",
+  "size": 3042080
+ },
+ {
+  "path": "Assets\\_Content\\Scene\\AndrewProtoScene3.unity",
+  "size": 3003017
+ },
+ {
+  "path": "Assets\\_Content\\Scenes\\BasicCharacterScene.unity",
+  "size": 2755814
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Tools\\MMPrototypeTextures\\Textures\\MMPlastic\\MMPlasticAO.png",
+  "size": 2747614
+ },
+ {
+  "path": "Assets\\_Content\\Scene\\AndrewProtoScene2.unity",
+  "size": 2719611
+ },
+ {
+  "path": "Assets\\_Content\\Scene\\AndrewProtoScene.unity",
+  "size": 2602433
+ },
+ {
+  "path": "Assets\\ThirdParty\\Graphy - Ultimate Stats Monitor\\Readme! - Graphy - Documentation.pdf",
+  "size": 2512948
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\Assets\\Environments\\Desert Terrain.asset",
+  "size": 2472804
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\PuppetMaster\\_DEMOS\\Assets\\Terrains\\Slope.asset",
+  "size": 2472500
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Demos\\MMGhostCamera\\Models\\MMGhostCameraCity.fbx",
+  "size": 2302140
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\Shared Demo Assets\\Characters\\Angry Bots Generic\\Textures\\Minebot.tif",
+  "size": 2181812
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\Fonts\\HC_AlegreyaSans_Black SDF.asset",
+  "size": 2155759
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\Fonts\\HC_Roboto_Regular SDF.asset",
+  "size": 2154931
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\Fonts\\HC_LuckiestGuy_Regular SDF.asset",
+  "size": 2154774
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\Fonts\\HC_Roboto_Black SDF.asset",
+  "size": 2154670
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\Fonts\\HC_Roboto_Bold SDF.asset",
+  "size": 2154654
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\Fonts\\HC_FredokaOne_Regular SDF.asset",
+  "size": 2154354
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\Fonts\\HC_BlackHanSans_Regular SDF.asset",
+  "size": 2153265
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\Fonts\\HC_LilitaOne_Regular SDF.asset",
+  "size": 2152765
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\MMFeedbacksDemo\\MMFeedbacksDemo.unity",
+  "size": 2144859
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\Shared Demo Assets\\Humanoid Animations\\Mid Air.fbx",
+  "size": 1995648
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\Shared Demo Assets\\Humanoid Animations\\Mid Air 2.fbx",
+  "size": 1992704
+ },
+ {
+  "path": "Assets\\ThirdParty\\Graphy - Ultimate Stats Monitor\\Graphy_CustomizationScene.unitypackage",
+  "size": 1974075
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\Assets\\Environments\\Random Terrain.asset",
+  "size": 1963868
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\Assets\\Environments\\Textures\\Sand 1.png",
+  "size": 1918951
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Textures\\Wallpapers\\Wallpaper 11.png",
+  "size": 1903251
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Icons&Objects\\HC_Arrow.psd",
+  "size": 1848587
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Buttons\\HC_Button01.psd",
+  "size": 1614798
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\Shared Demo Assets\\Humanoid Animations\\Strafing.fbx",
+  "size": 1590752
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Icons&Objects\\HC_Arrow2.psd",
+  "size": 1546253
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\Demo\\NiceVibrationsDemo.unity",
+  "size": 1542804
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\Shared Demo Assets\\Humanoid Animations\\Mid Air 3.fbx",
+  "size": 1519664
+ },
+ {
+  "path": "Assets\\Plugins\\Android\\org.jetbrains.kotlin.kotlin-stdlib-1.6.10.jar",
+  "size": 1508076
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Nature\\RaininCar1.wav",
+  "size": 1409068
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Nature\\RaininCar1.wav",
+  "size": 1409068
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\PuppetMaster\\_DEMOS\\Assets\\Humanoid Animations\\Reviving.fbx",
+  "size": 1400032
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Nature\\CatPurr1.wav",
+  "size": 1396992
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Nature\\CatPurr1.wav",
+  "size": 1396992
+ },
+ {
+  "path": "Assets\\_Content\\Models\\_source\\helicopter_source.blend",
+  "size": 1383920
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\Plugins\\Android\\libs\\LofeltHaptics.aar",
+  "size": 1341205
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\Shared Demo Assets\\Characters\\Teddy\\Textures\\Teddy_Eye.psd",
+  "size": 1340586
+ },
+ {
+  "path": "Assets\\Doozy\\Editor\\Images",
+  "size": 1310720
+ },
+ {
+  "path": "Assets\\Doozy\\Editor\\Skins\\LightSkin.guiskin",
+  "size": 1297903
+ },
+ {
+  "path": "Assets\\Doozy\\Editor\\Skins\\DarkSkin.guiskin",
+  "size": 1294398
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\Shared Demo Assets\\Humanoid Animations\\Die Backwards.fbx",
+  "size": 1294272
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Textures\\Wallpapers\\Wallpaper 6.png",
+  "size": 1277026
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Nature\\Rain1.wav",
+  "size": 1235660
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Nature\\Rain1.wav",
+  "size": 1235660
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Textures\\Wallpapers\\Wallpaper 5.png",
+  "size": 1224793
+ },
+ {
+  "path": "Assets\\OPS\\Editor\\Plugins\\Mono.Cecil\\OPS.Mono.Cecil.pdb",
+  "size": 1216000
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\Assets\\Mech Spider\\Textures\\Mech Spider.png",
+  "size": 1205252
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\OlderVersions\\v1.7\\NiceVibrations-v-1-7.unitypackage",
+  "size": 1198147
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\Shared Demo Assets\\Characters\\Angry Bots Generic\\Textures\\MechPatrolbot.tif",
+  "size": 1163956
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Icons&Objects\\HC_Explosion_02.psd",
+  "size": 1161722
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Icons&Objects\\HC_CrossFat.psd",
+  "size": 1125321
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\SoundFX\\CarEngine2.wav",
+  "size": 1114526
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\SoundFX\\CarEngine2.wav",
+  "size": 1114526
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\_Scenes\\E11 - UIPopup - Landscape - 2D.unity",
+  "size": 1106519
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\PuppetMaster\\_DEMOS\\Assets\\Humanoid Animations\\Die Backwards Fall.anim",
+  "size": 1079860
+ },
+ {
+  "path": "Assets\\Plugins\\Android\\androidx.appcompat.appcompat-1.1.0.aar",
+  "size": 1068080
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Icons&Objects\\HC_NoAdsIcon_red_blackoutline.png",
+  "size": 1052037
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Icons&Objects\\HC_NoAdsIcon_red.png",
+  "size": 1052037
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Icons&Objects\\HC_Bubble.png",
+  "size": 1052037
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\Shared Demo Assets\\Props\\M4\\Textures\\M4 Diffuse.tga",
+  "size": 1048620
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\Shared Demo Assets\\Characters\\Pilot\\Textures\\Pilot Body.tga",
+  "size": 1048620
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Nature\\Thunder2.wav",
+  "size": 1015036
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Nature\\Thunder2.wav",
+  "size": 1015036
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\Shared Demo Assets\\Humanoid Animations\\Stand Turn.fbx",
+  "size": 1009072
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\_Scenes\\E4 - Drawer - Portrait - 2D.unity",
+  "size": 986709
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\Fonts\\HC_BlackHanSans_Regular.ttf",
+  "size": 979304
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\PuppetMaster\\_DEMOS\\Melee.unity",
+  "size": 971492
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\PuppetMaster\\_DEMOS\\Melee Spherical.unity",
+  "size": 948898
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Tools\\MMVFX\\MMNoise\\MMFireDirectionalAltNoise.png",
+  "size": 947201
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\PuppetMaster\\_DEMOS\\Death Procedures.unity",
+  "size": 940970
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\Shared Demo Assets\\Humanoid Animations\\Aim MP-40\\Aim MP-40 Standing Breathe.FBX",
+  "size": 912672
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\PuppetMaster\\_DEMOS\\Assets\\Humanoid Animations\\Die Backwards Blocked.anim",
+  "size": 901803
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\Shared Demo Assets\\Humanoid Animations\\Aim MP-40\\Aim MP-40 Standing Idle.FBX",
+  "size": 898240
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Music\\Drums2.wav",
+  "size": 864840
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Music\\Drums2.wav",
+  "size": 864840
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\Shared Demo Assets\\Humanoid Animations\\Boxing.FBX",
+  "size": 855744
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\Shared Demo Assets\\Humanoid Animations\\Swing Right Loop.FBX",
+  "size": 849984
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\Shared Demo Assets\\Humanoid Animations\\Run.fbx",
+  "size": 848080
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\Shared Demo Assets\\Humanoid Animations\\Walk Backwards.fbx",
+  "size": 836256
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\Shared Demo Assets\\Humanoid Animations\\Walk 2.fbx",
+  "size": 821168
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Textures\\Wallpapers\\Wallpaper 9.png",
+  "size": 806080
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Textures\\Carpet10_nrm.png",
+  "size": 787127
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\SequencerDemo.unity",
+  "size": 783781
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\MMFeedbacksDemo\\Textures\\Paper\\PaperDisp.png",
+  "size": 778258
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\PuppetMaster\\_DEMOS\\Assets\\Humanoid Animations\\Kick Low.fbx",
+  "size": 773423
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\MMFeedbacksDemo\\Textures\\Paper\\PaperRoughness.png",
+  "size": 771507
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Textures\\Fabric06_nrm.png",
+  "size": 768782
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\CCD IK\\Mech Spider.unity",
+  "size": 749369
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Textures\\Carpet10_col.png",
+  "size": 748963
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\SimpleShapes\\HC_TransparentCenter.psd",
+  "size": 748568
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\Shared Demo Assets\\Humanoid Animations\\Walk Turn Sharp.fbx",
+  "size": 746224
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\Demo\\DemoAssets\\HapticClipsDemo\\Sounds\\NVPowerOff.wav",
+  "size": 742834
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\Shared Demo Assets\\Humanoid Animations\\Walk Turn.fbx",
+  "size": 736352
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\Shared Demo Assets\\Characters\\Wolf Generic\\Wolf.fbx",
+  "size": 730656
+ },
+ {
+  "path": "Assets\\Plugins\\Android\\androidx.core.core-1.3.2.aar",
+  "size": 728081
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Demos\\MMTween\\Fonts\\Lato\\TTF\\Lato-Italic.ttf",
+  "size": 723544
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Tools\\MMVFX\\MMNoise\\MMFireDirectionalNoise.png",
+  "size": 722121
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\Shared Demo Assets\\Characters\\Angry Bots Generic\\Mech Bot Idle.FBX",
+  "size": 715856
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Nature\\Thunder1.wav",
+  "size": 713554
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Nature\\Thunder1.wav",
+  "size": 713554
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\Demo\\DemoAssets\\CarDemo\\Sounds\\NVCarEngine.wav",
+  "size": 705644
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\_Scenes\\E9 - Slides - Landscape - 2D.unity",
+  "size": 702920
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\Shared Demo Assets\\Characters\\Teddy\\Teddy.fbx",
+  "size": 700064
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Demos\\MMTween\\Fonts\\Lato\\TTF\\Lato-BoldItalic.ttf",
+  "size": 699008
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Demos\\MMTween\\Fonts\\Lato\\TTF\\Lato-HeavyItalic.ttf",
+  "size": 698924
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Demos\\MMTween\\Fonts\\Lato\\TTF\\Lato-SemiboldItalic.ttf",
+  "size": 698028
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Demos\\MMTween\\Fonts\\Lato\\TTF\\Lato-MediumItalic.ttf",
+  "size": 695588
+ },
+ {
+  "path": "Assets\\TextMesh Pro\\Documentation\\TextMesh Pro User Guide 2016.pdf",
+  "size": 694398
+ },
+ {
+  "path": "Assets\\Plugins\\ByteGame\\com.bytedance.starksdk\\ttsdk.xml",
+  "size": 686237
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\PuppetMaster\\_DEMOS\\NavMesh.unity",
+  "size": 685803
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\PuppetMaster\\_DEMOS\\NavMeshAgent.unity",
+  "size": 679192
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Tools\\MMVFX\\MMNoise\\MMCellNoise.png",
+  "size": 678298
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\_Scenes\\E1 - Start - Portrait - 2D.unity",
+  "size": 674680
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Demos\\MMTween\\Fonts\\Lato\\TTF\\Lato-BlackItalic.ttf",
+  "size": 672480
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Demos\\MMTween\\Fonts\\Lato\\TTF\\Lato-Semibold.ttf",
+  "size": 669228
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Demos\\MMTween\\Fonts\\Lato\\TTF\\Lato-Heavy.ttf",
+  "size": 665420
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\Assets\\Environments\\Textures\\Sand 2.png",
+  "size": 663574
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Music\\Drums1.wav",
+  "size": 661544
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Music\\Drums1.wav",
+  "size": 661544
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Demos\\MMTween\\Fonts\\Lato\\TTF\\Lato-LightItalic.ttf",
+  "size": 658212
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Demos\\MMTween\\Fonts\\Lato\\TTF\\Lato-Regular.ttf",
+  "size": 657212
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Demos\\MMTween\\Fonts\\Lato\\TTF\\Lato-Bold.ttf",
+  "size": 657188
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Textures\\Tiles65_nrm.png",
+  "size": 656739
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Textures\\Shapes",
+  "size": 655360
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Demos\\MMTween\\Fonts\\Lato\\TTF\\Lato-ThinItalic.ttf",
+  "size": 654216
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\Assets\\Environments\\Textures\\Sand 3.png",
+  "size": 652176
+ },
+ {
+  "path": "Assets\\ThirdParty\\NaughtyAttributes\\README.html",
+  "size": 645523
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Demos\\MMTween\\Fonts\\Lato\\TTF\\Lato-Light.ttf",
+  "size": 644556
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\PuppetMaster\\_DEMOS\\Melee Grab.unity",
+  "size": 639049
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Demos\\MMTween\\Fonts\\Lato\\TTF\\Lato-Medium.ttf",
+  "size": 637068
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Textures\\Tiles69_nrm.png",
+  "size": 636436
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\Shared Demo Assets\\Humanoid Animations\\Run Turn.fbx",
+  "size": 631680
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Demos\\MMRadio\\MMRadioDemo.unity",
+  "size": 631438
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\Shared Demo Assets\\Humanoid Animations\\Run Turn Sharp.fbx",
+  "size": 627920
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Demos\\MMTween\\Fonts\\Lato\\TTF\\Lato-Thin.ttf",
+  "size": 627220
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Textures\\Wallpapers\\Wallpaper 14.png",
+  "size": 623352
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Textures\\Wallpapers\\Wallpaper 10.png",
+  "size": 617667
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Demos\\MMTween\\Fonts\\Lato\\TTF\\Lato-Black.ttf",
+  "size": 614544
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\PuppetMaster\\_DEMOS\\Assets\\Humanoid Animations\\Wave Hands.fbx",
+  "size": 613894
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Textures\\Tiles44_col.png",
+  "size": 610057
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Demos\\MMTween\\Fonts\\Lato\\TTF\\Lato-HairlineItalic.ttf",
+  "size": 609436
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Textures\\Wallpapers\\Wallpaper 2.png",
+  "size": 608456
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Textures\\Tiles67_nrm.png",
+  "size": 595020
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Textures\\Wallpapers\\Wallpaper 12.png",
+  "size": 591060
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\PuppetMaster\\_Integration\\Final-IK\\_DEMOS\\LookAtIK.unity",
+  "size": 587927
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Demos\\MMTween\\Fonts\\Lato\\TTF\\Lato-Hairline.ttf",
+  "size": 584784
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Demos\\MMTween\\Fonts\\Lato\\SDF\\Lato-Black SDF.asset",
+  "size": 582100
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Demos\\MMTween\\Fonts\\Lato\\SDF\\Lato SDF.asset",
+  "size": 581830
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Demos\\MMTween\\Fonts\\Lato\\SDF\\Lato-Hairline SDF.asset",
+  "size": 581682
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Demos\\MMTween\\Fonts\\Lato\\SDF\\Lato-LightItalic SDF.asset",
+  "size": 581672
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Demos\\MMTween\\Fonts\\Lato\\SDF\\Lato-HeavyItalic SDF.asset",
+  "size": 581563
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Demos\\MMTween\\Fonts\\Lato\\SDF\\Lato-Semibold SDF.asset",
+  "size": 581497
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Demos\\MMTween\\Fonts\\Lato\\SDF\\Lato-HairlineItalic SDF.asset",
+  "size": 581433
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Demos\\MMTween\\Fonts\\Lato\\SDF\\Lato-MediumItalic SDF.asset",
+  "size": 581383
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Demos\\MMTween\\Fonts\\Lato\\SDF\\Lato-ThinItalic SDF.asset",
+  "size": 581380
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Demos\\MMTween\\Fonts\\Lato\\SDF\\Lato-BoldItalic SDF.asset",
+  "size": 581321
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Demos\\MMTween\\Fonts\\Lato\\SDF\\Lato-Thin SDF.asset",
+  "size": 581292
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Demos\\MMTween\\Fonts\\Lato\\SDF\\Lato-SemiboldItalic SDF.asset",
+  "size": 581253
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\Fonts\\HC_OpenSans_Bold SDF.asset",
+  "size": 580965
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Demos\\MMTween\\Fonts\\Lato\\SDF\\Lato-BlackItalic SDF.asset",
+  "size": 580803
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Demos\\MMTween\\Fonts\\Lato\\SDF\\Lato-Light SDF.asset",
+  "size": 580749
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Demos\\MMTween\\Fonts\\Lato\\SDF\\Lato-Bold SDF.asset",
+  "size": 580550
+ },
+ {
+  "path": "Assets\\ThirdParty\\GUI PRO Kit - Casual Game\\ResourcesData\\Fonts\\LilitaOne-Regular SDF.asset",
+  "size": 580303
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Demos\\MMTween\\Fonts\\Lato\\SDF\\Lato-Heavy SDF.asset",
+  "size": 578964
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Demos\\MMTween\\Fonts\\Lato\\SDF\\Lato-Medium SDF.asset",
+  "size": 578496
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Demos\\MMTween\\Fonts\\Lato\\SDF\\Lato-Italic SDF.asset",
+  "size": 578434
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Textures\\PaintedMetal02_col.png",
+  "size": 573935
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Flags\\united-kingdom.psd",
+  "size": 564494
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\Sounds\\Chime, Bell, Positive, Ring 2 SND5576 1.wav",
+  "size": 563840
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Textures\\Tiles65_col.png",
+  "size": 563213
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\_Scenes\\E12 - UIPopupManager - Landscape - 2D.unity",
+  "size": 561613
+ },
+ {
+  "path": "Assets\\GUI PRO Kit - Casual Game\\ResourcesData\\Fonts\\LilitaOne-Regular Outline_Extended ASCII_120 SDF Atlas.png",
+  "size": 560979
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Tools\\MMVFX\\MMNoise\\MMFireNoise.png",
+  "size": 557531
+ },
+ {
+  "path": "Assets\\Plugins\\Android\\com.google.android.gms.play-services-base-18.0.1.aar",
+  "size": 548703
+ },
+ {
+  "path": "Assets\\ThirdParty\\GUI PRO Kit - Simple Casual\\Sprite\\Component\\Icon_ItemIcons_(x2)\\smile.png",
+  "size": 547874
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\MMFeedbacksDemo\\Textures\\Paper\\PaperCol.png",
+  "size": 547757
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Textures\\Fabric06_col.png",
+  "size": 546590
+ },
+ {
+  "path": "Assets\\Plugins\\Android\\com.google.zxing.core-3.3.3.jar",
+  "size": 543115
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\Music\\Twisted Mango.mp3",
+  "size": 542486
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\Shared Demo Assets\\Humanoid Animations\\Walk.FBX",
+  "size": 536400
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\PuppetMaster\\_DEMOS\\Assets\\Humanoid Animations\\Embryotic.FBX",
+  "size": 527808
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Textures\\Fabric09_nrm.png",
+  "size": 526922
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\Demo\\DemoAssets\\HapticClipsDemo\\Sounds\\NVReload.wav",
+  "size": 525950
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Icons&Objects\\HC_SnowflakeIcon.png",
+  "size": 525822
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Demos\\MMGhostCamera\\MMGhostCameraDemo.unity",
+  "size": 514842
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\Shared Demo Assets\\Props\\M4\\Textures\\M4 Normal.png",
+  "size": 511957
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Textures\\Wallpapers\\Wallpaper 3.png",
+  "size": 509234
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\SimpleShapes\\HC_WhiteCircleShadow.psd",
+  "size": 508420
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\FBBIK\\Mapping To Ragdoll.unity",
+  "size": 504075
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\SoundFX\\CarEngine1.wav",
+  "size": 503556
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\SoundFX\\CarEngine1.wav",
+  "size": 503556
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Tools\\MMVFX\\MMRipple\\MMRippleRosace1NM.png",
+  "size": 498348
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Textures\\Tiles69_col.png",
+  "size": 496924
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\Music\\Tripping Hook.mp3",
+  "size": 496603
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\Grounder\\Grounder.unity",
+  "size": 495031
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\VFX\\ConfettiClassicVFX.prefab",
+  "size": 492895
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\VFX\\ConfettiVFX.prefab",
+  "size": 492530
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\Shared Demo Assets\\Props\\M4\\M4.fbx",
+  "size": 491984
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\Music\\Rain Dancer.mp3",
+  "size": 490777
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\_Scenes\\E2 - Simple App - Portrait - 2D.unity",
+  "size": 488858
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Textures\\Wallpapers\\Wallpaper 7.png",
+  "size": 484513
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Textures\\PaintedMetal02_nrm.png",
+  "size": 482355
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\Shared Demo Assets\\Humanoid Animations\\Soccer Kick.fbx",
+  "size": 481380
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\FBBIK\\Amplifier.unity",
+  "size": 479404
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\Shared Demo Assets\\Humanoid Animations\\Upperbody Swing Prop.FBX",
+  "size": 471040
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\Music\\Christmas Villain Loop.mp3",
+  "size": 467536
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\Shared Demo Assets\\Characters\\Viking\\Viking Idle.FBX",
+  "size": 465632
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\Music\\Smooth Loop.mp3",
+  "size": 463633
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\Textures\\HC_Fence_01.psd",
+  "size": 463191
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\Textures\\HC_Fence_02.psd",
+  "size": 458001
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Textures\\Tiles67_col.png",
+  "size": 454363
+ },
+ {
+  "path": "Assets\\_Content\\2D\\Textures\\TEX_Rope.png",
+  "size": 453783
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Textures\\Tiles44_nrm.png",
+  "size": 453526
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\Demo\\DemoAssets\\HapticClipsDemo\\Sounds\\NVCarillon.wav",
+  "size": 450566
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Sounds\\Kit\\MMSequencingBass1.wav",
+  "size": 447440
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\Shared Demo Assets\\Humanoid Animations\\Aim MP-40\\Aim MP-40 Standing Right.FBX",
+  "size": 442704
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\Shared Demo Assets\\Humanoid Animations\\Aim MP-40\\Aim MP-40 Standing Front.FBX",
+  "size": 442704
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\Shared Demo Assets\\Humanoid Animations\\Aim MP-40\\Aim MP-40 Standing Down.FBX",
+  "size": 442704
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\Shared Demo Assets\\Humanoid Animations\\Aim MP-40\\Aim MP-40 Standing Up.FBX",
+  "size": 442688
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\Sounds\\Communications, Typewriter, Olympia, Bell, Ding, Spool SND11887.wav",
+  "size": 441722
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\Shared Demo Assets\\Humanoid Animations\\Aim MP-40\\Aim MP-40 Standing Left.FBX",
+  "size": 436368
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\Shared Demo Assets\\Humanoid Animations\\Aim MP-40\\Aim MP-40 Standing Back.FBX",
+  "size": 436352
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Nature\\RainonUmbrella1.wav",
+  "size": 435654
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Nature\\RainonUmbrella1.wav",
+  "size": 435654
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Textures\\WoodFloor20_col.png",
+  "size": 431298
+ },
+ {
+  "path": "Assets\\GUI PRO Kit - Casual Game\\ResourcesData\\Fonts\\LilitaOne-Regular Outline 210 SDF Atlas.png",
+  "size": 429261
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Flags\\united-states-of-america.psd",
+  "size": 426253
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\Assets\\Car Interior\\Textures\\Car Interior.png",
+  "size": 425545
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\Shared Demo Assets\\Prototyping\\Models\\Sphere128.FBX",
+  "size": 425440
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Textures\\Tiles60_nrm.png",
+  "size": 418705
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\MMFeedbacksDemo\\Models\\Dude\\MMFeedbackDemoDude@Idle.fbx",
+  "size": 417200
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Textures\\Skybox\\5.png",
+  "size": 415299
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\Demo\\DemoAssets\\HapticClipsDemo\\Sounds\\NVLaser.wav",
+  "size": 414686
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\MMFeedbacksDemo\\MMFeedbacksMinimalDemo.unity",
+  "size": 405340
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Textures\\Wallpapers\\Wallpaper 8.png",
+  "size": 404748
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\Music\\Old Vinyl French Jazz Guitar.mp3",
+  "size": 403624
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\PuppetMaster\\_DEMOS\\Puppet Raycast Hit.unity",
+  "size": 403309
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Textures\\Fabric09_col.png",
+  "size": 401541
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\FBBIK\\Interaction Trigger.unity",
+  "size": 401015
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\Textures\\HC_FlatColors.psd",
+  "size": 400248
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\Shared Demo Assets\\Characters\\Dummy\\Dummy.FBX",
+  "size": 399696
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Editor\\MMCurves\\Editor\\MMAntiCurves.curves",
+  "size": 396671
+ },
+ {
+  "path": "Assets\\OPS\\Obfuscator\\Editor\\Plugins\\OPS.Obfuscator.Editor.xml",
+  "size": 394662
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Editor\\MMCurves\\Editor\\MMCurves.curves",
+  "size": 392094
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\Shared Demo Assets\\Characters\\Viking\\Viking Run.FBX",
+  "size": 391056
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\Shared Demo Assets\\Characters\\Viking\\Viking Walk.FBX",
+  "size": 390960
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\Music\\Little Ludvig.mp3",
+  "size": 388195
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\PuppetMaster\\_Integration\\Ootii's Motion Controller v2.810 (Unity 2017.4.28f1).unitypackage",
+  "size": 384795
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Textures\\Skybox\\4.png",
+  "size": 384449
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Editor\\Curves\\Editor\\MMFAntiCurves.curves",
+  "size": 382411
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\Assets\\Car Interior\\Car Interior.FBX",
+  "size": 382336
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Textures\\Fabric06_mask.png",
+  "size": 381848
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\PuppetMaster\\_Integration\\Final-IK\\_DEMOS\\Stagger (Final IK).unity",
+  "size": 378099
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Editor\\Curves\\Editor\\MMFCurves.curves",
+  "size": 377913
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Demos\\MMPrototypeTextures\\MMPrototypeTexturesDemo.unity",
+  "size": 375306
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Textures\\Carpet10_AO.png",
+  "size": 373521
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Textures\\Wallpapers\\Wallpaper 1.png",
+  "size": 373515
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Fonts\\Baloo_Bhaina\\BalooBhaina-Regular.ttf",
+  "size": 372356
+ },
+ {
+  "path": "Assets\\ThirdParty\\GUI PRO Kit - Casual Game\\ResourcesData\\Fonts\\LilitaOne-Regular Outline_Extended ASCII_72 SDF Atlas.png",
+  "size": 370440
+ },
+ {
+  "path": "Assets\\Plugins\\Android\\com.google.android.gms.play-services-basement-18.0.0.aar",
+  "size": 369479
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Textures\\Skybox\\3.png",
+  "size": 368378
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Textures\\Tiles12_col.png",
+  "size": 366605
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\Assets\\Mech Spider\\MechSpider.FBX",
+  "size": 366400
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\Demo\\DemoAssets\\HapticClipsDemo\\Sounds\\NVGameOver.wav",
+  "size": 365944
+ },
+ {
+  "path": "Assets\\Plugins\\ByteGame\\com.bytedance.bgdt\\Editor\\bgdt.data",
+  "size": 365568
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Textures\\Skybox\\6.png",
+  "size": 364081
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\PuppetMaster\\_DEMOS\\Puppet Extended.unity",
+  "size": 363260
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\MMFeedbacksDemo\\TestScene\\ReflectionProbe-0.exr",
+  "size": 359785
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Weapons\\ShotgunFire3.wav",
+  "size": 358650
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Weapons\\ShotgunFire3.wav",
+  "size": 358650
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\_Scenes\\E13 - OrientationDetector - 2D.unity",
+  "size": 357204
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\ApplicationUX\\Alert1.wav",
+  "size": 354422
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\ApplicationUX\\Alert1.wav",
+  "size": 354422
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\SoundFX\\MovieProjector1.wav",
+  "size": 353536
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\SoundFX\\MovieProjector1.wav",
+  "size": 353536
+ },
+ {
+  "path": "Assets\\TextMesh Pro\\Fonts\\LiberationSans.ttf",
+  "size": 350200
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Textures\\Wallpapers\\Wallpaper 1 Desaturated.png",
+  "size": 349458
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Textures\\Fabric06_disp.png",
+  "size": 346741
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch\\Documentation\\Documentation.html",
+  "size": 346417
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Textures\\Tiles60_col.png",
+  "size": 345704
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Textures\\Carpet10_disp.png",
+  "size": 343987
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Textures\\WoodFloor20_nrm.png",
+  "size": 340062
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Flags\\china.psd",
+  "size": 339155
+ },
+ {
+  "path": "Assets\\Plugins\\Android\\androidx.media.media-1.0.0.aar",
+  "size": 338761
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Textures\\Wallpapers\\Wallpaper 4.png",
+  "size": 335819
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\PuppetMaster\\_Integration\\Ootii's Motion Controller v2.73 (Unity 5.5.0).unitypackage",
+  "size": 334804
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\Music\\The Sphynx.mp3",
+  "size": 333985
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Fonts\\Baloo_Chettan\\BalooChettan-Regular.ttf",
+  "size": 333264
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\PuppetMaster\\_DEMOS\\Disconnecting Muscles.unity",
+  "size": 326752
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Documentation\\Documentation.html",
+  "size": 319028
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\PuppetMaster\\_DEMOS\\Humanoid Config.unity",
+  "size": 317791
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Weapons\\LightMachineGunFire1.wav",
+  "size": 317672
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Weapons\\LightMachineGunFire1.wav",
+  "size": 317672
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\Demo\\DemoAssets\\HapticClipsDemo\\Sounds\\NVHeartbeats.wav",
+  "size": 317670
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Textures\\Tiles65_rgh.png",
+  "size": 316135
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Textures\\Tiles69_rgh.png",
+  "size": 315366
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\Music\\Jinxed Instinct.mp3",
+  "size": 314386
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\_Scenes\\E8 - Quick Portals - Portrait - 2D.unity",
+  "size": 312501
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Textures\\Skybox\\2.png",
+  "size": 311741
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Textures\\Fabric06_rgh.png",
+  "size": 308842
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\PuppetMaster\\_DEMOS\\Removing Muscles (Deprecated).unity",
+  "size": 306743
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Nature\\Splash1.wav",
+  "size": 304584
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Nature\\Splash1.wav",
+  "size": 304584
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\Demo\\DemoAssets\\WobbleDemo\\Sounds\\NVWobbleSpring.wav",
+  "size": 303368
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Textures\\Tiles12_rgh.png",
+  "size": 301518
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Sounds\\Kit\\MMSequencingCymbal2.wav",
+  "size": 300688
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Flags\\france.psd",
+  "size": 299149
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\Baker\\Baked Clips\\AimIK\\Walk RF_Aiming.anim",
+  "size": 298784
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\Music\\Otherside Loop.mp3",
+  "size": 297817
+ },
+ {
+  "path": "Assets\\Doozy\\Editor\\Nody\\Images\\SplashScreenLight.png",
+  "size": 297620
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\PuppetMaster\\_DEMOS\\Assets\\Prefabs\\Bot Puppet.prefab",
+  "size": 296049
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\Baker\\Baked Clips\\AimIK\\Walk LF_Aiming.anim",
+  "size": 295758
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\Baker\\Baked Clips\\LimbIK\\Clip 1_Baked.anim",
+  "size": 295071
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Textures\\Tiles67_rgh.png",
+  "size": 294913
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\Baker\\_DEMOS\\Baked Clips\\Clip 1_Baked.anim",
+  "size": 294688
+ },
+ {
+  "path": "Assets\\Plugins\\Android\\androidx.fragment.fragment-1.3.0.aar",
+  "size": 294636
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\_Scenes\\E10 - Animated Bars - Landscape - 2D.unity",
+  "size": 293840
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\Baker\\Baked Clips\\FBBIK\\Walk_Crouch.anim",
+  "size": 293463
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\Baker\\Baked Clips\\AimIK\\Walk R_Aiming.anim",
+  "size": 293115
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Textures\\PaintedMetal02_mask.png",
+  "size": 293099
+ },
+ {
+  "path": "Assets\\_Content\\Sounds\\Boing sound 3.wav",
+  "size": 288934
+ },
+ {
+  "path": "Assets\\_Content\\Sounds\\Boing sound 1.wav",
+  "size": 288934
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\VRIK\\VRIK (Basic).unity",
+  "size": 287805
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\Assets\\Textures\\Smoke 2.tif",
+  "size": 287620
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Flags\\spain.psd",
+  "size": 287525
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\Assets\\Textures\\Smoke.tif",
+  "size": 286620
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\Baker\\Baked Clips\\AimIK\\Walk RB_Aiming.anim",
+  "size": 286380
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\Baker\\Baked Clips\\AimIK\\Walk LB_Aiming.anim",
+  "size": 284522
+ },
+ {
+  "path": "Assets\\Doozy\\Editor\\Nody\\Images\\SplashScreenDark.png",
+  "size": 282320
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Textures\\Tiles60_rgh.png",
+  "size": 281198
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\MMFeedbacksDemo\\Models\\Background\\Background.fbx",
+  "size": 280992
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\Baker\\Baked Clips\\AimIK\\Walk L_Aiming.anim",
+  "size": 279923
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Fonts\\Montserrat\\Montserrat-BlackItalic.ttf",
+  "size": 279380
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Tools\\MMVFX\\MMNoise\\MMVoronoiNoise.png",
+  "size": 278508
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Textures\\Tiles12_nrm.png",
+  "size": 278369
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\FBBIK\\Interaction.unity",
+  "size": 277429
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\SoundFX\\IceCubes1.wav",
+  "size": 276628
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\SoundFX\\IceCubes1.wav",
+  "size": 276628
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\PuppetMaster\\_DEMOS\\Punching.unity",
+  "size": 276136
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Textures\\Skybox\\1.png",
+  "size": 275955
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Fonts\\Montserrat\\Montserrat-Black.ttf",
+  "size": 275192
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\Music\\Nanobots.mp3",
+  "size": 274771
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\Baker\\Baked Clips\\AimIK\\Walk F_Aiming.anim",
+  "size": 273930
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Flags\\japan.psd",
+  "size": 273008
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Icons&Objects\\HC_3UpArrows_Outline.psd",
+  "size": 272139
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\MMFeedbacksDemo\\Models\\Dude\\MMFeedbackDemoDude@TPose.fbx",
+  "size": 271712
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Currency\\HC_CurrencyCrystal.psd",
+  "size": 267121
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Fonts\\Montserrat\\Montserrat-ExtraBoldItalic.ttf",
+  "size": 267004
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Fonts\\Montserrat\\Montserrat-BoldItalic.ttf",
+  "size": 266748
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Fonts\\Montserrat\\Montserrat-Italic.ttf",
+  "size": 266628
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Fonts\\Montserrat\\Montserrat-SemiBoldItalic.ttf",
+  "size": 266336
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Objects\\Fan2.wav",
+  "size": 265336
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Objects\\Fan1.wav",
+  "size": 265336
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Objects\\Fan2.wav",
+  "size": 265336
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Objects\\Fan1.wav",
+  "size": 265336
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Textures\\Fabric09_rgh.png",
+  "size": 265214
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Fonts\\Montserrat\\Montserrat-MediumItalic.ttf",
+  "size": 265176
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Fonts\\Montserrat\\Montserrat-ExtraLightItalic.ttf",
+  "size": 264004
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Fonts\\Montserrat\\Montserrat-LightItalic.ttf",
+  "size": 263712
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\Baker\\Baked Clips\\AimIK\\Walk B_Aiming.anim",
+  "size": 263409
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Fonts\\Montserrat\\Montserrat-Regular.ttf",
+  "size": 263192
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Fonts\\Montserrat\\Montserrat-ThinItalic.ttf",
+  "size": 262776
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\Shared Demo Assets\\Characters\\Pilot\\Textures\\Pilot Head.tga",
+  "size": 262188
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Icons\\Simple",
+  "size": 262144
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Icons\\Awesome",
+  "size": 262144
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Fonts\\Montserrat\\Montserrat-ExtraBold.ttf",
+  "size": 262108
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Impacts\\BulletCrack1.wav",
+  "size": 261840
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Impacts\\BulletCrack1.wav",
+  "size": 261840
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Fonts\\Montserrat\\Montserrat-Bold.ttf",
+  "size": 261588
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Fonts\\Montserrat\\Montserrat-SemiBold.ttf",
+  "size": 260936
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Textures\\Carpet10_rgh.png",
+  "size": 260636
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Fonts\\Montserrat\\Montserrat-Medium.ttf",
+  "size": 260236
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Fonts\\Montserrat\\Montserrat-ExtraLight.ttf",
+  "size": 259888
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\Music\\Ligata Loop.mp3",
+  "size": 259870
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Fonts\\Montserrat\\Montserrat-Light.ttf",
+  "size": 259416
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Flags\\russia.psd",
+  "size": 259010
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Fonts\\Montserrat\\Montserrat-Thin.ttf",
+  "size": 258748
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Flags\\republic-of-poland.psd",
+  "size": 256150
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Textures\\Fabric09_disp.png",
+  "size": 255815
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\SoundFX\\CarScreech2.wav",
+  "size": 255394
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\SoundFX\\CarScreech2.wav",
+  "size": 255394
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\Music\\Exaltina.mp3",
+  "size": 255172
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Textures\\Tiles44_rgh.png",
+  "size": 254921
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Prefabs\\Buttons\\E5 - Button - Dummy.prefab",
+  "size": 254209
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\FBBIK\\Interaction Pick Up 2-Handed.unity",
+  "size": 253693
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Textures\\WoodFloor20_rgh.png",
+  "size": 253361
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Currency\\HC_CurrencyCrystal_whiteoutline.psd",
+  "size": 252554
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Weapons\\HeavyMachineGunFire2.wav",
+  "size": 252494
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Weapons\\HeavyMachineGunFire2.wav",
+  "size": 252494
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Tools\\MMVFX\\MMNoise\\MMWhiteNoise.png",
+  "size": 252436
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Textures\\Carpet06_nrm.png",
+  "size": 251726
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Flags\\ukraine.psd",
+  "size": 250043
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Textures\\Carpet05_col.png",
+  "size": 249417
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Textures\\Carpet06_col.png",
+  "size": 248246
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\Music\\Sleuth Central.mp3",
+  "size": 248153
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\CCD IK\\FABRIK Root\\FABRIK Root.unity",
+  "size": 247891
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\PuppetMaster\\_Integration\\Opsive's UCC (Unity 2018.4.23f1, UCC 2.2.8).unitypackage",
+  "size": 246468
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Textures\\Carpet05_nrm.png",
+  "size": 245966
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Weapons\\LightMachineGunLoad1.wav",
+  "size": 245950
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Weapons\\LightMachineGunLoad1.wav",
+  "size": 245950
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\PuppetMaster\\_DEMOS\\Puppet Particle Collision.unity",
+  "size": 245701
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Flags\\germany.psd",
+  "size": 245143
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\Shaders\\Water.shadergraph",
+  "size": 245072
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\MMFeedbacksDemo\\Models\\Dude\\MMFeedbackDemoDude@Jump.fbx",
+  "size": 243216
+ },
+ {
+  "path": "Assets\\Plugins\\Android\\com.google.code.gson.gson-2.8.8.jar",
+  "size": 242047
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\Shared Demo Assets\\Characters\\Angry Bots Generic\\Mech Bot Walk Forward.FBX",
+  "size": 239536
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\_Scenes\\E6 - Progressors - Landscape - 2D.unity",
+  "size": 239225
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Prefabs\\DoozyUI - Color Palette.prefab",
+  "size": 238370
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Textures\\Tiles33_nrm.png",
+  "size": 236598
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Textures\\wip\\Rocks21_col.png",
+  "size": 235473
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\Fonts\\HC_AlegreyaSans_Black.otf",
+  "size": 235472
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Fonts\\Emilys_Candy\\EmilysCandy-Regular.ttf",
+  "size": 235216
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Weapons\\ShotgunFire2.wav",
+  "size": 232644
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Weapons\\ShotgunFire2.wav",
+  "size": 232644
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Textures\\wip\\Rocks21_nrm.png",
+  "size": 229940
+ },
+ {
+  "path": "Assets\\Plugins\\Demigiant\\DOTween\\DOTween.XML",
+  "size": 229889
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Textures\\Carpet06_AO.png",
+  "size": 229381
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Tools\\MMVFX\\MMBrushes\\MMBrush2.png",
+  "size": 228970
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\Shaders\\Fire.shadergraph",
+  "size": 227361
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\FBBIK\\Head Effector.unity",
+  "size": 226867
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Common+\\Documentation\\Documentation.html",
+  "size": 224892
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Textures\\PaintedMetal02_rgh.png",
+  "size": 223145
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Textures\\Carpet05_AO.png",
+  "size": 220390
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\PuppetMaster\\_DEMOS\\Death Baker (Fall).unity",
+  "size": 218322
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\FinalIK Change Log.pdf",
+  "size": 217808
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Textures\\wip\\Rocks21_rgh.png",
+  "size": 217419
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Icons&Objects\\HC_3UpArrows.psd",
+  "size": 217230
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\UISprites_source.ai",
+  "size": 216558
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\PuppetMaster\\_DEMOS\\Death Baker.unity",
+  "size": 215497
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI Placeholders\\View - IngameButtons.prefab",
+  "size": 214346
+ },
+ {
+  "path": "Assets\\_Content\\2D\\Sprites\\Icon_ShopIcon_SpecialChest.png",
+  "size": 210252
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Tools\\MMVFX\\MMNoise\\MMBlueNoise.png",
+  "size": 209381
+ },
+ {
+  "path": "Assets\\_Content\\Sounds\\Balloon sound (Balloon pop) 5.wav",
+  "size": 209222
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Impacts\\ImpactMetal1.wav",
+  "size": 208052
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Impacts\\ImpactMetal1.wav",
+  "size": 208052
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\FBBIK\\Interaction Character-Character.unity",
+  "size": 207926
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\MMFeedbacksDemo\\Models\\Sphere.fbx",
+  "size": 203276
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Textures\\ChristmasTreeOrnament01_disp.png",
+  "size": 203086
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\Sounds\\UI_SCI-FI_Confirm_Wet_stereo.wav",
+  "size": 202150
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Tools\\MMVFX\\MMNoise\\MMFlowNoise.png",
+  "size": 201715
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Fonts\\Pacifico\\Pacifico-Regular.ttf",
+  "size": 201432
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Textures\\Chip03_rgh.png",
+  "size": 201379
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Textures\\Tiles31_rgh.png",
+  "size": 201221
+ },
+ {
+  "path": "Assets\\Plugins\\Android\\org.jetbrains.kotlin.kotlin-stdlib-common-1.6.10.jar",
+  "size": 200617
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\FBBIK\\Holding Hands.unity",
+  "size": 199633
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\Meshes\\HC_Dummy.fbx",
+  "size": 199308
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\MMFeedbacksDemo\\Models\\Background\\Background.fbm\\checker.tga",
+  "size": 196652
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Textures\\Wallpapers\\Wallpaper 15.png",
+  "size": 194456
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Demos\\MMDebugMenu\\MMDebugMenu.unity",
+  "size": 193774
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\Music\\Moon Drops.mp3",
+  "size": 192987
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Objects\\Cash8.wav",
+  "size": 190738
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Objects\\Cash8.wav",
+  "size": 190738
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Textures\\wip\\Rocks21_AO.png",
+  "size": 189524
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Impacts\\BulletCrack2.wav",
+  "size": 188238
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Impacts\\BulletCrack2.wav",
+  "size": 188238
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Textures\\Metal03_col.png",
+  "size": 186910
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\Shared Demo Assets\\Characters\\Viking\\Viking Humanoid.FBX",
+  "size": 186112
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Tools\\MMVFX\\MMBrushes\\MMBrush1.png",
+  "size": 186025
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\PuppetMaster\\_Integration\\Final-IK\\_DEMOS\\AimIK.unity",
+  "size": 185818
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Fonts\\Flavors\\Flavors-Regular.ttf",
+  "size": 184724
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\Assets\\Interaction Animations\\Door\\Door Open.anim",
+  "size": 184686
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\PuppetMaster\\_DEMOS\\Prop.unity",
+  "size": 184422
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\Textures\\HC_WoodCrate.psd",
+  "size": 182830
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Textures\\ChristmasTreeOrnament01_col.png",
+  "size": 182805
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Textures\\Chip03_col.png",
+  "size": 182418
+ },
+ {
+  "path": "Assets\\ThirdParty\\Joystick Pack\\Documentaion.pdf",
+  "size": 181873
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Impacts\\Glass3.wav",
+  "size": 181866
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Impacts\\Glass3.wav",
+  "size": 181866
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Textures\\Tiles31_nrm.png",
+  "size": 181645
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Icons&Objects\\HC_CrossedSwords_Outline.psd",
+  "size": 181390
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Textures\\Tiles31_col.png",
+  "size": 181274
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Textures\\PaintedMetal02_met.png",
+  "size": 180318
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\Music\\Experiment X.mp3",
+  "size": 178027
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Impacts\\BulletCrack3.wav",
+  "size": 178014
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Impacts\\BulletCrack3.wav",
+  "size": 178014
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI Placeholders\\View - GDPR.prefab",
+  "size": 177469
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Currency\\HC_TwoDollarsPacks.psd",
+  "size": 177147
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Objects\\Fireplace2.wav",
+  "size": 177136
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Objects\\Fireplace1.wav",
+  "size": 177136
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Objects\\Fireplace2.wav",
+  "size": 177136
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Objects\\Fireplace1.wav",
+  "size": 177136
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Common\\Documentation\\Documentation.html",
+  "size": 173037
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\FBBIK\\Kissing Rig.unity",
+  "size": 172185
+ },
+ {
+  "path": "Assets\\ThirdParty\\Graphy - Ultimate Stats Monitor\\Font\\Roboto\\Roboto-Regular.ttf",
+  "size": 171676
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\Fonts\\HC_Roboto_Regular.ttf",
+  "size": 171272
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Icons&Objects\\HC_DetectiveBadgeOutline.psd",
+  "size": 171132
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\Fonts\\HC_Roboto_Black.ttf",
+  "size": 171072
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\Biped IK\\Biped IK.unity",
+  "size": 170988
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Textures\\Wallpapers\\Wallpaper 4 Desaturated.png",
+  "size": 170825
+ },
+ {
+  "path": "Assets\\ThirdParty\\Graphy - Ultimate Stats Monitor\\Font\\Roboto\\Roboto-Bold.ttf",
+  "size": 170760
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Tools\\MMVFX\\MMRipple\\MMRippleWaves1NM.png",
+  "size": 170755
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\Fonts\\HC_Roboto_Bold.ttf",
+  "size": 170348
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Weapons\\SniperFire1.wav",
+  "size": 170274
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Weapons\\SniperFire1.wav",
+  "size": 170274
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\Demo\\DemoAssets\\HapticClipsDemo\\Sounds\\NVDice.wav",
+  "size": 170082
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\PuppetMaster\\_DEMOS\\Puppet Respawning.unity",
+  "size": 168031
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\PuppetMaster\\_Integration\\Final IK (Unity 2017.4.28f1, Final IK 2.0).unitypackage",
+  "size": 167730
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\PuppetMaster\\_DEMOS\\Killing.unity",
+  "size": 167442
+ },
+ {
+  "path": "Assets\\OPS\\Editor\\Plugins\\Mono.Cecil\\OPS.Mono.Cecil.Pdb.pdb",
+  "size": 167424
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\PuppetMaster\\_DEMOS\\Puppet.unity",
+  "size": 166705
+ },
+ {
+  "path": "Assets\\_Content\\Prefab\\_old\\Char_Full Root.prefab",
+  "size": 166606
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Textures\\ChristmasTreeOrnament01_nrm.png",
+  "size": 166463
+ },
+ {
+  "path": "Assets\\OPS\\Obfuscator\\Editor\\Plugins\\OPS.Obfuscator.Editor.pdb",
+  "size": 164376
+ },
+ {
+  "path": "Assets\\Doozy\\Editor\\Nody\\Images",
+  "size": 163840
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Icons&Objects\\HC_VideoIcon.png",
+  "size": 163004
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\PuppetMaster\\_Integration\\Final-IK\\_DEMOS\\Ragdoll Aiming.unity",
+  "size": 162674
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Textures\\Tiles33_col.png",
+  "size": 162362
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\Music\\Quantum Motion.mp3",
+  "size": 161347
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\SoundFX\\Crumbling1.wav",
+  "size": 159330
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\SoundFX\\Crumbling1.wav",
+  "size": 159330
+ },
+ {
+  "path": "Assets\\Plugins\\Android\\androidx.core.core-ktx-1.3.2.aar",
+  "size": 159009
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\VRIK\\VRIK (Calibration).unity",
+  "size": 158961
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Textures\\Chip03_nrm.png",
+  "size": 158346
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\PuppetMaster\\_DEMOS\\Hanging.unity",
+  "size": 158246
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\PuppetMaster\\_DEMOS\\X-Boarding.unity",
+  "size": 158193
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\PuppetMaster\\_DEMOS\\Assets\\FX\\Bone Splinters\\Bone Splinters.prefab",
+  "size": 157192
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\PuppetMaster\\_DEMOS\\Assets\\FX\\Blood\\Blood 1.prefab",
+  "size": 157176
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Selection\\05    TransformRelative.unity",
+  "size": 155594
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\PuppetMaster\\_DEMOS\\Assets\\Characters\\Cowboy\\CowboyPuppet.FBX",
+  "size": 155344
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\Demo\\DemoAssets\\HapticClipsDemo\\Sounds\\NVDrumsLoop.wav",
+  "size": 154214
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch\\Examples\\10       Block.unity",
+  "size": 153790
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Demos\\MMBezierLineRenderer\\MMBezierLineRenderer.unity",
+  "size": 153669
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\Shared Demo Assets\\Characters\\Angry Bots Generic\\Mine Bot Walk Forward.FBX",
+  "size": 153664
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Tools\\MMVFX\\MMNoise\\MMCloudsNoise.png",
+  "size": 153560
+ },
+ {
+  "path": "Assets\\OPS\\Editor\\Plugins\\OPS.Assets.Editor\\OPS.Assets.Editor.pdb",
+  "size": 153088
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Objects\\Book3.wav",
+  "size": 152666
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Objects\\Book3.wav",
+  "size": 152666
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Animations\\E4\\E4 - Nody Artwork - Animation.anim",
+  "size": 152027
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Impacts\\Glass1.wav",
+  "size": 149810
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Impacts\\Glass1.wav",
+  "size": 149810
+ },
+ {
+  "path": "Assets\\Plugins\\Demigiant\\DemiLib\\Core\\Editor\\DemiEditor.xml",
+  "size": 149569
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\FBBIK\\Interaction Walls.unity",
+  "size": 149324
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\PuppetMaster\\_DEMOS\\Basic.unity",
+  "size": 147622
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\PuppetMaster\\_DEMOS\\IK Before Physics (Animator IK).unity",
+  "size": 147440
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\FBBIK\\Driving.unity",
+  "size": 147363
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\PuppetMaster\\_DEMOS\\Falling.unity",
+  "size": 146562
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\InputIcons\\HC_FingerIcon_NoOutline.psd",
+  "size": 146456
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\PuppetMaster\\_DEMOS\\Partial Pinning.unity",
+  "size": 146217
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\PuppetMaster\\_DEMOS\\Scaling.unity",
+  "size": 145754
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Weapons\\DistanceGunShot2.wav",
+  "size": 145448
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Weapons\\DistanceGunShot2.wav",
+  "size": 145448
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Prefabs\\Popups\\E11 - Popup 2.prefab",
+  "size": 144361
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Currency\\HC_SingleDollarsPack.psd",
+  "size": 143534
+ },
+ {
+  "path": "Assets\\Plugins\\Demigiant\\DOTweenPro Examples\\DOTweenAnimation_Advanced.unity",
+  "size": 143035
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\02    Spawn.unity",
+  "size": 142098
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Textures\\Tiles33_rgh.png",
+  "size": 141766
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Tools\\MMVFX\\MMNoise\\MMBrushNoise.png",
+  "size": 140650
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch\\Examples\\11       Double.unity",
+  "size": 138717
+ },
+ {
+  "path": "Assets\\_Content\\Prefab\\UI\\SkinUi\\SkinUi.prefab",
+  "size": 138552
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch\\Examples\\09    Spawn.unity",
+  "size": 137791
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Tools\\MMVFX\\MMRipple\\MMRippleCircle3NM.png",
+  "size": 137250
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\Music\\Relaxin Jazz Loop.mp3",
+  "size": 136790
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\PuppetMaster\\_DEMOS\\Assets\\Prefabs\\Pilot Root.prefab",
+  "size": 135958
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\FBBIK\\Head Effector (Hand Controllers).unity",
+  "size": 134813
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Tools\\MMVFX\\MMRipple\\MMRippleCircle2NM.png",
+  "size": 134499
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Textures\\Tiles67_AO.png",
+  "size": 133226
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Sounds\\Kit\\MMSequencingBass2.wav",
+  "size": 132820
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Drag\\DropDestroyCount.unity",
+  "size": 132790
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Textures\\Facade02_col.png",
+  "size": 132680
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\SoundFX\\CarScreech1.wav",
+  "size": 132544
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\SoundFX\\CarScreech1.wav",
+  "size": 132544
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\PuppetMaster\\PuppetMaster Change Log.pdf",
+  "size": 131919
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Icons&Objects\\HC_Ribbon.psd",
+  "size": 131897
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Drag\\DropDestroy.unity",
+  "size": 131744
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\Shared Demo Assets\\Characters\\Angry Bots Generic\\Mine Bot Idle.FBX",
+  "size": 130576
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\FBBIK\\Hit Reaction.unity",
+  "size": 129946
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Icons&Objects\\HC_CrossedSwords.psd",
+  "size": 126926
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\SoundFX\\Boost1.wav",
+  "size": 126826
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\SoundFX\\Boost1.wav",
+  "size": 126826
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Common\\Examples\\Fonts\\VarelaRound-Regular.ttf",
+  "size": 125312
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Textures\\ChristmasTreeOrnament01_rgh.png",
+  "size": 125271
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\PuppetMaster\\_DEMOS\\Assets\\FX\\Blood\\Blood 1.png",
+  "size": 125004
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Tools\\MMVFX\\MMNoise\\MMPerlinNoise.png",
+  "size": 124680
+ },
+ {
+  "path": "Assets\\_Content\\2D\\Icons\\AppIcon\\AppIcon_final.png",
+  "size": 123582
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Textures\\Carpet05_rgh.png",
+  "size": 123354
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\MMFeedbacksDemo\\Prefabs\\FeedbackDemoSparks.prefab",
+  "size": 122974
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Objects\\Cash2.wav",
+  "size": 122934
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Objects\\Cash2.wav",
+  "size": 122934
+ },
+ {
+  "path": "Assets\\OPS\\Editor\\Plugins\\Mono.Cecil\\OPS.Mono.Cecil.Mdb.pdb",
+  "size": 122368
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Sounds\\Kit\\MMSequencingCymbal1.wav",
+  "size": 122148
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\MMFeedbacksDemo\\Prefabs\\FeedbackDemoMiniSpheresFX.prefab",
+  "size": 121734
+ },
+ {
+  "path": "Assets\\OPS\\Plugins\\Json\\OPS.Serialization.Json.pdb",
+  "size": 120320
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Nature\\CreatureRoar1.wav",
+  "size": 120184
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Nature\\CreatureRoar1.wav",
+  "size": 120184
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\FBBIK\\Carry Box.unity",
+  "size": 119392
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\PuppetMaster\\_DEMOS\\Assets\\Prefabs\\Dummy Root.prefab",
+  "size": 119177
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Icons&Objects\\HC_LocationPoint.psd",
+  "size": 119062
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\PuppetMaster\\_Integration\\Kinematic Character Controller (Unity 2018.3.5f1, KKC v 3.2.1).unitypackage",
+  "size": 118910
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\SimpleShapes\\HC_CircleDashed.psd",
+  "size": 118355
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Music\\Cymbal2.wav",
+  "size": 118074
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Music\\Cymbal2.wav",
+  "size": 118074
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Selection\\04 DragSelect.unity",
+  "size": 116880
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Tools\\MMVFX\\MMRipple\\MMRipple.prefab",
+  "size": 116697
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Textures\\Misc\\Blast.png",
+  "size": 116605
+ },
+ {
+  "path": "Assets\\Doozy\\Editor\\Nody\\Skins\\LightSkin.guiskin",
+  "size": 116530
+ },
+ {
+  "path": "Assets\\Doozy\\Editor\\Nody\\Skins\\DarkSkin.guiskin",
+  "size": 116109
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Selection\\08    Dotted.unity",
+  "size": 115332
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Tools\\MMVFX\\MMBrushes\\MMBrush5.png",
+  "size": 115182
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Icons&Objects\\HC_HPBar02.psd",
+  "size": 115152
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Tools\\MMVFX\\MMRipple\\MMRippleSpiral2NM.png",
+  "size": 114974
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\FBBIK\\First Person Shooter (Recoil).unity",
+  "size": 114456
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\Sounds\\HC_Bounce.wav",
+  "size": 113976
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Textures\\Tiles65_AO.png",
+  "size": 113788
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Demos\\MMPrototypeTextures\\MMPrototypeTexturesDemo\\ReflectionProbe-0.exr",
+  "size": 113753
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Icons&Objects\\HC_ComicsButtonsPack.psd",
+  "size": 113585
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\Demo\\_Common\\Fonts\\RobotoMono-Light.ttf",
+  "size": 113488
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Buttons\\HC_RoundedShadow.psd",
+  "size": 113356
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Prefabs\\Effects\\ConfettiRain.prefab",
+  "size": 113156
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Textures\\Wallpapers\\Wallpaper 13.png",
+  "size": 112716
+ },
+ {
+  "path": "Assets\\_Content\\2D\\Logos\\AzurXLootgrounds_fullwhite.png",
+  "size": 112603
+ },
+ {
+  "path": "Assets\\_Content\\2D\\Logos\\AzurXLootgroundsFEAT_fullwhite.png",
+  "size": 112603
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\FBBIK\\First Person Shooter.unity",
+  "size": 112539
+ },
+ {
+  "path": "Assets\\TextMesh Pro\\Sprites\\EmojiOne.png",
+  "size": 112319
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Tools\\MMVFX\\MMRipple\\MMRippleBubble1NM.png",
+  "size": 112290
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\PuppetMaster\\_Integration\\Final-IK\\_DEMOS\\IK After Physics (Final IK).unity",
+  "size": 111905
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\PuppetMaster\\_Integration\\Final-IK\\_DEMOS\\IK Before Physics (Final IK).unity",
+  "size": 111800
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\FBBIK\\Two Handed Prop.unity",
+  "size": 111622
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Music\\Cymbal3.wav",
+  "size": 111492
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Music\\Cymbal3.wav",
+  "size": 111492
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Icons&Objects\\HC_CrossOutline.psd",
+  "size": 111316
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Selection\\07 SelectionBox.unity",
+  "size": 109997
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\FBBIK\\Ragdoll Utility.unity",
+  "size": 109803
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\FBBIK\\Third Person Shooter (Recoil).unity",
+  "size": 109763
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Textures\\Carpet06_rgh.png",
+  "size": 109727
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\Demo\\_Common\\Fonts\\RobotoMono-Bold.ttf",
+  "size": 109500
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\Demo\\_Common\\Fonts\\RobotoMono-Medium.ttf",
+  "size": 109292
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Tools\\MMVFX\\MMRipple\\MMRippleSaw1NM.png",
+  "size": 109260
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\Demo\\_Common\\Fonts\\RobotoMono-Regular.ttf",
+  "size": 109212
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Buttons\\HC_Cartoony_01.psd",
+  "size": 108948
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Weapons\\ShotgunFire1.wav",
+  "size": 108938
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Weapons\\ShotgunFire1.wav",
+  "size": 108938
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\FBBIK\\Third Person Shooter.unity",
+  "size": 108422
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\SoundFX\\CarEngine2.haptic",
+  "size": 107725
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\SoundFX\\CarEngine2.haptic",
+  "size": 107725
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Textures\\Misc\\Glow02.png",
+  "size": 107710
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Line\\08    Under.unity",
+  "size": 106790
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Icons&Objects\\HC_info_icon_color.psd",
+  "size": 106335
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Weapons\\DistanceGunShot1.wav",
+  "size": 106286
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Weapons\\DistanceGunShot1.wav",
+  "size": 106286
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Animations\\E7\\E7 - World - Animation.anim",
+  "size": 105966
+ },
+ {
+  "path": "Assets\\_Content\\2D\\Icons\\AppIcon\\AppIcon_Bake.png",
+  "size": 105944
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Demos\\MMControls\\Sprites\\MMControlsDemoSpritesheet.png",
+  "size": 105880
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\VRIK\\VRIK (Hit Reaction).unity",
+  "size": 105638
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Demos\\MMControls\\MMControlsDemo.unity",
+  "size": 104968
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Tools\\MMVFX\\MMRipple\\MMRippleCircle1NM.png",
+  "size": 104732
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Weapons\\DistanceGunShot3.wav",
+  "size": 104704
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Weapons\\DistanceGunShot3.wav",
+  "size": 104704
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Icons&Objects\\HC_Cross.psd",
+  "size": 104679
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Fonts\\Codystar\\Codystar-Regular.ttf",
+  "size": 104664
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Tools\\MMVFX\\MMRipple\\MMRippleSpiral1NM.png",
+  "size": 104319
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\Fonts\\HC_OpenSans_Bold.ttf",
+  "size": 104120
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Fonts\\Quicksand\\Quicksand-Light.ttf",
+  "size": 103744
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\FBBIK\\Body Tilt.unity",
+  "size": 103560
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Textures\\Misc\\LightRay02.png",
+  "size": 103502
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\Shared Demo Assets\\Props\\MP-40\\MP-40.FBX",
+  "size": 102976
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Tools\\MMVFX\\MMBrushes\\MMBrush4.png",
+  "size": 102762
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Fonts\\Quicksand\\Quicksand-Bold.ttf",
+  "size": 102704
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Impacts\\Wood1.wav",
+  "size": 102350
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Impacts\\Wood1.wav",
+  "size": 102350
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Fonts\\Quicksand\\Quicksand-Regular.ttf",
+  "size": 101928
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Impacts\\Glass2.wav",
+  "size": 101910
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Impacts\\Glass2.wav",
+  "size": 101910
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Fonts\\Quicksand\\Quicksand-Medium.ttf",
+  "size": 101136
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\FBBIK\\Recoil.unity",
+  "size": 99888
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Fonts\\Codystar\\Codystar-Light.ttf",
+  "size": 99652
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Icons&Objects\\HC_HPBar01.psd",
+  "size": 98760
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Line\\12    Under.unity",
+  "size": 98620
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Tools\\MMVFX\\MMRipple\\MMRippleSaw2NM.png",
+  "size": 98576
+ },
+ {
+  "path": "Assets\\Plugins\\Demigiant\\DemiLib\\Core\\Editor\\Imgs",
+  "size": 98304
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Textures\\Fabric09_mask1.png",
+  "size": 98262
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Backgrounds\\HC_Panel01.psd",
+  "size": 97965
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Textures\\Misc\\Orb02.png",
+  "size": 97937
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\VRIK\\VRIK (Moving Platform Controller).unity",
+  "size": 97611
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Tools\\MMVFX\\MMParticles\\MMParticlesWhirlwind.png",
+  "size": 97171
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\Shaders\\SubGraphs\\WindAddon.shadersubgraph",
+  "size": 97114
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\FBBIK\\Soccer Kick.unity",
+  "size": 96991
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Icons&Objects\\HC_DirectionMarker.psd",
+  "size": 96276
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\SwapBlocks2D.unity",
+  "size": 96204
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Impacts\\Wood3.wav",
+  "size": 96070
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Impacts\\Wood3.wav",
+  "size": 96070
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Prefabs\\Popups\\UIPopup - AllYourBase.prefab",
+  "size": 96053
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Icons&Objects\\HC_CheckOutline.psd",
+  "size": 96002
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\FBBIK\\Motion Absorb.unity",
+  "size": 95927
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\FBBIK\\Boxing.unity",
+  "size": 95670
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Fonts\\Oswald\\Oswald-SemiBold.ttf",
+  "size": 95272
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Fonts\\Bangers\\Bangers-Regular.ttf",
+  "size": 95220
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\FBBIK\\Penetration Avoidance.unity",
+  "size": 94979
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Weapons\\HeavyMachineGunFire1.wav",
+  "size": 94774
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Weapons\\HeavyMachineGunFire1.wav",
+  "size": 94774
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\VRIK\\VRIK (Grounder).unity",
+  "size": 94591
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Fonts\\Oswald\\Oswald-Medium.ttf",
+  "size": 94408
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Fonts\\Oswald\\Oswald-Bold.ttf",
+  "size": 94272
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\FBBIK\\Offset Effector.unity",
+  "size": 93516
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\Shaders\\SubGraphs\\ToonLightingModel.shadersubgraph",
+  "size": 93196
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Fonts\\Oswald\\Oswald-Regular.ttf",
+  "size": 93132
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Sounds\\Kit\\MMSequencingCymbal3.wav",
+  "size": 92648
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\VRIK\\VRIK (Animated Locomotion).unity",
+  "size": 92009
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\VRIK\\VRIK (Moving Platform).unity",
+  "size": 91781
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Fonts\\Oswald\\Oswald-Light.ttf",
+  "size": 91664
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\Shaders\\Glass.shadergraph",
+  "size": 91632
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Fonts\\Oswald\\Oswald-ExtraLight.ttf",
+  "size": 91112
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\VRIK\\VRIK (Twist Relaxers).unity",
+  "size": 90424
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\Aim IK\\Aim Weapon.unity",
+  "size": 90269
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\Shared Demo Assets\\Characters\\Dummy\\Prefabs\\Dummy Ragdoll (Configurable Joints).prefab",
+  "size": 90197
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\Shaders\\SubGraphs\\ToonShading.shadersubgraph",
+  "size": 89745
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Tools\\MMVFX\\MMParticles\\MMParticlesStorm.png",
+  "size": 89543
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\Aim IK\\AimIK Pole.unity",
+  "size": 89268
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Objects\\Book2.wav",
+  "size": 89222
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Objects\\Book1.wav",
+  "size": 89222
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Objects\\Book2.wav",
+  "size": 89222
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Objects\\Book1.wav",
+  "size": 89222
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Textures\\Misc\\Orb03.png",
+  "size": 89070
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Objects\\Woodsaw1.wav",
+  "size": 88936
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Objects\\Velcro2.wav",
+  "size": 88936
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Objects\\Velcro1.wav",
+  "size": 88936
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Objects\\Keys1.wav",
+  "size": 88936
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Objects\\Hammer3.wav",
+  "size": 88936
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Objects\\Hammer2.wav",
+  "size": 88936
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Objects\\Hammer1.wav",
+  "size": 88936
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Objects\\Flashlight2.wav",
+  "size": 88936
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Objects\\Flashlight1.wav",
+  "size": 88936
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Objects\\Woodsaw1.wav",
+  "size": 88936
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Objects\\Velcro2.wav",
+  "size": 88936
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Objects\\Velcro1.wav",
+  "size": 88936
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Objects\\Keys1.wav",
+  "size": 88936
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Objects\\Hammer3.wav",
+  "size": 88936
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Objects\\Hammer2.wav",
+  "size": 88936
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Objects\\Hammer1.wav",
+  "size": 88936
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Objects\\Flashlight2.wav",
+  "size": 88936
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Objects\\Flashlight1.wav",
+  "size": 88936
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\FBBIK\\Shoulder Rotator.unity",
+  "size": 88593
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Footsteps\\FootstepGrass2.wav",
+  "size": 88244
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Footsteps\\FootstepGrass1.wav",
+  "size": 88244
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Footsteps\\FootstepGrass2.wav",
+  "size": 88244
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Footsteps\\FootstepGrass1.wav",
+  "size": 88244
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\FBBIK\\Effector Offset.unity",
+  "size": 88104
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\Aim IK\\Second Hand On Gun.unity",
+  "size": 86712
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\Aim IK\\Aim Controller.unity",
+  "size": 85750
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Prefabs\\Popups\\E12 - Popup - Achievement.prefab",
+  "size": 85676
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\Baker\\Humanoid Baker (FBBIK).unity",
+  "size": 84330
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\Aim IK\\Terrain Offset.unity",
+  "size": 84211
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\PuppetMaster\\Gizmos\\BehaviourPuppet Icon.png",
+  "size": 84025
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\PuppetMaster\\Gizmos\\BehaviourFall Icon.png",
+  "size": 84025
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\VRIK\\VRIK (Basic Head & Hands Calibration).unity",
+  "size": 83979
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\Baker\\Humanoid Baker (AimIK).unity",
+  "size": 83967
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\PuppetMaster\\Gizmos\\PuppetMaster Icon.png",
+  "size": 83825
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Tools\\MMVFX\\MMNoise\\MMSimplexNoise.png",
+  "size": 83788
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\ApplicationUX\\Award1.wav",
+  "size": 83734
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\ApplicationUX\\Award1.wav",
+  "size": 83734
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Swipe\\06       Under.unity",
+  "size": 83431
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Textures\\WoodFloor20_AO.png",
+  "size": 83427
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Media\\Knob.DAE",
+  "size": 83400
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Tools\\MMVFX\\MMBrushes\\MMBrush3.png",
+  "size": 83393
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\RagdollManager\\Gizmos\\RagdollEditor Icon.png",
+  "size": 83315
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\RagdollManager\\Gizmos\\BipedRagdollCreator Icon.png",
+  "size": 83301
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\Finger Rig\\Finger Rig.unity",
+  "size": 82417
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\_Scenes\\E5 - Animated Button - Landscape - 2D.unity",
+  "size": 82048
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Textures",
+  "size": 81920
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Icons&Objects\\HC_ReturnIcon.psd",
+  "size": 81638
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\Assets\\Interaction Animations\\Door\\Door Close.anim",
+  "size": 81271
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Swipe\\10       Under.unity",
+  "size": 81129
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Prefabs\\Sliders\\Animated Slider Teal.prefab",
+  "size": 80757
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Prefabs\\Sliders\\Animated Slider Gray.prefab",
+  "size": 80749
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Prefabs\\Sliders\\Animated Slider Red.prefab",
+  "size": 80716
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Prefabs\\Sliders\\Animated Slider Purple.prefab",
+  "size": 80706
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Prefabs\\Sliders\\Animated Slider Yellow.prefab",
+  "size": 80661
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Prefabs\\Sliders\\Animated Slider Orange.prefab",
+  "size": 80661
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Prefabs\\Sliders\\Animated Slider Blue.prefab",
+  "size": 80659
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Objects\\Cash5.wav",
+  "size": 80462
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Objects\\Cash5.wav",
+  "size": 80462
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Weapons\\PistolLoad3.wav",
+  "size": 79496
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Weapons\\PistolLoad3.wav",
+  "size": 79496
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\Aim IK\\Aim Swing.unity",
+  "size": 78551
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\Aim IK\\Aim Boxing.unity",
+  "size": 77805
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Demos\\MMGizmos\\MMGizmoDemo.unity",
+  "size": 77685
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\Rotation Limits\\Turret.unity",
+  "size": 76570
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch\\Examples\\25       Isolate.unity",
+  "size": 76531
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch\\Examples\\17    Transform Relative.unity",
+  "size": 76499
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch\\Examples\\24    Transform Relative.unity",
+  "size": 76434
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch\\Examples\\20    Transform Relative.unity",
+  "size": 76419
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\Look At IK\\LookAt Controller.unity",
+  "size": 76206
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\Limb IK\\LimbIK Bend Goal.unity",
+  "size": 75598
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI Placeholders\\Panel - ClaimReward.prefab",
+  "size": 75387
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Demos\\MMFollowTarget\\MMFollowTargetDemo.unity",
+  "size": 75341
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Tools\\MMVFX\\MMRipple\\MMRippleSquare1NM.png",
+  "size": 74817
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Fonts\\Anton\\Anton-Regular.ttf",
+  "size": 74560
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\Scene\\DefaultScene.unity",
+  "size": 74545
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Weapons\\PistolFire3.wav",
+  "size": 74328
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Weapons\\PistolFire3.wav",
+  "size": 74328
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Impacts\\Concrete3.wav",
+  "size": 74310
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Impacts\\Concrete3.wav",
+  "size": 74310
+ },
+ {
+  "path": "Assets\\_Content\\Scenes\\icons.unity",
+  "size": 74223
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Weapons\\HeavyMachineGunLoad1.wav",
+  "size": 74182
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Weapons\\HeavyMachineGunLoad1.wav",
+  "size": 74182
+ },
+ {
+  "path": "Assets\\_Content\\2D\\Logos\\Azur_white.png",
+  "size": 74063
+ },
+ {
+  "path": "Assets\\_Content\\2D\\Logos\\Azur_fullwhite.png",
+  "size": 74063
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Fonts\\Crafty_Girls\\CraftyGirls-Regular.ttf",
+  "size": 73888
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\14    Under.unity",
+  "size": 73820
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Selection\\02 Selected Time.unity",
+  "size": 73806
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Music\\Tom2.wav",
+  "size": 73552
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Music\\Tom2.wav",
+  "size": 73552
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\Leg IK\\Leg IK.unity",
+  "size": 73498
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\FBBIK\\Bomb.unity",
+  "size": 73375
+ },
+ {
+  "path": "Assets\\_Content\\2D\\Logos\\Lootgrounds_full.png",
+  "size": 73307
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Fonts\\Permanent_Marker\\PermanentMarker-Regular.ttf",
+  "size": 73276
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Sounds\\Kit\\MMSequencingBass3.wav",
+  "size": 73196
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Canvas\\12       Required Tag.unity",
+  "size": 73176
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Swipe\\08       Under.unity",
+  "size": 72703
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\Baker\\Humanoid Baker (LimbIK).unity",
+  "size": 72620
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Tools\\MMVFX\\MMBrushes\\MMBrush0.png",
+  "size": 72572
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Weapons\\ShotgunLoad1.wav",
+  "size": 72284
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Weapons\\ShotgunLoad1.wav",
+  "size": 72284
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Sounds\\Kit\\MMSequencingNote1.wav",
+  "size": 71980
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Sounds\\Kit\\MMSequencingTom5.wav",
+  "size": 71884
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\Shared Demo Assets\\Characters\\Dummy\\Prefabs\\Dummy Ragdoll (Character Joints).prefab",
+  "size": 71534
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\PressureScale.unity",
+  "size": 71337
+ },
+ {
+  "path": "Assets\\Plugins\\Android\\com.google.android.gms.play-services-tasks-18.0.1.aar",
+  "size": 71273
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Music\\Tom1.wav",
+  "size": 71072
+ },
+ {
+  "path": "Assets\\Plugins\\ByteGame\\com.bytedance.starksdk\\DefaultTemplate\\backgroundlandscape.png",
+  "size": 71072
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Music\\Tom1.wav",
+  "size": 71072
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Sounds\\Kit\\MMSequencingTom2.wav",
+  "size": 71012
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Selection\\03    Action.unity",
+  "size": 70540
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI Placeholders\\UIButton - RewardedAd02.prefab",
+  "size": 69619
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\Baker\\_DEMOS\\Humanoid Baker.unity",
+  "size": 69613
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Icons&Objects\\HC_AimPoint.psd",
+  "size": 69502
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Textures\\Chip03_met.png",
+  "size": 69216
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Weapons\\ShotgunShell1.wav",
+  "size": 68778
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Weapons\\ShotgunShell1.wav",
+  "size": 68778
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Textures\\Fabric09_AO.png",
+  "size": 68761
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\MMFeedbacksDemo\\Models\\MMBurger.fbx",
+  "size": 68652
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Impacts\\Wood2.wav",
+  "size": 68614
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Impacts\\Wood2.wav",
+  "size": 68614
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Currency\\HC_CoinFlipAtlas.png",
+  "size": 68605
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Camera\\17    Rigidbody.unity",
+  "size": 67967
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Selection\\01 Reselect Count.unity",
+  "size": 67909
+ },
+ {
+  "path": "Assets\\Plugins\\Android\\androidx.activity.activity-1.2.0.aar",
+  "size": 67568
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Tools\\MMVFX\\MMPalette\\MMLowPolyPalette.png",
+  "size": 67404
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI Placeholders\\UIButton - RewardedAd01.prefab",
+  "size": 67297
+ },
+ {
+  "path": "Assets\\Plugins\\Demigiant\\DOTween\\DOTween.dll.mdb",
+  "size": 67269
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Camera\\08    Center.unity",
+  "size": 67214
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\FBBIK\\Inertia.unity",
+  "size": 67046
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\SimpleShapes\\HC_CircleOutline_Black_64.psd",
+  "size": 66863
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\SimpleShapes\\HC_CircleOutline_Black_256.psd",
+  "size": 66863
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Camera\\16 Freeflight.unity",
+  "size": 66325
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\MMFeedbacksDemo\\Camera\\Gizmos\\Cinemachine\\cm_logo_lg.png",
+  "size": 66152
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Icons&Objects\\HC_Sparkle.png",
+  "size": 65807
+ },
+ {
+  "path": "Assets\\_Content\\2D\\Logos\\Lootgrounds_white.png",
+  "size": 65647
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Objects",
+  "size": 65536
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Scripts",
+  "size": 65536
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Icons&Objects",
+  "size": 65536
+ },
+ {
+  "path": "Assets\\Plugins\\Android",
+  "size": 65536
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Objects",
+  "size": 65536
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\MMFeedbacks\\Feedbacks\\Legacy",
+  "size": 65536
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\MMFeedbacks\\Feedbacks",
+  "size": 65536
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI Placeholders\\UIButton - Simple01.prefab",
+  "size": 65008
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\Shaders\\Toon_Wind.shadergraph",
+  "size": 64947
+ },
+ {
+  "path": "Assets\\Plugins\\Demigiant\\DemiLib\\Core\\Editor\\DemiEditor.dll.mdb",
+  "size": 64903
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Camera\\12    Snap.unity",
+  "size": 64620
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Footsteps\\FootstepGrass3.wav",
+  "size": 64428
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Footsteps\\FootstepGrass3.wav",
+  "size": 64428
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\Shaders\\SubGraphs\\ToonShading_noAddLights.shadersubgraph",
+  "size": 64331
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Follow\\02    Under.unity",
+  "size": 64208
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Camera\\Conflicting Controls.unity",
+  "size": 63976
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Currency\\HC_CoinIconShiny_softshadow.psd",
+  "size": 63950
+ },
+ {
+  "path": "Assets\\Plugins\\Android\\androidx.appcompat.appcompat-resources-1.1.0.aar",
+  "size": 63726
+ },
+ {
+  "path": "Assets\\_Content\\2D\\Logos\\Azur_black.png",
+  "size": 63223
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Tools\\MMVFX\\MMParticles\\MMParticlesExplosion.png",
+  "size": 62956
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Buttons\\HC_RoundedOutlineFull_Green.psd",
+  "size": 62924
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Follow\\06 Chase Rigidbody2D.unity",
+  "size": 62833
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Drag\\14    Snap.unity",
+  "size": 62818
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Textures\\Misc\\SpriteGlow.png",
+  "size": 62613
+ },
+ {
+  "path": "Assets\\Plugins\\Android\\androidx.browser.browser-1.0.0.aar",
+  "size": 62313
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\Shaders\\SubGraphs\\ToonSpecular.shadersubgraph",
+  "size": 62218
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Buttons\\HC_RoundedOutlineFull_Red.psd",
+  "size": 62040
+ },
+ {
+  "path": "Assets\\ThirdParty\\NaughtyAttributes\\Samples\\DemoScene\\DemoScene.unity",
+  "size": 61960
+ },
+ {
+  "path": "Assets\\GUI PRO Kit - Casual Game\\ResourcesData\\Sprite\\Demo\\Demo_Character\\Character_Sample05_m.png",
+  "size": 61723
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Buttons\\HC_RoundedOutlineFull_Yellow.psd",
+  "size": 61642
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_Integration\\VRIK Photon2 Demo (Unity 2017.4.28f1, Oculus or SteamVR Integration, PUN 2.20.2).unitypackage",
+  "size": 61287
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Weapons\\PistolFire1.wav",
+  "size": 61186
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Weapons\\PistolFire1.wav",
+  "size": 61186
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\Demo\\DemoAssets\\RegularPresetsDemo\\Sprites\\RegularPresetsIcons.png",
+  "size": 61068
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\Shaders\\SubGraphs\\WaterNoise.shadersubgraph",
+  "size": 60956
+ },
+ {
+  "path": "Assets\\OPS\\Editor\\Plugins\\Mono.Cecil\\OPS.Mono.Cecil.Rocks.pdb",
+  "size": 60928
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\13 Translate Rigidbody2D.unity",
+  "size": 60387
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\Assets\\Interaction Animations\\Cigarette\\Cigarette Put Out.anim",
+  "size": 59782
+ },
+ {
+  "path": "Assets\\OPS\\Editor\\Plugins\\OPS.Assets.Editor\\OPS.Assets.Editor.xml",
+  "size": 59687
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch\\Examples\\20    Destroy.unity",
+  "size": 59641
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Common\\Examples\\Meshes\\RoundedCube.obj",
+  "size": 59513
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Drag\\11    Under.unity",
+  "size": 59436
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch\\Examples\\13 Transform.unity",
+  "size": 59328
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch\\Examples\\14    Relative.unity",
+  "size": 58984
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Camera\\15    Tap Look.unity",
+  "size": 58758
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Selection\\06    WithinRange.unity",
+  "size": 58439
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\Fonts\\HC_LuckiestGuy_Regular.ttf",
+  "size": 58292
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Tools\\MMVFX\\MMParticles\\MMParticlesSmoke.png",
+  "size": 58095
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Fonts\\Luckiest_Guy\\LuckiestGuy-Regular.ttf",
+  "size": 57940
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Camera\\21       Constrain.unity",
+  "size": 57423
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Animations\\E7\\E7 - Camera - Loop Animation.anim",
+  "size": 57009
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\Sounds\\HC_Tap_01.wav",
+  "size": 56918
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch\\Examples\\21 Tap To Toggle.unity",
+  "size": 56874
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch\\Examples\\16 Tap To Select.unity",
+  "size": 56857
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Canvas\\03    Swipe Move.unity",
+  "size": 56769
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch\\Examples\\23 Press To Select.unity",
+  "size": 56756
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Fonts\\Secular_One\\SecularOne-Regular.ttf",
+  "size": 56640
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch\\Examples\\19    Limit = Deselect First.unity",
+  "size": 56542
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch\\Examples\\18    Limit = Stop At Max.unity",
+  "size": 56491
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Canvas\\10       Drop.unity",
+  "size": 56265
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Camera\\14    Move.unity",
+  "size": 55710
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\12    Under.unity",
+  "size": 55471
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Fonts\\Megrim\\Megrim.ttf",
+  "size": 55248
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Impacts\\Body1.wav",
+  "size": 55176
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Impacts\\Body1.wav",
+  "size": 55176
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch\\Examples\\15 Selectable.unity",
+  "size": 55116
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Tools\\MMVFX\\MMParticles\\MMParticlesBlackSun.png",
+  "size": 55032
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\Shaders\\Toon.shadergraph",
+  "size": 54920
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Drag\\13 DragUnderAlongPlane.unity",
+  "size": 54876
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Camera\\07       Collision.unity",
+  "size": 54716
+ },
+ {
+  "path": "Assets\\OPS\\Obfuscator\\License.pdf",
+  "size": 54565
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Textures\\Misc\\AuroraVertical.png",
+  "size": 54446
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\PuppetMaster\\_Integration\\UMA2 (Unity 2019.4.28f1, UMA 2.12).unitypackage",
+  "size": 54420
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Selection\\09 Pickable.unity",
+  "size": 54249
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Canvas\\09    Selectable.unity",
+  "size": 54075
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Sounds\\Kit\\MMSequencingNote3.wav",
+  "size": 53932
+ },
+ {
+  "path": "Assets\\_Content\\2D\\Logos\\Lootgrounds_black.png",
+  "size": 53930
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Objects\\Coin1.wav",
+  "size": 53854
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Objects\\Coin1.wav",
+  "size": 53854
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Canvas\\11    Destroy If Blocked.unity",
+  "size": 53843
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Selection\\10    Down.unity",
+  "size": 53573
+ },
+ {
+  "path": "Assets\\Plugins\\Android\\androidx.viewpager.viewpager-1.0.0.aar",
+  "size": 53513
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\PuppetMaster\\_DEMOS\\Assets\\Humanoid Controllers\\Humanoid Third Person Puppet.controller",
+  "size": 53107
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Icons&Objects\\HC_HitDirectionIndicator.psd",
+  "size": 52815
+ },
+ {
+  "path": "Assets\\GUI PRO Kit - Simple Casual\\Sprite\\Component\\Icon_ItemIcons_(x2)\\ItemIcons_256\\itemicon_coin_gold_dollar.png",
+  "size": 52735
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Buttons\\HC_RoundedOutlineInnerShadow.psd",
+  "size": 52630
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_Integration\\UMA (Unity 2017.4.28f1, UMA 2.8.1).unitypackage",
+  "size": 52624
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Slingshot.unity",
+  "size": 52597
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Music\\Kick2.wav",
+  "size": 52410
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Music\\Kick2.wav",
+  "size": 52410
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Dial\\06       0 to 1.unity",
+  "size": 52359
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Canvas\\06       DPad.unity",
+  "size": 52003
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Canvas\\08 Drag To Spawn.unity",
+  "size": 51887
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Textures\\Misc\\Glow01.png",
+  "size": 51744
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch\\Examples\\07    Direction 8.unity",
+  "size": 51729
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Follow\\05    Plane.unity",
+  "size": 51295
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Icons&Objects\\HC_HumanIcon_Outline.psd",
+  "size": 51209
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\05    Isolate.unity",
+  "size": 50942
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Dial\\05    Angle.unity",
+  "size": 50938
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Dial\\04    Trigger.unity",
+  "size": 50807
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Impacts\\Punch1.wav",
+  "size": 50382
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Impacts\\Punch1.wav",
+  "size": 50382
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Selection\\11    Press.unity",
+  "size": 50163
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Canvas\\15 Swipe Direction Spawn.unity",
+  "size": 50101
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Camera\\23          Map.unity",
+  "size": 49841
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Fonts\\Monoton\\Monoton-Regular.ttf",
+  "size": 49764
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Camera\\13 First Person.unity",
+  "size": 49189
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Shape\\01 ShapeDetector.unity",
+  "size": 48920
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\SFX\\Alerts\\Select Menu Ding.mp3",
+  "size": 48756
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Textures\\Misc\\Ring.png",
+  "size": 48696
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Impacts\\CarCrash1.wav",
+  "size": 47908
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Impacts\\CarCrash1.wav",
+  "size": 47908
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Icons&Objects\\HC_RestartIcon.psd",
+  "size": 47771
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\Demo\\DemoAssets\\HapticClipsDemo\\Sprites\\NVPresetsIcons.png",
+  "size": 47767
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Textures\\Fabric09_mask2.png",
+  "size": 47545
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Follow\\03    Waypoints.unity",
+  "size": 47402
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Textures\\Artwork\\Artwork - Nody Mesh.png",
+  "size": 47381
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Textures\\Misc\\FireSpikes.png",
+  "size": 47369
+ },
+ {
+  "path": "Assets\\Plugins\\Android\\com.google.android.gms.play-services-appset-16.0.2.aar",
+  "size": 47215
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Nature\\Thunder2.haptic",
+  "size": 47154
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Nature\\Thunder2.haptic",
+  "size": 47154
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\Demo\\DemoAssets\\HapticClipsDemo\\Sounds\\NVTeleport.wav",
+  "size": 46998
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch\\Examples\\Media\\Circle.png",
+  "size": 46885
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Camera\\10       TopDown.unity",
+  "size": 46770
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Graphs\\E1 - Start.asset",
+  "size": 46522
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Camera\\22       Rotate.unity",
+  "size": 46435
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\ApplicationUX\\Hover1.wav",
+  "size": 46312
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\ApplicationUX\\Hover1.wav",
+  "size": 46312
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Camera\\06    Dolly.unity",
+  "size": 46267
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Swipe\\11 Finger Flick.unity",
+  "size": 46237
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Camera\\03       Wheel.unity",
+  "size": 46194
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Graphs\\E3 - Buttons Animations.asset",
+  "size": 46135
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Camera\\04       Relative.unity",
+  "size": 45959
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Buttons\\HC_RoundedOutline_Black.psd",
+  "size": 45764
+ },
+ {
+  "path": "Assets\\Plugins\\Demigiant\\DOTweenPro Examples\\DOTweenAnimation_Basics.unity",
+  "size": 45687
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\SFX\\Clicks\\Highpitched Compute 2.mp3",
+  "size": 45681
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_Integration\\VRIK Photon Demo (Unity 2017.4.28f1, Oculus Integration, PUN 1.103).unitypackage",
+  "size": 45670
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Nature\\RaininCar1.haptic",
+  "size": 45580
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Nature\\RaininCar1.haptic",
+  "size": 45580
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Camera\\20    Zoom.unity",
+  "size": 45569
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Camera\\09    Move.unity",
+  "size": 45490
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Swipe\\01 Finger Swipe.unity",
+  "size": 45424
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\SFX\\Alerts\\Magic Accordion Select.mp3",
+  "size": 45420
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Icons&Objects\\HC_BookmarkIcon.psd",
+  "size": 45275
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Impacts\\BulletMetal1.wav",
+  "size": 45268
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Impacts\\BulletMetal1.wav",
+  "size": 45268
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\GrabSpinThrow.unity",
+  "size": 45249
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\PuppetMaster\\_Integration\\UNet.unitypackage",
+  "size": 45096
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Camera\\02    Zoom.unity",
+  "size": 44861
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\SFX\\Clicks\\Highpitched Compute 1.mp3",
+  "size": 44847
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Objects\\Woodsaw3.wav",
+  "size": 44836
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Objects\\Woodsaw2.wav",
+  "size": 44836
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Objects\\Pen1.wav",
+  "size": 44836
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Objects\\Keys2.wav",
+  "size": 44836
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Objects\\Keyboard3.wav",
+  "size": 44836
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Objects\\Keyboard2.wav",
+  "size": 44836
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Objects\\Keyboard1.wav",
+  "size": 44836
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Objects\\Woodsaw3.wav",
+  "size": 44836
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Objects\\Woodsaw2.wav",
+  "size": 44836
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Objects\\Pen1.wav",
+  "size": 44836
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Objects\\Keys2.wav",
+  "size": 44836
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Objects\\Keyboard3.wav",
+  "size": 44836
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Objects\\Keyboard2.wav",
+  "size": 44836
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Objects\\Keyboard1.wav",
+  "size": 44836
+ },
+ {
+  "path": "Assets\\Doozy\\Editor\\Fonts\\Sansation-Light.ttf",
+  "size": 44804
+ },
+ {
+  "path": "Assets\\Doozy\\Editor\\Fonts\\Sansation-Bold.ttf",
+  "size": 44804
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Camera\\01 Orbit.unity",
+  "size": 44752
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\Shaders\\Toon_noAddLights.shadergraph",
+  "size": 44745
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Buttons\\HC_RoundedOutline.psd",
+  "size": 44586
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Camera\\05    Auto Rotate.unity",
+  "size": 44557
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Camera\\19 Sidescroll 2D.unity",
+  "size": 44548
+ },
+ {
+  "path": "Assets\\Doozy\\Editor\\Fonts\\Sansation-Regular.ttf",
+  "size": 44548
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Camera\\11    Swipe.unity",
+  "size": 44303
+ },
+ {
+  "path": "Assets\\Plugins\\Android\\androidx.coordinatorlayout.coordinatorlayout-1.0.0.aar",
+  "size": 44222
+ },
+ {
+  "path": "Assets\\ThirdParty\\Graphy - Ultimate Stats Monitor\\Prefab\\Internal\\FPS - Module.prefab",
+  "size": 44163
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Camera\\One Finger Zoom.unity",
+  "size": 44085
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Camera\\26       Rotate.unity",
+  "size": 43874
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Selection\\Count.unity",
+  "size": 43861
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Sounds\\Kit\\MMSequencingTom3.wav",
+  "size": 43840
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\MMFeedbacksDemo\\Models\\MMCupcake.fbx",
+  "size": 43804
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\InputIcons\\HC_CartoonFinger.png",
+  "size": 43772
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Demos\\MMTween\\MMTweenPlotter.unity",
+  "size": 43750
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\TransformRevert.unity",
+  "size": 43680
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Tools\\MMVision\\ConeOfVisionAlpha.png",
+  "size": 43570
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch\\Examples\\04 Finger Swipe.unity",
+  "size": 43418
+ },
+ {
+  "path": "Assets\\ThirdParty\\Graphy - Ultimate Stats Monitor\\Prefab\\Internal\\RAM - Module.prefab",
+  "size": 43141
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Camera\\25    Zoom.unity",
+  "size": 42991
+ },
+ {
+  "path": "Assets\\Plugins\\Android\\androidx.collection.collection-1.1.0.jar",
+  "size": 42953
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Follow\\08    Released.unity",
+  "size": 42912
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\ApplicationUX\\Button4.wav",
+  "size": 42864
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\ApplicationUX\\Button4.wav",
+  "size": 42864
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Camera\\24 Sidescroll 3D.unity",
+  "size": 42856
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Swipe\\13    Multiple.unity",
+  "size": 42819
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Graphs\\E4 - Drawer.asset",
+  "size": 42607
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\SimpleShapes\\HC_CircleHollow_64.psd",
+  "size": 42507
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\SimpleShapes\\HC_CircleHollow_256.psd",
+  "size": 42507
+ },
+ {
+  "path": "Assets\\_Content\\2D\\Sprites\\Icon_ShopIcon_Gold3.png",
+  "size": 42467
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\Fonts\\HC_FredokaOne_Regular.ttf",
+  "size": 42452
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Follow\\09    Rotation.unity",
+  "size": 42445
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\Sounds\\HC_RewardButton_03.mp3",
+  "size": 42130
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Shape\\02    Loop.unity",
+  "size": 41904
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch\\Examples\\Sidescroll2D.unity",
+  "size": 41683
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\SFX\\Alerts\\Sharp Raw Whizz.mp3",
+  "size": 41519
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Textures\\Misc\\NovaLine.png",
+  "size": 41374
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\ApplicationUX\\Hover2.wav",
+  "size": 41346
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\ApplicationUX\\Hover2.wav",
+  "size": 41346
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Weapons\\PistolLoad2.wav",
+  "size": 41324
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Weapons\\PistolLoad2.wav",
+  "size": 41324
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\MMFeedbacksDemo\\Models\\MMApple.fbx",
+  "size": 41164
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Fonts\\Julius_Sans_One\\JuliusSansOne-Regular.ttf",
+  "size": 41140
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Weapons\\PistolFire2.wav",
+  "size": 41032
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Weapons\\PistolFire2.wav",
+  "size": 41032
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\SFX\\Slides",
+  "size": 40960
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\SFX\\Alerts",
+  "size": 40960
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Weapons",
+  "size": 40960
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Impacts",
+  "size": 40960
+ },
+ {
+  "path": "Assets\\ThirdParty\\NaughtyAttributes\\Scripts\\Test",
+  "size": 40960
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Common+\\Extras",
+  "size": 40960
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\Editor\\FinalIK",
+  "size": 40960
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Weapons",
+  "size": 40960
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Impacts",
+  "size": 40960
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Tools",
+  "size": 40960
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Drag\\06 DragDoors.unity",
+  "size": 40947
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Canvas\\04 Multi Update Canvas.unity",
+  "size": 40837
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\SFX\\Alerts\\Ding Search.mp3",
+  "size": 40833
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Sounds\\Kit\\MMSequencingHat1.wav",
+  "size": 40832
+ },
+ {
+  "path": "Assets\\_Content\\Sounds\\CoinCollect.wav",
+  "size": 40786
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Sounds\\Kit\\MMSequencingTom1.wav",
+  "size": 40736
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Follow\\07 FollowFinger.unity",
+  "size": 40692
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Canvas\\01 Finger Down Canvas.unity",
+  "size": 40643
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Dial\\09    Under.unity",
+  "size": 40537
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Constrain\\08 Constrain Rigidbody2D.unity",
+  "size": 40411
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\SFX\\Alerts\\Positive Message.mp3",
+  "size": 39999
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\SimpleShapes\\HC_HorizontalGradient_BothSides.psd",
+  "size": 39996
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Follow\\04 Chase Rigidbody.unity",
+  "size": 39889
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\SFX\\Alerts\\Incorrect Prompt.mp3",
+  "size": 39653
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Swipe\\02    Swap.unity",
+  "size": 39501
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Weapons\\ShotgunLoad2.wav",
+  "size": 39426
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Weapons\\ShotgunLoad2.wav",
+  "size": 39426
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch\\Examples\\Sidescroll3D.unity",
+  "size": 39219
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\SimpleShapes\\HC_HorizontalGradient.psd",
+  "size": 38974
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Tools\\MMVFX\\MMParticles\\MMParticlesEclipse.png",
+  "size": 38809
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Footsteps\\FootstepSnow1.wav",
+  "size": 38706
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Footsteps\\FootstepSnow1.wav",
+  "size": 38706
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Tools\\MMAchievements\\Fonts\\orange kid.ttf",
+  "size": 38676
+ },
+ {
+  "path": "Assets\\Plugins\\ByteGame\\com.bytedance.starksdk\\DefaultTemplate\\backgroundportrait.png",
+  "size": 38642
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_SoundyDB\\SoundDatabase_ExampleSlides.asset",
+  "size": 38522
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Shape\\04    Partial.unity",
+  "size": 38490
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Shape\\03    Direction.unity",
+  "size": 38423
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Constrain\\05 Constrain To Colliders.unity",
+  "size": 38412
+ },
+ {
+  "path": "Assets\\Plugins\\Demigiant\\DOTweenPro Examples\\DOTweenPath.unity",
+  "size": 38292
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Weapons\\ShotgunLoad3.wav",
+  "size": 38258
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Weapons\\ShotgunLoad3.wav",
+  "size": 38258
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Constrain\\07 Constrain Rigidbody.unity",
+  "size": 38203
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Textures\\Misc\\LightRay01.png",
+  "size": 38196
+ },
+ {
+  "path": "Assets\\Plugins\\Android\\com.parse.bolts.bolts-tasks-1.4.0.jar",
+  "size": 38092
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Common\\Examples\\Textures\\Heart.png",
+  "size": 37957
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Objects\\Coins4.wav",
+  "size": 37924
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Objects\\Coins4.wav",
+  "size": 37924
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\SFX\\Alerts\\Confirmation Tone.mp3",
+  "size": 37914
+ },
+ {
+  "path": "Assets\\ThirdParty\\Graphy - Ultimate Stats Monitor\\GUI\\GraphyGUISkin.guiskin",
+  "size": 37909
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Drag\\12    Smooth.unity",
+  "size": 37875
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Animations\\E10\\E10 - Bar 1 - Animation.anim",
+  "size": 37853
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\11 Translate Rigidbody.unity",
+  "size": 37731
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Canvas\\07    Move.unity",
+  "size": 37558
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Canvas\\02    Move.unity",
+  "size": 37468
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Tools\\MMSaveLoad\\MMSaveLoadTestScene.unity",
+  "size": 37467
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Media\\Demo.prefab",
+  "size": 37425
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Icons&Objects\\HC_HumanIcon.psd",
+  "size": 37417
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Textures\\Gradients\\Gradient Circle .png",
+  "size": 37234
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Canvas\\05    Rotate.unity",
+  "size": 37220
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\PuppetMaster\\_Integration\\Photon (PUN 1.103).unitypackage",
+  "size": 37208
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Prefabs\\Popups\\E11 - Popup 3.prefab",
+  "size": 36954
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Impacts\\Concrete2.wav",
+  "size": 36926
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Impacts\\Concrete2.wav",
+  "size": 36926
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Textures\\Patterns\\Pattern Hello.png",
+  "size": 36705
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Fonts\\Bubblegum_Sans\\BubblegumSans-Regular.ttf",
+  "size": 36688
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Music\\Kick1.wav",
+  "size": 36628
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Music\\Kick1.wav",
+  "size": 36628
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\16 Multi Held.unity",
+  "size": 36572
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Fonts\\Unica_One\\UnicaOne-Regular.ttf",
+  "size": 36560
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Tools\\MMDebugMenu\\Prefabs\\MMDebugMenuDebugPanel.prefab",
+  "size": 36536
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\SFX\\Slides\\Rattling Whizz.mp3",
+  "size": 36515
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\SFX\\Slides\\Crystal Appear Whiz.mp3",
+  "size": 36515
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Tools\\MMSceneLoading\\LoadingScreens\\MMAdditiveLoadingScreen.unity",
+  "size": 36449
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\Rotation Limits\\Rotation Limits.unity",
+  "size": 36445
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Animations\\E3\\E3 - MainMenu - Animation.anim",
+  "size": 36401
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch\\Examples\\06    Direction 4.unity",
+  "size": 36383
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Drag\\03       Reset.unity",
+  "size": 36378
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Dial\\01 Dial 3D.unity",
+  "size": 36363
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\PuppetMaster\\_Integration\\Photon (PUN 2.20.2).unitypackage",
+  "size": 36216
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\03 Finger Tap Expired.unity",
+  "size": 36102
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Textures\\Misc\\Orb01.png",
+  "size": 36003
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\FinalIK User Manual.pdf",
+  "size": 35959
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_Integration\\VRIK Movement Animset Pro.unitypackage",
+  "size": 35565
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch\\Examples\\Media\\Plus.png",
+  "size": 35389
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Drag\\DragMeshColor.unity",
+  "size": 35335
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Drag\\DragMeshDeform.unity",
+  "size": 35321
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Dial\\03    Lever.unity",
+  "size": 35224
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Icons&Objects\\HC_VideoAdIcon_shadow_0.5K.png",
+  "size": 34945
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Camera\\18    Object.unity",
+  "size": 34940
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\PuppetMaster\\_Integration\\Goblin Archer (2,5D Puppets).unitypackage",
+  "size": 34753
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Camera\\29       Clamp.unity",
+  "size": 34610
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Tools\\MMSceneLoading\\LoadingScreens\\LoadingScreen.unity",
+  "size": 34525
+ },
+ {
+  "path": "Assets\\Plugins\\Android\\androidx.vectordrawable.vectordrawable-animated-1.1.0.aar",
+  "size": 34496
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Sounds\\Kit\\MMSequencingTom4.wav",
+  "size": 34428
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch\\Examples\\Media\\BigLogo+.png",
+  "size": 34402
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Tools\\MMSceneLoading\\LoadingScreens\\MMAdditiveLoadingScreenSimple.unity",
+  "size": 34391
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\MMFeedbacksDemo\\TestScene\\Lightmap-0_comp_light.exr",
+  "size": 34391
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Tools\\MMSceneLoading\\LoadingScreens\\MMAdditiveLoadingScreenBigText.unity",
+  "size": 34384
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Demos\\MMSceneLoading\\MMSceneLoadingDemoSceneA.unity",
+  "size": 34379
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\PuppetMaster\\_Integration\\Mirror (Unity 2018.4.28f1, Mirror 30.5.0).unitypackage",
+  "size": 34320
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\SFX\\Alerts\\Interface Continue.mp3",
+  "size": 34161
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Animations\\E10\\E10 - Bar 2 - Animation.anim",
+  "size": 34015
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Graphs\\E9 - Slides.asset",
+  "size": 33833
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Objects\\Coins5.wav",
+  "size": 33792
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Objects\\Coins5.wav",
+  "size": 33792
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\CCD IK\\CCD IK.unity",
+  "size": 33761
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Footsteps\\FootstepGravel1.wav",
+  "size": 33732
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Footsteps\\FootstepGravel1.wav",
+  "size": 33732
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\01 Finger Held.unity",
+  "size": 33722
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\FABRIK\\FABRIK.unity",
+  "size": 33697
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\Shared Demo Assets\\Humanoid Animator Controllers\\Humanoid Third Person.controller",
+  "size": 33501
+ },
+ {
+  "path": "Assets\\Plugins\\Android\\androidx.loader.loader-1.0.0.aar",
+  "size": 33445
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Drag\\19 DragRescale.unity",
+  "size": 33421
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Demos\\MMSceneLoading\\MMSceneLoadingDemoSceneB.unity",
+  "size": 33385
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\SFX\\Alerts\\African Notification.mp3",
+  "size": 33366
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Impacts\\Body2.wav",
+  "size": 33292
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Impacts\\Body2.wav",
+  "size": 33292
+ },
+ {
+  "path": "Assets\\Plugins\\Android\\androidx.customview.customview-1.0.0.aar",
+  "size": 33238
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Constrain\\04 Constrain To Collider.unity",
+  "size": 33236
+ },
+ {
+  "path": "Assets\\Plugins\\Android\\androidx.vectordrawable.vectordrawable-1.1.0.aar",
+  "size": 33236
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Camera\\28    SwipeMove.unity",
+  "size": 33235
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Textures\\Metal03_met.png",
+  "size": 33225
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Line\\Pong Launch.unity",
+  "size": 33142
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Sounds\\Kit\\MMSequencingNote2.wav",
+  "size": 32924
+ },
+ {
+  "path": "Assets\\Plugins\\Android\\androidx.swiperefreshlayout.swiperefreshlayout-1.0.0.aar",
+  "size": 32883
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\SFX\\Alerts\\Chirp Notification.mp3",
+  "size": 32847
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch\\Examples",
+  "size": 32768
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Camera",
+  "size": 32768
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples",
+  "size": 32768
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\PuppetMaster\\_DEMOS\\Assets\\Scripts",
+  "size": 32768
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\PuppetMaster\\_DEMOS",
+  "size": 32768
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\FBBIK\\Scripts",
+  "size": 32768
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\FBBIK",
+  "size": 32768
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\MMFeedbacksForThirdParty\\MMTools\\Feedbacks",
+  "size": 32768
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Swipe\\14 Multi Swipe.unity",
+  "size": 32601
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\SFX\\Alerts\\Game Notification 2.mp3",
+  "size": 32493
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\SFX\\Alerts\\Game Notification 1.mp3",
+  "size": 32493
+ },
+ {
+  "path": "Assets\\Plugins\\Android\\androidx.drawerlayout.drawerlayout-1.0.0.aar",
+  "size": 32470
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Swipe\\03    Move.unity",
+  "size": 32448
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Constrain\\02 Constrain To Box.unity",
+  "size": 32289
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\ApplicationUX\\Beep1.wav",
+  "size": 32272
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\ApplicationUX\\Beep1.wav",
+  "size": 32272
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\SFX\\Slides\\Plops.mp3",
+  "size": 32076
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Common\\Examples\\Textures\\Description.png",
+  "size": 31950
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Weapons\\BowRelease1.wav",
+  "size": 31856
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Weapons\\BowRelease1.wav",
+  "size": 31856
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\SFX\\Clicks\\Tap Interface Button.mp3",
+  "size": 31730
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\SFX\\Alerts\\Remove Device.mp3",
+  "size": 31730
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\SFX\\Alerts\\Positive Pop Reveal.mp3",
+  "size": 31659
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Textures\\ChristmasTreeOrnament01_met.png",
+  "size": 31573
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Textures\\Misc\\SpriteRingGlowSharp.png",
+  "size": 31492
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Objects\\DoorKnob1.wav",
+  "size": 31438
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Objects\\DoorKnob1.wav",
+  "size": 31438
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\15 First Down & Last Up.unity",
+  "size": 31236
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\Shaders\\SubGraphs\\ToonLightingModel_noBakedGI.shadersubgraph",
+  "size": 31193
+ },
+ {
+  "path": "Assets\\Plugins\\Android\\androidx.versionedparcelable.versionedparcelable-1.1.0.aar",
+  "size": 31062
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Camera\\27 Top Down.unity",
+  "size": 31023
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\SFX\\Alerts\\Marimba Pop Up.mp3",
+  "size": 30825
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\SFX\\Alerts\\Positive Pop Remove.mp3",
+  "size": 30822
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Dial\\07    UI.unity",
+  "size": 30820
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Dial\\02    Clamp.unity",
+  "size": 30782
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\SFX\\Alerts\\Technology Notification.mp3",
+  "size": 30762
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Drag\\09    Threshold.unity",
+  "size": 30506
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Drag\\15 Pull.unity",
+  "size": 30487
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\PuppetMaster\\PuppetMaster User Manual.pdf",
+  "size": 30447
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Drag\\01 Drag.unity",
+  "size": 30431
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Animations\\E6\\E6 - Animated Bar 3 - Animation.anim",
+  "size": 30399
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Line\\11       Rotate.unity",
+  "size": 30379
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\SFX\\Slides\\Injection Whiz.mp3",
+  "size": 30260
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Nature\\Rain1.haptic",
+  "size": 30094
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Nature\\Rain1.haptic",
+  "size": 30094
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Animations\\E5\\E5 - Special Button - Animation.anim",
+  "size": 30086
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch\\Examples\\08 Finger Tap.unity",
+  "size": 30056
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Demos\\MMObservable\\MMObservableDemo.unity",
+  "size": 30022
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\SFX\\Slides\\Short Hit.mp3",
+  "size": 29991
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\SFX\\Clicks\\Button Blip.mp3",
+  "size": 29991
+ },
+ {
+  "path": "Assets\\ThirdParty\\NaughtyAttributes\\Samples\\DemoScene\\TestAssets\\icon-github.png",
+  "size": 29968
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Animations\\E4\\E4 - Touchy Artwork - Animation.anim",
+  "size": 29955
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Textures\\Facade02_emi.png",
+  "size": 29938
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Follow\\10 FollowFingerLine.unity",
+  "size": 29854
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\SFX\\Clicks\\Highpitched Compute 4.mp3",
+  "size": 29835
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\SFX\\Clicks\\Highpitched Compute 3.mp3",
+  "size": 29835
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch\\Examples\\03 Finger Up.unity",
+  "size": 29792
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\AzurGamesLogo.png",
+  "size": 29789
+ },
+ {
+  "path": "Assets\\ThirdParty\\GUI PRO Kit - Simple Casual\\Sprite\\Demo\\Demo_Icon\\Icon_ColorIcon_Coins.Png",
+  "size": 29777
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\SFX\\Slides\\Interface Swipe 4.mp3",
+  "size": 29574
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Graphs\\E2 - Simple App.asset",
+  "size": 29498
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Drag\\08 DragMove2D.unity",
+  "size": 29440
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\SFX\\Slides\\Sharp Flyby Whiz.mp3",
+  "size": 29426
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\ReplayFinger.unity",
+  "size": 29313
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_SoundyDB\\SoundDatabase_ExampleAlerts.asset",
+  "size": 29243
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Drag\\05       Step.unity",
+  "size": 29192
+ },
+ {
+  "path": "Assets\\Doozy\\Editor\\Images\\IconTextMeshPro.png",
+  "size": 29131
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Prefabs\\Popups\\E11 - Popup 1.prefab",
+  "size": 28955
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\PuppetMaster\\_Integration\\UMA (Unity 2017.4.28f1, UMA 2.8.1).unitypackage",
+  "size": 28813
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\SFX\\Alerts\\Heavy Interface Alert.mp3",
+  "size": 28811
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\SoundFX\\CarEngine1.haptic",
+  "size": 28700
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\SoundFX\\CarEngine1.haptic",
+  "size": 28700
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\SFX\\Clicks",
+  "size": 28672
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\Fonts",
+  "size": 28672
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\IK Solvers",
+  "size": 28672
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\MMFeedbacksForThirdParty\\MMTools\\Feedbacks\\Legacy",
+  "size": 28672
+ },
+ {
+  "path": "Assets\\Doozy\\Editor\\Nody\\Windows",
+  "size": 28672
+ },
+ {
+  "path": "Assets\\Doozy\\Editor\\GUI\\Scripts\\DGUI",
+  "size": 28672
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Objects\\Coins2.wav",
+  "size": 28626
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Objects\\Coins2.wav",
+  "size": 28626
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Tools\\MMDebugMenu\\Prefabs\\MMDebugMenu.prefab",
+  "size": 28495
+ },
+ {
+  "path": "Assets\\Plugins\\Android\\androidx.annotation.annotation-1.1.0.jar",
+  "size": 28478
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\Textures\\Tiles69_AO.png",
+  "size": 28462
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Music\\Drums1.haptic",
+  "size": 28273
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Music\\Drums1.haptic",
+  "size": 28273
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\SFX\\Alerts\\Game Navigation.mp3",
+  "size": 27977
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\SFX\\Slides\\Interface Swipe 3.mp3",
+  "size": 27906
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\SFX\\Slides\\Interface Change 2.mp3",
+  "size": 27906
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\SFX\\Alerts\\Percussive Close Ding.mp3",
+  "size": 27906
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\Shaders\\SubGraphs\\TextureAndTint.shadersubgraph",
+  "size": 27893
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Drag\\16    Turn 2D.unity",
+  "size": 27805
+ },
+ {
+  "path": "Assets\\ThirdParty\\Graphy - Ultimate Stats Monitor\\Prefab\\Internal\\ADVANCED - Module.prefab",
+  "size": 27684
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\SequencingDemo\\SequencerDemo_Profiles\\MMSequencerDemoGlobalPPP.asset",
+  "size": 27640
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Objects\\Coins7.wav",
+  "size": 27594
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Objects\\Coins3.wav",
+  "size": 27594
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Objects\\Coins7.wav",
+  "size": 27594
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Objects\\Coins3.wav",
+  "size": 27594
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Drag\\02    Turn 2D.unity",
+  "size": 27586
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\04    Rotate.unity",
+  "size": 27571
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\SFX\\Slides\\Placement.mp3",
+  "size": 27489
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\SFX\\Clicks\\Button Tap.mp3",
+  "size": 27489
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\Meshes\\HC_RedFlag.fbx",
+  "size": 27452
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch\\Examples\\01 Finger Down.unity",
+  "size": 27378
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Drag\\17 Direction.unity",
+  "size": 27368
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Line\\10    Throw.unity",
+  "size": 27360
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\MMFeedbacksDemo\\Camera\\MMFeedbacksDemo Filter Camera Profile.asset",
+  "size": 27311
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\MMFeedbacksDemo\\Camera\\MMFeedbacksDemo Alt Camera Profile.asset",
+  "size": 27310
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Drag\\10 DragAlongPath.unity",
+  "size": 27309
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Footsteps\\FootstepGravel2.wav",
+  "size": 27306
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Footsteps\\FootstepGravel2.wav",
+  "size": 27306
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\MMFeedbacksDemo\\Camera\\MMFeedbacksDemo Main Camera Profile.asset",
+  "size": 27298
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\10 Multi Tap.unity",
+  "size": 27291
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Constrain\\03 Constrain To Axis.unity",
+  "size": 27089
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\SFX\\Slides\\Interface Change 4.mp3",
+  "size": 27072
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\SFX\\Slides\\Interface Change 3.mp3",
+  "size": 27072
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\SFX\\Clicks\\Pop Up Ding.mp3",
+  "size": 27072
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\SFX\\Alerts\\Button Select.mp3",
+  "size": 27072
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\SFX\\Slides\\Interface Swipe 1.mp3",
+  "size": 27069
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\SFX\\Alerts\\Positive Pop Pick Up.mp3",
+  "size": 27054
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Media\\ButtonCircle.png",
+  "size": 26997
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\SFX\\Slides\\Camera Shot.mp3",
+  "size": 26905
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\Fonts\\HC_LilitaOne_Regular.ttf",
+  "size": 26832
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\SFX\\Slides\\Pops Down.mp3",
+  "size": 26655
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\SFX\\Slides\\Interface Swipe 5.mp3",
+  "size": 26655
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\SFX\\Slides\\Interface Swipe 2.mp3",
+  "size": 26655
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\SFX\\Slides\\Cartoon Slip.mp3",
+  "size": 26655
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\SFX\\Slides\\Cartoon Skid.mp3",
+  "size": 26655
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\SFX\\Slides\\Bubble Slide.mp3",
+  "size": 26655
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\SFX\\Clicks\\Hit.mp3",
+  "size": 26655
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\SFX\\Alerts\\Deactivate.mp3",
+  "size": 26655
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Line\\07    Throw.unity",
+  "size": 26619
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch\\Examples\\12 Finger Old.unity",
+  "size": 26518
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\SFX\\Alerts\\Subtle Notification Ding.mp3",
+  "size": 26507
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\FABRIK\\FABRIK 2D.unity",
+  "size": 26389
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch\\Examples\\Media\\GlowingDot.png",
+  "size": 26258
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\SFX\\Slides\\Interface Change 5.mp3",
+  "size": 26238
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\SFX\\Slides\\Interface Change 1.mp3",
+  "size": 26238
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\SFX\\Slides\\Hands Clap.mp3",
+  "size": 26238
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\SFX\\Slides\\Electronic Squelch.mp3",
+  "size": 26238
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\SFX\\Clicks\\Platform Jump.mp3",
+  "size": 26238
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\SFX\\Clicks\\Multimedia Rollover Click.mp3",
+  "size": 26238
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\SFX\\Clicks\\Mouse Clicks.mp3",
+  "size": 26238
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\SFX\\Clicks\\Gentle Menu Reminder.mp3",
+  "size": 26238
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\SFX\\Alerts\\Chatroom Leave.mp3",
+  "size": 26238
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Demos\\MMDebugMenu\\MMDebugMenuDemoData.asset",
+  "size": 26217
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_DEMOS\\CCD IK\\CCD IK 2D.unity",
+  "size": 26109
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Tools\\MMSceneLoading\\Sprites\\LoadingAnimation.png",
+  "size": 26020
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\09       Delay.unity",
+  "size": 26014
+ },
+ {
+  "path": "Assets\\Plugins\\ByteGame\\com.bytedance.starksdk\\WebGL\\JSB.jslib",
+  "size": 25898
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\06 Multi Twist.unity",
+  "size": 25867
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\SFX\\Slides\\Pops Up.mp3",
+  "size": 25821
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\SFX\\Alerts\\Cartoon Blooper.mp3",
+  "size": 25821
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\07    One Finger.unity",
+  "size": 25806
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Demos\\MMTween\\Prefabs\\PlotterAxisCanvas.prefab",
+  "size": 25794
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Nature\\CatPurr1.haptic",
+  "size": 25784
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Nature\\CatPurr1.haptic",
+  "size": 25784
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Weapons\\ScifiGunshot1.wav",
+  "size": 25752
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Weapons\\ScifiGunshot1.wav",
+  "size": 25752
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI Placeholders\\View - IngameCurrency.prefab",
+  "size": 25705
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\PuppetMaster\\_Integration\\Opsive's Third Person Controller v1.3.10.unitypackage",
+  "size": 25637
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Constrain\\06 Constrain To Direction.unity",
+  "size": 25623
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\InputIcons\\HC_Tap&HoldIcon.png",
+  "size": 25612
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Icons&Objects\\HC_Tap&HoldIcon.png",
+  "size": 25612
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Drag\\18 DragTorque.unity",
+  "size": 25580
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Music\\Snare1.wav",
+  "size": 25578
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Music\\Snare1.wav",
+  "size": 25578
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Swipe\\12    Rotation.unity",
+  "size": 25507
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Impacts\\CombatPunch2.wav",
+  "size": 25486
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Impacts\\CombatPunch2.wav",
+  "size": 25486
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch\\Examples\\Media\\Demo.prefab",
+  "size": 25425
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\SFX\\Clicks\\Open Future Interface Device.mp3",
+  "size": 25404
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\SFX\\Alerts\\Alert 4.mp3",
+  "size": 25404
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\SFX\\Alerts\\Alert 3.mp3",
+  "size": 25404
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch\\Examples\\Media\\Logo+.png",
+  "size": 25391
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\InputIcons\\HC_FingerIcon.png",
+  "size": 25292
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Line\\06 Target 3D.unity",
+  "size": 25278
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Tools\\MMVFX\\MMParticles\\MMParticlesBolt.png",
+  "size": 25244
+ },
+ {
+  "path": "Assets\\Plugins\\Android\\com.parse.bolts.bolts-applinks-1.4.0.jar",
+  "size": 25233
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_SoundyDB\\SoundDatabase_ExampleClicks.asset",
+  "size": 25228
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\PuppetMaster\\_DEMOS\\Assets\\Humanoid Controllers\\Humanoid NavMeshAgent Puppet.controller",
+  "size": 25215
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\SoundFX\\MovieProjector1.haptic",
+  "size": 25190
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\SoundFX\\MovieProjector1.haptic",
+  "size": 25190
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Drag\\04 DragTurn1D.unity",
+  "size": 25189
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Tools\\MMVFX\\MMParticles\\MMParticlesLight.png",
+  "size": 25175
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Line\\05    SpawnThrow 2D.unity",
+  "size": 25139
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\SFX\\Slides\\Turn Page.mp3",
+  "size": 24987
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\SFX\\Alerts\\Alert 2.mp3",
+  "size": 24987
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\SFX\\Alerts\\Alert 1.mp3",
+  "size": 24987
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Animations\\E8\\E8 - Light Bulb Color Changer - Animation.anim",
+  "size": 24956
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Drag\\07 DragMove1D.unity",
+  "size": 24797
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Line\\04    SpawnThrow 3D.unity",
+  "size": 24664
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\Gizmos",
+  "size": 24576
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Tools\\MMPrototypeTextures\\Textures\\MMProtoTextures",
+  "size": 24576
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Tools\\MMPrototypeTextures\\MMBRP_Materials",
+  "size": 24576
+ },
+ {
+  "path": "Assets\\Doozy\\Editor\\Windows",
+  "size": 24576
+ },
+ {
+  "path": "Assets\\AdSDK\\Resources",
+  "size": 24576
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\08    Axis.unity",
+  "size": 24511
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\SFX\\Slides\\Robotic Interface Sound.mp3",
+  "size": 24507
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Impacts\\Body3.wav",
+  "size": 24458
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Impacts\\Body3.wav",
+  "size": 24458
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Animations\\E5\\E5 - Base Button - Animation.anim",
+  "size": 24456
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Models\\GlowTubeCentered.FBX",
+  "size": 24432
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch\\Examples\\Media\\ArrowTwist.png",
+  "size": 24411
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Tools\\MMDebugMenu\\Prefabs\\MMDebugMenuChoicesThree.prefab",
+  "size": 24408
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Tools\\MMVFX\\MMParticles\\MMParticlesGamma.png",
+  "size": 24389
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\InputIcons\\HC_TapIcon.png",
+  "size": 24383
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Icons&Objects\\HC_TapIcon.png",
+  "size": 24383
+ },
+ {
+  "path": "Assets\\ThirdParty\\Joystick Pack\\Sprites\\All Axis Backgrounds\\AllAxis_Ridged_Arrows.png",
+  "size": 24356
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Models\\GlowTube.FBX",
+  "size": 24208
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Models\\TiltedTube01.FBX",
+  "size": 24192
+ },
+ {
+  "path": "Assets\\ThirdParty\\Graphy - Ultimate Stats Monitor\\Prefab\\[Graphy].prefab",
+  "size": 24169
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Models\\TiltedTube02.FBX",
+  "size": 24160
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\Meshes\\HC_Coin.fbx",
+  "size": 23980
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Demos\\MMTween\\Textures\\PlotterAxis.png",
+  "size": 23974
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Swipe\\07    Translate Rigidbody.unity",
+  "size": 23650
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\Sounds\\HC_UnlockSuccess_02.ogg",
+  "size": 23559
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Footsteps\\FootstepGravel3.wav",
+  "size": 23540
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Footsteps\\FootstepGravel3.wav",
+  "size": 23540
+ },
+ {
+  "path": "Assets\\Plugins\\Android\\androidx.lifecycle.lifecycle-common-2.3.0.jar",
+  "size": 23505
+ },
+ {
+  "path": "Assets\\Plugins\\Android\\androidx.slidingpanelayout.slidingpanelayout-1.0.0.aar",
+  "size": 23503
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Dial\\08 Rotate To Position.unity",
+  "size": 23457
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch\\Examples\\Media\\ArrowCurve.png",
+  "size": 23398
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Swipe\\09    TranslateRigidbody2D.unity",
+  "size": 23350
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Textures\\Shapes\\Circle64px 1 Shadow.png",
+  "size": 23325
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\SFX\\Clicks\\Plastic Switch.mp3",
+  "size": 23319
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Swipe\\05    Translate.unity",
+  "size": 23209
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Animations\\E7\\E7 - Animated Slider - Animation.anim",
+  "size": 23194
+ },
+ {
+  "path": "Assets\\Plugins\\ByteGame\\com.bytedance.starksdk\\Icons\\follow_icon_show.png",
+  "size": 23122
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\Meshes\\HC_WoodCrate.fbx",
+  "size": 23068
+ },
+ {
+  "path": "Assets\\ThirdParty\\Joystick Pack\\Sprites\\All Axis Backgrounds\\AllAxis_Ridged.png",
+  "size": 23051
+ },
+ {
+  "path": "Assets\\Plugins\\ByteGame\\com.bytedance.starksdk\\WebGL\\TTSDK.jslib",
+  "size": 23009
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Line\\02    Power.unity",
+  "size": 22903
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Common\\Examples\\Prefabs\\Demo.prefab",
+  "size": 22877
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch\\Examples\\Media\\Square.png",
+  "size": 22868
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Icons&Objects\\HC_DetectiveBadge.png",
+  "size": 22819
+ },
+ {
+  "path": "Assets\\Plugins\\Demigiant\\DOTween\\Editor\\Imgs\\Header.jpg",
+  "size": 22787
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Objects\\SwitchMed2.wav",
+  "size": 22772
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Objects\\SwitchMed1.wav",
+  "size": 22772
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Objects\\SwitchLight3.wav",
+  "size": 22772
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Objects\\SwitchLight2.wav",
+  "size": 22772
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Objects\\SwitchLight1.wav",
+  "size": 22772
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Objects\\SwitchHeavy2.wav",
+  "size": 22772
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Objects\\SwitchHeavy1.wav",
+  "size": 22772
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Objects\\Switch6.wav",
+  "size": 22772
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Objects\\SwitchMed2.wav",
+  "size": 22772
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Objects\\SwitchMed1.wav",
+  "size": 22772
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Objects\\SwitchLight3.wav",
+  "size": 22772
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Objects\\SwitchLight2.wav",
+  "size": 22772
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Objects\\SwitchLight1.wav",
+  "size": 22772
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Objects\\SwitchHeavy2.wav",
+  "size": 22772
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Objects\\SwitchHeavy1.wav",
+  "size": 22772
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Objects\\Switch6.wav",
+  "size": 22772
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Line\\01 Line.unity",
+  "size": 22759
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\Shaders\\SubGraphs\\DepthFade.shadersubgraph",
+  "size": 22698
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Swipe\\04    Turn.unity",
+  "size": 22646
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Follow\\01 Chase 3D.unity",
+  "size": 22635
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch\\Examples\\05    Rotation.unity",
+  "size": 22623
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Line\\09 Target 2D.unity",
+  "size": 22552
+ },
+ {
+  "path": "Assets\\Plugins\\Android\\androidx.cardview.cardview-1.0.0.aar",
+  "size": 22527
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Constrain\\01 Constrain Scale.unity",
+  "size": 22504
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\SFX\\Slides\\Fast Whoosh.mp3",
+  "size": 22485
+ },
+ {
+  "path": "Assets\\Plugins\\Android\\org.jetbrains.kotlin.kotlin-stdlib-jdk7-1.6.10.jar",
+  "size": 22358
+ },
+ {
+  "path": "Assets\\Feel\\MMTools\\Tools\\MMDebugMenu\\Sprites\\MMDebugMenuSpritesheet.png",
+  "size": 22346
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Models\\Torus02.FBX",
+  "size": 22096
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Textures\\Misc\\Character 2.png",
+  "size": 21748
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\Meshes\\HC_GrassPatch.fbx",
+  "size": 21724
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\SFX\\Slides\\SciFi Button.mp3",
+  "size": 21651
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\Demos\\MMFeedbacksDemo\\Sounds\\MMFeedbacksDemoSnap.wav",
+  "size": 21614
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\Shaders\\SubGraphs\\AdditionalLights.shadersubgraph",
+  "size": 21517
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\PuppetMaster\\_Integration\\VR Boxing (Oculus, Unity 2017.4.28f1).unitypackage",
+  "size": 21484
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\SFX\\Slides\\Zip By.mp3",
+  "size": 21468
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\FinalIK\\_Integration\\Oculus (Unity 2017.4.28f1, Oculus Integration v1.37).unitypackage",
+  "size": 21369
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Animations\\E6\\E6 - Animated Bar 2 - Animation.anim",
+  "size": 21346
+ },
+ {
+  "path": "Assets\\Plugins\\ByteGame\\com.bytedance.starksdk\\Icons\\follow_icon.png",
+  "size": 21279
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\Demo\\DemoAssets\\HapticClipsDemo\\Animations\\SwapAnimation.anim",
+  "size": 21262
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\SFX\\Clicks\\Camera Vintage Gen.mp3",
+  "size": 21218
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\Meshes\\HC_Fence_02_3.fbx",
+  "size": 21084
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\Meshes\\HC_Crown.fbx",
+  "size": 20956
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\Meshes\\HC_Fence_02_2.fbx",
+  "size": 20876
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\Shaders\\SubGraphs\\MainLight.shadersubgraph",
+  "size": 20856
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\Meshes\\HC_Fence_02_1.fbx",
+  "size": 20844
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Textures\\Shapes\\Circle64px 2 Shadow.png",
+  "size": 20830
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Nature\\RainonUmbrella1.haptic",
+  "size": 20779
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Nature\\RainonUmbrella1.haptic",
+  "size": 20779
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch\\Examples\\Media\\GlowingTrail.png",
+  "size": 20777
+ },
+ {
+  "path": "Assets\\ThirdParty\\Graphy - Ultimate Stats Monitor\\Prefab\\Internal\\AUDIO - Module.prefab",
+  "size": 20670
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Animations\\E4\\E4 - Doozy Artwork - Animation.anim",
+  "size": 20641
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch\\Extras",
+  "size": 20480
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch+\\Examples\\Drag",
+  "size": 20480
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\SimpleShapes",
+  "size": 20480
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\PuppetMaster\\_Integration",
+  "size": 20480
+ },
+ {
+  "path": "Assets\\Plugins\\RootMotion\\PuppetMaster\\Scripts",
+  "size": 20480
+ },
+ {
+  "path": "Assets\\Feel\\MMFeedbacks\\MMFeedbacks\\Shakers",
+  "size": 20480
+ },
+ {
+  "path": "Assets\\Doozy\\Examples\\Textures\\Misc",
+  "size": 20480
+ },
+ {
+  "path": "Assets\\ThirdParty\\Lean\\Touch\\Examples\\LeanTouch+.unity",
+  "size": 20468
+ },
+ {
+  "path": "Assets\\_Content\\2D\\Sprites\\Icon_ShopIcon_Gold1.png",
+  "size": 20467
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\ApplicationUX\\CameraShutter1.wav",
+  "size": 20466
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\ApplicationUX\\CameraShutter1.wav",
+  "size": 20466
+ },
+ {
+  "path": "Assets\\ThirdParty\\NiceVibrations\\HapticSamples\\Nature\\Thunder1.haptic",
+  "size": 20450
+ },
+ {
+  "path": "Assets\\Feel\\NiceVibrations\\HapticSamples\\Nature\\Thunder1.haptic",
+  "size": 20450
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\Meshes\\HC_Fence_01_1.fbx",
+  "size": 20412
+ },
+ {
+  "path": "Assets\\_Backup~\\Doozy_Examples_Sounds\\SFX\\Slides\\Synthesized Whir.mp3",
+  "size": 20234
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\Meshes\\HC_Fence_01_2.fbx",
+  "size": 20204
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\UI sprites\\Backgrounds\\HC_Background_02.png",
+  "size": 20192
+ },
+ {
+  "path": "Assets\\ThirdParty\\HC_StarterPack\\Sounds\\HC_RewardButton_02.mp3",
+  "size": 20187
+ }
+]

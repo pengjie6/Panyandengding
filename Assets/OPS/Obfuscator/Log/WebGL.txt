@@ -32844,6 +32844,9 @@
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in UIButton - Sounds of type UnityEngine.CanvasRenderer
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in UIButton - Sounds of type UnityEngine.UI.Button
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in UIButton - Sounds of type Doozy.Engine.UI.UIButton
+[Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Found unity event methods in UIButton - Sounds (1):
+  - ToggleSound
+
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in ButtonColor of type UnityEngine.RectTransform
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in ButtonColor of type UnityEngine.CanvasRenderer
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in ButtonColor of type UnityEngine.UI.Image
@@ -34776,6 +34779,9 @@
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in View - RateWindow of type Doozy.Engine.UI.UIView
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in View - RateWindow of type UnityEngine.CanvasRenderer
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in View - RateWindow of type _Content.InGame.UI.Misc.RateController
+[Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Found unity event methods in View - RateWindow (1):
+  - OnClickRate
+
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in Root of type UnityEngine.RectTransform
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in Root of type UnityEngine.CanvasRenderer
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in Background of type UnityEngine.RectTransform
@@ -35111,6 +35117,9 @@
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in MMDebugMenuCheckbox of type MoreMountains.Tools.MMDebugMenuItemCheckbox
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Found unity event methods in MMDebugMenuCheckbox (1):
   - TriggerCheckboxEventTrue
+
+[Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Found unity event methods in MMDebugMenuCheckbox (1):
+  - TriggerCheckboxEventFalse
 
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Found unity event methods in MMDebugMenuCheckbox (2):
   - ToggleState
@@ -35549,9 +35558,6 @@
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in UIButton - Clear of type UnityEngine.UI.Image
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in UIButton - Clear of type UnityEngine.UI.Button
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in UIButton - Clear of type Doozy.Engine.UI.UIButton
-[Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Found unity event methods in UIButton - Clear (1):
-  - ClearData
-
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in Text (TMP) of type UnityEngine.RectTransform
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in Text (TMP) of type UnityEngine.CanvasRenderer
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in Text (TMP) of type TMPro.TextMeshProUGUI
@@ -35560,6 +35566,9 @@
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in UIButton - Skip of type UnityEngine.UI.Image
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in UIButton - Skip of type UnityEngine.UI.Button
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in UIButton - Skip of type Doozy.Engine.UI.UIButton
+[Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Found unity event methods in UIButton - Skip (1):
+  - SkipLvl
+
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in Text (TMP) of type UnityEngine.RectTransform
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in Text (TMP) of type UnityEngine.CanvasRenderer
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in Text (TMP) of type TMPro.TextMeshProUGUI
@@ -36040,6 +36049,9 @@
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in Animated Slider Teal of type UnityEngine.RectTransform
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in Animated Slider Teal of type UnityEngine.UI.Button
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in Animated Slider Teal of type Doozy.Engine.UI.UIButton
+[Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Found unity event methods in Animated Slider Teal (1):
+  - SetProgress
+
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Found unity event methods in Animated Slider Teal (1):
   - SetProgress
 
@@ -37284,6 +37296,9 @@
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in Scrollbar Vertical of type UnityEngine.UI.Image
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in Scrollbar Vertical of type UnityEngine.UI.Scrollbar
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in Scrollbar Vertical of type UnityEngine.EventSystems.EventTrigger
+[Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Found unity event methods in Scrollbar Vertical (1):
+  - OnScrollbarClicked
+
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in Sliding Area of type UnityEngine.RectTransform
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in Handle of type UnityEngine.RectTransform
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in Handle of type UnityEngine.CanvasRenderer
@@ -37309,9 +37324,6 @@
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in MMDebugMenu of type UnityEngine.UI.GraphicRaycaster
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in MMDebugMenu of type MoreMountains.Tools.MMDebugMenu
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Found unity event methods in MMDebugMenu (1):
-  - TriggerButtonEvent
-
-[Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Found unity event methods in MMDebugMenu (1):
   - UpdateContinuousSharpness
 
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in MenuContainer of type UnityEngine.RectTransform
@@ -37335,10 +37347,6 @@
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in CloseButton of type UnityEngine.UI.Image
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in CloseButton of type UnityEngine.CanvasRenderer
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in CloseButton of type UnityEngine.UI.Button
-[Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Found unity event methods in CloseButton (2):
-  - CloseMenu
-  - PlayFeedbacks
-
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in CloseButton of type MoreMountains.Feedbacks.MMFeedbacks
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in CloseButton of type MoreMountains.Feedbacks.MMFeedbackRotation
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in CloseModel of type UnityEngine.RectTransform
@@ -37401,6 +37409,9 @@
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in Button - Special (Plus) of type UnityEngine.RectTransform
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in Button - Special (Plus) of type UnityEngine.UI.Button
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in Button - Special (Plus) of type Doozy.Engine.UI.UIButton
+[Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Found unity event methods in Button - Special (Plus) (1):
+  - SetProgress
+
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Found unity event methods in Button - Special (Plus) (1):
   - SetProgress
 
@@ -38417,9 +38428,6 @@
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Found unity event methods in View - BonusBoxes (1):
   - OnButtonClick
 
-[Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Found unity event methods in View - BonusBoxes (1):
-  - OnClaimButton
-
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in Root of type UnityEngine.RectTransform
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in Root of type UnityEngine.CanvasRenderer
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in Rays of type UnityEngine.RectTransform
@@ -38997,6 +39005,9 @@
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in <<< of type UnityEngine.RectTransform
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in <<< of type UnityEngine.CanvasRenderer
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in <<< of type UnityEngine.UI.Button
+[Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Found unity event methods in <<< (1):
+  - OnDecrement
+
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in <<< of type UnityEngine.UI.Text
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in < of type UnityEngine.RectTransform
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in < of type UnityEngine.CanvasRenderer
@@ -39015,9 +39026,6 @@
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in >>> of type UnityEngine.RectTransform
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in >>> of type UnityEngine.CanvasRenderer
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in >>> of type UnityEngine.UI.Button
-[Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Found unity event methods in >>> (1):
-  - OnIncrement
-
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in >>> of type UnityEngine.UI.Text
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in Canvas of type UnityEngine.Transform
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in DebugUIToggle of type UnityEngine.RectTransform
@@ -46892,7 +46900,7 @@
 
 [Debug][OPS.OBF][Setup] Found helper assemblies (0):
 
-[Debug][OPS.OBF][Setup] Found dependency directories (48):
+[Debug][OPS.OBF][Setup] Found dependency directories (46):
   - D:\unitystudy\engine\2022.3.62f3c1\Editor\Data\MonoBleedingEdge\lib\mono\unityjit-win32
   - D:\unitystudy\engine\2022.3.62f3c1\Editor\Data\Managed\UnityEngine
   - D:\unitystudy\engine\2022.3.62f3c1\Editor\Data\PlaybackEngines\WebGLSupport\Managed
@@ -46910,9 +46918,7 @@
   - D:\unitystudy\project\攀岩登顶\Library\PackageCache\com.unity.ext.nunit@1.0.6\net35\unity-custom
   - D:\unitystudy\project\攀岩登顶\Assets\OPS\Editor\Plugins\Mono.Cecil
   - D:\unitystudy\project\攀岩登顶\Library\PackageCache\com.unity.collab-proxy@2.7.1\Lib\Editor
-  - D:\unitystudy\project\攀岩登顶\Assets\ExternalDependencyManager\Editor
   - D:\unitystudy\project\攀岩登顶\Assets\Plugins\Demigiant\DemiLib\Core
-  - D:\unitystudy\project\攀岩登顶\Assets\ExternalDependencyManager\Editor\1.2.175
   - D:\unitystudy\project\攀岩登顶\Assets\Plugins\Demigiant\DOTween\Editor
   - D:\unitystudy\project\攀岩登顶\Assets\ThirdParty\Opsive\Shared\Events
   - D:\unitystudy\project\攀岩登顶\Assets\OPS\Obfuscator\Editor\Plugins
