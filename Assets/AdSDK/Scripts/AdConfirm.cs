@@ -173,7 +173,8 @@ public class AdConfirm : MonoBehaviour
                 ? $"看完整视频，再得 {rewardValue} 岳晶"
                 : "看完整视频，奖励翻倍";
 
-        SetButtonLabels("普通领取", "双倍领取");
+        // 两行显示，一眼看懂「要看广告才能双倍」
+        SetButtonLabels("普通领取", "看广告\n双倍领取");
     }
 
     /// <summary>HUD 的免费岳晶：奖励 +N，按钮是「取消 / 去观看」。</summary>
@@ -193,7 +194,7 @@ public class AdConfirm : MonoBehaviour
         if (descText != null)
             descText.text = "看完整视频，立即到账";
 
-        SetButtonLabels("取消", "去观看");
+        SetButtonLabels("取消", "看广告\n领取");
     }
 
     private void SetButtonLabels(string closeText, string confirmText)
@@ -202,7 +203,31 @@ public class AdConfirm : MonoBehaviour
             closeLabel.text = closeText;
 
         if (confirmLabel != null)
+        {
             confirmLabel.text = confirmText;
+
+            // 文字铺满按钮（左右各留 12、上下留 8），两行文案整体居中显示
+            RectTransform rt = confirmLabel.rectTransform;
+            rt.anchorMin = Vector2.zero;
+            rt.anchorMax = Vector2.one;
+            rt.offsetMin = new Vector2(12f, 8f);
+            rt.offsetMax = new Vector2(-12f, -8f);
+
+            // Best Fit 自动缩字兜底（两行文案也能完整落在按钮内）
+            confirmLabel.lineSpacing = 0.9f;
+            confirmLabel.alignment = TextAnchor.MiddleCenter;
+            confirmLabel.resizeTextForBestFit = true;
+            confirmLabel.resizeTextMinSize = 16;
+            confirmLabel.resizeTextMaxSize = 38;
+        }
+
+        // 按钮上的视频图标不再使用，保持隐藏（文案本身已写明「看广告」）
+        if (btnConfirm != null)
+        {
+            Transform icon = btnConfirm.transform.Find("icon");
+            if (icon != null)
+                icon.gameObject.SetActive(false);
+        }
     }
 
     /// <summary>
