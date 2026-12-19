@@ -5,7 +5,7 @@ using UnityEngine.SceneManagement;
 namespace WanFeng
 {
     /// <summary>
-    /// 启动 Logo（闯障登顶望川）
+    /// 启动 Logo（探秘突破障碍）
     /// 需求：只在「游戏启动后第一次进来」的这一个画面里，居中显示一次；其它任何时候都不出现。
     ///  - 整个启动过程只创建一次（static 标记），进关 / 重开 / 回主菜单都不会再弹
     ///  - 不再缩到顶部变成小标牌

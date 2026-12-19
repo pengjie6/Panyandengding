@@ -15,12 +15,12 @@ RenderSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 9
   m_Fog: 1
-  m_FogColor: {r: 0.5911949, g: 0.9651586, b: 1, a: 1}
+  m_FogColor: {r: 0.471523, g: 0.791523, b: 0.420072, a: 1}
   m_FogMode: 1
   m_FogDensity: 0.01
   m_LinearFogStart: 25
   m_LinearFogEnd: 300
-  m_AmbientSkyColor: {r: 0, g: 0.64299226, b: 1, a: 1}
+  m_AmbientSkyColor: {r: 0.27029, g: 0.59029, b: 0.266403, a: 1}
   m_AmbientEquatorColor: {r: 0.9600406, g: 0.8930817, b: 1, a: 1}
   m_AmbientGroundColor: {r: 0.9150943, g: 0.56485975, b: 0.55826503, a: 1}
   m_AmbientIntensity: 1

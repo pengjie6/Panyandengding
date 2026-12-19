@@ -1,0 +1,86 @@
+================================================================================
+探秘突破障碍 - 换皮变更记录
+日期: 2026-12-19
+状态: 未推送 git（未执行任何 git 命令，未创建/切换分支）
+目标分支: 探秘突破障碍（应从未提交前检出的 闯障登顶望川 拉出，由用户自行操作）
+备份: _Backup/探秘突破障碍_换皮前_20261219_143217/  (Assets 790MB + ProjectSettings 126K，17042 文件校验一致)
+================================================================================
+
+【重要：开工前已与用户确认的 3 项偏差】
+1. 实际游戏场景 = Assets/_Content/Scenes/MainScene.unity + 18 个关卡场景；
+   Assets/Scenes/SampleScene.unity 是未进构建的默认空场景。换皮以 MainScene+关卡为准。
+2. 旧名残留 3 处 .cs 文案 + Levels List.asset，用户确认全部替换。
+3. GUI Kit 实际只有 128/256 两套尺寸、无 Icon_PictoIcons，两套 Kit 均换。
+
+【A. 美术替换 - Assets/_Content/2D（27 张，尺寸全部保持一致）】
+- Icons/AppIcon/AppIcon_Bake.png (512x512)、AppIcon_final.png (512x512)
+  蓝底攀岩角色 -> 秘境丛林晨光背景 + 探险配色 + 藤蔓/萤火点缀（保留原构图）
+- Icons/Hat_CAT/DINO/MOUSE/PANDA/ROOSTER/DEFAULT.png (各 512x512)
+  6 顶逐顶重绘，严格保留原 alpha 轮廓（外圆环+梯形帽）：
+  CAT=藤叶帽 / DINO=图腾帽 / MOUSE=藤蔓帽 / PANDA=竹叶帽 /
+  ROOSTER=萤火灯帽 / DEFAULT=石板帽
+- LoadingIcon.png (128x128)：藤蔓圆环 + 图腾 + 萤火
+- Sprites/ 15 张：宝石->秘境水晶(青绿)、礼盒->藤蔓礼盒、金币->古币(青铜金)、
+  宝箱->藤蔓石板宝箱+图腾纹、钥匙/通行证->藤绿古铜。
+  清单：Icon_ImageIcon_GemGold / Gift_Blue / Gift_Purple / Glod01_l / Glod01_l_d /
+  Glod01_s / Glod02 / Icon_Key_Gold / Icon_Reward_Pass_gold / Icon_ShopIcon_Gold0~4 /
+  Icon_ShopIcon_SpecialChest
+- Textures/SkyBox_City.png (1024x1024)：秘境丛林遗迹晨光（Pollinations 生成，去水印，
+  裁切+暖化）。
+- HC_CircleInnerFade_02.png (512x512)、HC_CircleStretched_upward.png (256x256)：
+  丛林绿渐变 + 萤火点缀。
+- 生成方式：Pollinations 优先（天空盒），其余本地 PIL 按原图 alpha 轮廓合成。
+
+【B. GUI Kit（两套共 15 张，仅 Frame 与 Icon_ItemIcons 白名单目录）】
+- Assets/GUI PRO Kit - Simple Casual/Sprite/Component/ 下 Frame(9) + ItemIcons_256(1)
+- Assets/ThirdParty/GUI PRO Kit - Simple Casual/Sprite/Component/ 下 Frame(4) + ItemIcons_128(1) + smile(1)
+- 蓝色系 -> 藤蔓石板风：藤绿框 + 藤叶 + 萤火点，币->古币青铜金。
+  两套 128/256 尺寸同步换新。未动 Button/Label/Demo 等非白名单目录。
+
+【C. AdSDK/Resources UI（18 张）】
+- 已换：ui_btn_gold/jade、ui_button_blue/brown、ui_coin、ui_reward_panel、
+  ui_upgrades_frame、按钮、领取按钮、侧边栏系列、close、×、+、Tip_NoAd、vd 等 18 张
+- 严格排除（原样保留）：ima1.png、ima2.png、logo.png、登峰踏破难关cbl.png、雪落无声闯关600.png
+- 未动任何广告 AppId / 广告位 ID 配置。
+
+【D. 配色（仅改颜色数值，未改 shader 引用与结构）】
+- _Content 下材质颜色行 106 处：Environment/Items/Obstacles/Ropes/WallGrabs/
+  ProtoMaterials + CharacterSkins 全部，映射为丛林绿调（保留明暗层次）。
+- 场景 18 个：MainScene + 17 关卡的 m_FogColor / m_AmbientSkyColor 改丛林绿。
+  场景 YAML 换行结构保留：MainScene 6322 行，去颜色值后结构差异 0 行。
+
+【E. Toon Shader（新增独立文件，未强制启用）】
+- 新增 Assets/_Content/Shaders/TanmiToonLit.shader（URP 14 卡通渲染：3 阶色阶 + 描边）。
+- 现有所有材质的 m_Shader 引用未改（与备份逐字节一致），故当前游戏外观不受影响。
+- 如需启用：在 Unity 手动把目标材质的 Shader 切为 Tanmi/ToonLit（用户自主决定）。
+
+【F. 放弃项及原因】
+- prefab 骨骼缩放（Q 版头身比）：角色 Char_Full Root Skins.prefab 使用 PuppetMaster
+  布娃娃物理链，Head/四肢骨骼均挂 Rigidbody+Collider+Joint，缩放 Transform 会改变
+  碰撞体尺寸与物理质心，违反"攀爬判定/玩法不改"底线，故放弃。若要真 Q 版比例需重做
+  fbx（用户禁止），本轮不实施。
+
+【G. 文案与配置】
+- ProjectSettings/ProjectSettings.asset: productName -> 探秘突破障碍
+  （保留 \uXXXX 大写转义格式，YAML 结构不变）
+- AdSDK/Scripts/PaiHangBang.cs:219 分享文案 -> 探秘突破障碍（仅字符串）
+- AdSDK/Scripts/TikTokPlatform.cs:566 视频话题 -> 探秘突破障碍（仅字符串）
+- _Content/Scripts/UI/LogoInjector.cs:8 注释 -> 探秘突破障碍（仅注释文字）
+- _Content/Levels/Levels List.asset: 望川之巅 -> 秘境之巅
+- 其余 .cs 代码、数值类配置资产未改。
+
+【H. 禁改项确认】
+- Feel / Doozy / OPS / Plugins 目录 diff 为零
+- tt-minigame / game.json 未动
+- Logos/ 下 8 张 Azur/Lootgrounds 品牌 logo 未动
+- 音频与字体零改动
+- .meta 的 guid 零改动（全部 .meta diff 为零）
+- 3D 模型 fbx / 动画未动
+
+【验收结果】
+- 旧名"闯障登顶望川/望川之巅"全量 grep：零残留
+- 2D 白名单 27 张：张数齐全、尺寸与原图一致
+- GUI Kit 两套尺寸同步换新
+- productName = 探秘突破障碍
+- 场景 hierarchy 不变（结构差异 0 行）
+================================================================================
