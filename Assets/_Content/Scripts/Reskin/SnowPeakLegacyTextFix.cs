@@ -1,6 +1,6 @@
-// 雪山登峰换皮 · 旧版 UI.Text 可读性与文案修复（新建独立文件，不修改任何现有代码）
+// 探秘突破障碍换皮 · 旧版 UI.Text 可读性与文案修复（新建独立文件，不修改任何现有代码）
 // 背景：AdConfirm 等弹窗用的是旧版 UnityEngine.UI.Text（非 TMP），
-//       浅蓝底上的白字看不清；且文案里仍有旧名。本脚本运行时统一处理。
+//       浅色底上的白字看不清；且文案里仍有旧名。本脚本运行时统一处理。
 // 铁律：中文全用 \u 转义；不引用任何现有项目类型；不动 prefab / .meta / OPS。
 using System;
 using UnityEngine;
@@ -15,13 +15,13 @@ namespace SnowPeak
         // 旧 -> 新文案
         private static readonly string[][] TextMap =
         {
-            new[] { "\u5CB3\u6676", "\u51B0\u6676" },                          // 岳晶->冰晶 [rename]
-            new[] { "\u770B\u5E7F\u544A\u9886\u5CB3\u6676", "\u770B\u5E7F\u544A\u9886\u51B0\u6676" }, // 看广告领岳晶->看广告领冰晶 [rename]
-            new[] { "\u767B\u9876\u671B\u5DDD", "\u767B\u5CF0\u8E0F\u7834\u96BE\u5173" }, // [rename]
+            new[] { "\u5CB3\u6676", "\u85E4\u6676" },                          // 岳晶->藤晶 [rename]
+            new[] { "\u770B\u5E7F\u544A\u9886\u5CB3\u6676", "\u770B\u5E7F\u544A\u9886\u85E4\u6676" }, // 看广告领岳晶->看广告领藤晶 [rename]
+            new[] { "\u767B\u9876\u671B\u5DDD", "\u63A2\u79D8\u7A81\u7834\u969C\u788D" }, // [rename]
         };
 
         // 深色文字（用于浅蓝底上）；深蓝按钮上的白字保持不动
-        private static readonly Color InkDark = new Color(0.06f, 0.20f, 0.38f, 1f);
+        private static readonly Color InkDark = new Color(0.06f, 0.24f, 0.14f, 1f);
 
         private float _scanTimer;
 

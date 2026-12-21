@@ -83,4 +83,113 @@
 - GUI Kit 两套尺寸同步换新
 - productName = 探秘突破障碍
 - 场景 hierarchy 不变（结构差异 0 行）
+
+================================================================================
+【2026-12-19 18:30 二次核对与补齐】（同一天，用户复核后确认的三项决定）
+状态：未推送 git（全程未执行任何 git 命令；当前检出分支已是"探秘突破障碍"，
+      由用户自行操作，助手未创建/切换分支）
+决定1=补齐遗漏并重出验收；决定2=根目录 project.config.json 改新名；
+决定3=tt-minigame 内旧名列豁免、不改。
+
+新增改动（1 处）：
+- 根目录 project.config.json: projectname "闯障登顶望川" -> "探秘突破障碍"
+  * 改前单文件备份：_Backup/探秘突破障碍_换皮前_20261219_143217/project.config.json
+  * appid (tt1ede686380a0448002) 与其余所有字段逐字节一致，仅 projectname 变更
+  * 该文件不在此前备份范围（此前仅 Assets/ + ProjectSettings/），本轮已补入备份
+
+逐文件哈希复核（当前 vs 备份，确认上轮成果仍在）：
+- 2D 白名单：AppIcon×2 / 6顶帽子 / LoadingIcon / Sprites×15 / SkyBox_City / HC×2
+  = 27 张全部 CHANGED；Sprites 白名单外 Icon_MenuIcon04_Reward.Png = SAME（未动）
+- GUI Kit #1 (Assets/GUI PRO Kit...) Frame×9+ItemIcons×1 = 10 张 CHANGED（Button 非白名单未动）
+- GUI Kit #2 (Assets/ThirdParty/GUI PRO Kit...) Frame×4+ItemIcons_128×1+smile×1 = 5 张 CHANGED
+- AdSDK/Resources UI 18 张 CHANGED；豁免 5 张 SAME：
+  ima1 / ima2 / logo / 登峰踏破难关cbl / 雪落无声闯关600（广告位ID未动）
+- 3 个 .cs 忽略换行符后真实差异=仅文案字符串各 1 行（PaiHangBang 分享文案 /
+  TikTokPlatform 话题 / LogoInjector 注释），无逻辑改动
+- 禁改目录 diff=0：Feel(3587) / Doozy(7287) / Plugins(2245) / OPS(111) 文件
+- 音频 .mp3/.wav/.ogg、字体 .ttf/.otf、fbx、anim diff=0
+- .meta：仅新增 TanmiToonLit.shader.meta（上轮新增独立文件）；所有既有 .meta guid 零改动
+- 场景 23 个：抹掉颜色数值行后结构差异=0 行（hierarchy 不变）
+- 品牌 Logos/ 8 张 = SAME（未动，符合豁免）
+
+旧名残留最终分类（grep 现役文件）：
+- 游戏运行内容(Assets 现役 + ProjectSettings + 根目录配置)：0 处残留 ✅
+- 豁免未改（用户决定3 / 禁令）：tt-minigame/（project.config.json、webgl.data、
+  index.html）、8 张品牌 logo、.git 历史、备份目录
+- 非白名单开发工具目录 _uitools/：旧名仅存在于上一轮的工具脚本(*.py 文案常量)、
+  历史备份(_bak_LogoInjector.cs.bak)、历史清单(*.md)中；非游戏运行内容，
+  按"只动白名单"约束未改动，如需清理须用户另行授权
+
+说明：用户指令描述的 SampleScene.unity 是未入构建的空场景（无 m_Text 字段），
+真实游戏场景为 Assets/_Content/Scenes/MainScene.unity + 15 个关卡场景；
+Sprites 描述"14 张"实际枚举为 15 个文件名。以上偏差此前已与用户确认。
+================================================================================
+
+================================================================================
+【2026-12-19 18:55 三次补换：运行时品牌图 + Biom 背景（用户反馈"游戏里还是
+  登峰踏破难关风格"后追查到的漏网资源）】
+状态：未推送 git（全程未执行任何 git 命令）
+根因：用户看到的旧风格来自上轮完全没碰的运行时资源（不在原白名单）：
+  - LogoInjector.cs 通过 Resources.Load<Sprite>("UI/wq_logo") 加载启动 Logo，
+    原图是蓝色雪山 + "登峰踏破难关 / 踏破千障·登顶见曙光"，全屏第一个画面。
+  - wq_logo_bar.png 横幅图写"闯障登顶望川 / 登顶望川·再攀一峰"。
+  - Bioms.asset 4 套关卡背景轮换（CameraManager.SetBiom 设为相机背景）：
+    Biom1=SkyBox_Mountains(雪山)、2=SkyBox_City(已换成丛林)、3=Tropical(热带)、
+    4=Egypt(埃及)，即 4 套里 3 套仍是旧主题。
+用户三项决定：①两张 Logo 都重绘 ②slogan 重写为探秘主题 ③3 张背景全换秘境丛林；
+绘制方式：PIL 本地绘制（零积分、无水印、文字可控）。
+
+本轮改动（5 张，均保留原尺寸与 .meta guid，逐字节对照已换/尺寸一致）：
+- Assets/Resources/UI/wq_logo.png 1024x1024：深绿徽章+晨光+图腾崖壁+藤蔓+萤火，
+  标题"探秘突破障碍"，slogan 重写"秘境寻踪 · 攀越无界"
+- Assets/Resources/UI/wq_logo_bar.png 1024x320：藤蔓石板圆角横幅+秘境徽章，
+  标题"探秘突破障碍"，slogan"探秘突破 · 勇攀秘境"
+- Assets/_Content/2D/Textures/SkyBox_Mountains/Tropical/Egypt.png 各 1024x1024：
+  统一改为秘境丛林晨光扁平卡通风（峡谷遗迹/雨林瀑布/图腾神庙三构图），
+  丛林绿渐变+遗迹剪影+藤蔓+萤火，与 SkyBox_City 同色板。
+- 绘制脚本：_uitools/gen_tanmi_runtime_art.py（本地 PIL，可复现）
+
+备份（均补入 _Backup/探秘突破障碍_换皮前_20261219_143217/）：
+  Assets/Resources/UI/wq_logo.png、wq_logo_bar.png、
+  Assets/_Content/2D/Textures/SkyBox_Mountains/Tropical/Egypt.png
+
+验收：
+- 5 张图尺寸与原图一致、.meta guid 未变、哈希已变更（确认真的换了）
+- 游戏运行内容（Assets 现役 + ProjectSettings + 根目录配置）旧名 grep 零残留
+- 禁改目录二次复核 diff 全零：Feel(3587)/Doozy(7287)/Plugins(2245)/
+  OPS(111)/品牌Logos(16)；tt-minigame 与 game.json 本轮未改动
+================================================================================
+
+================================================================================
+【2026-12-19 19:0x 四次修复：找到"游戏里还是冰雪"的真正根因 —— 运行时雪山脚本】
+状态：未推送 git（全程未执行任何 git 命令）
+用户截图反馈：Game 视图里攀爬墙仍是白色冰雪、UI 仍雪山主题。此前改的静态材质/
+  图片之所以无效，是因为工程里有一套此前(12-09)遗留的「雪山登峰」运行时换皮脚本，
+  每 0.35~0.4 秒强制覆盖材质颜色与文案，压过了所有静态改动。
+
+根因脚本（3 个，均通过 [RuntimeInitializeOnLoadMethod] 自动启动、常驻 DontDestroyOnLoad）：
+- Assets/_Content/Scripts/Reskin/SnowPeakReskin.cs
+    * ApplySnowPalette：把名字含 Orange 的材质 SetColor 成雪山蓝 (0.42,0.72,0.94) —— 白墙元凶
+    * TextMap 把文案改成"登峰踏破难关/雪途受阻/雪巅铺"；注入"踏破难关"大字与"海拔N米·超越雪线"
+- Assets/_Content/Scripts/Reskin/SnowPeakNamesReskin.cs
+    * 15 个关卡名、道具/货币/角色名运行时改成雪山命名（岳晶→冰晶、金币→雪币、望川→踏峰等）；文字加蓝色描边
+- Assets/_Content/Scripts/Reskin/SnowPeakLegacyTextFix.cs
+    * 弹窗文案改雪山主题；部分文字改深蓝色
+
+用户决定：①三个脚本改写为丛林主题（保留机制）②授权改 .cs 的主题字符串/颜色。
+改动原则：只改字符串字面量(\u转义右值)、Color 数值、注释；左值(匹配用原文)、
+  控制流、方法、类结构、行数全部不变（diff 逐行核对确认）。
+- 颜色：雪山蓝(0.42,0.72,0.94)->丛林绿(0.22,0.55,0.32)；大字/海拔字->藤叶绿/萤火黄；
+  描边深蓝->深绿、墨蓝->墨绿
+- 文案：登峰踏破难关->探秘突破障碍、踏破难关->突破障碍、雪途受阻->攀越受阻、
+  雪巅铺->秘境铺、海拔->秘境、超越雪线->攀越无界；15 关卡名->秘境丛林命名；
+  冰晶->藤晶、金币/雪币->古币、望川/踏峰->秘境、雪猴猫龙熊鸡鼠->藤/竹/公/老 等
+- 备份：3 个脚本改前已存入 _Backup/.../Assets/_Content/Scripts/Reskin/
+- 改写脚本：_uitools/rewrite_snowpeak_to_tanmi.py（可复现，逐条断言命中）
+
+验收：
+- 3 脚本行数与结构行(method/class/RuntimeInit/new[])数量与备份完全一致
+- diff 仅字符串/颜色/注释行；雪山文案转义(\u96EA/\u51B0/\u8E0F\u7834\u96BE\u5173)在该目录零残留
+- 其余注入器 JiliBtnAutoHide / WinInterstitialOnClear 与主题无关且未改（哈希一致）
+- 提示：需在 Unity 中重新编译脚本 + 重新进入 Play 才能看到运行时脚本的新主题生效
 ================================================================================

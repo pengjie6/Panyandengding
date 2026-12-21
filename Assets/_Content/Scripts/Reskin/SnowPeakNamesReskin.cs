@@ -1,4 +1,4 @@
-// 雪山登峰换皮 · 命名与可读性增强（新建独立文件，不修改任何现有代码）
+// 探秘突破障碍换皮 · 命名与可读性增强（新建独立文件，不修改任何现有代码）
 // 职责：1) 关卡名（ScriptableObject 字段，反射改值，不动 .asset 本体）
 //       2) 道具/货币/角色名运行时替换（TMP 文本）
 //       3) 换图后文字可读性增强（提高对比度/描边）
@@ -16,34 +16,34 @@ namespace SnowPeak
         private const string RootName = "__SnowPeak_Names_Root"; // [rename]
         private static readonly string[][] LevelNames =
         {
-            new[] { "\u65ED\u65E5\u521D\u767B", "\u96EA\u5CF0\u521D\u767B" },
-            new[] { "\u5CB3\u6676\u5C0F\u5F84", "\u51B0\u6676\u5C0F\u5F84" },
-            new[] { "\u82CD\u5D16\u56DE\u5ECA", "\u82CD\u96EA\u56DE\u5ECA" },
-            new[] { "\u6D41\u4E91\u77F3\u9636", "\u6D41\u4E91\u51B0\u9636" },
-            new[] { "\u4E91\u6D77\u6D6E\u821F", "\u4E91\u6D77\u767B\u821F" },
-            new[] { "\u6EAA\u8C37\u6D45\u6EE9", "\u51B0\u8C37\u6D45\u6EE9" },
-            new[] { "\u76D8\u5C71\u56DE\u65CB", "\u76D8\u96EA\u56DE\u65CB" },
-            new[] { "\u677E\u6D9B\u4F4E\u8BED", "\u677E\u96EA\u4F4E\u8BED" },
-            new[] { "\u788E\u6676\u98DE\u7011", "\u788E\u51B0\u98DE\u7011" },
-            new[] { "\u98CE\u8D77\u4E91\u6D8C", "\u98CE\u96EA\u4E91\u6D8C" },
-            new[] { "\u4E91\u6D77\u6D6E\u6865", "\u4E91\u6D77\u51B0\u6865" },
-            new[] { "\u7EDD\u58C1\u6808\u9053", "\u7EDD\u96EA\u6808\u9053" },
-            new[] { "\u7834\u6653\u767B\u7A0B", "\u7834\u6653\u96EA\u7A0B" },
-            new[] { "\u51CC\u4E91\u4E4B\u5DC5", "\u51CC\u96EA\u4E4B\u5DC5" },
-            new[] { "\u671B\u5DDD\u4E4B\u5DC5", "\u8E0F\u7834\u4E4B\u5DC5" },
+            new[] { "\u65ED\u65E5\u521D\u767B", "\u79D8\u5883\u521D\u63A2" },
+            new[] { "\u5CB3\u6676\u5C0F\u5F84", "\u85E4\u6676\u5C0F\u5F84" },
+            new[] { "\u82CD\u5D16\u56DE\u5ECA", "\u53E4\u6728\u56DE\u5ECA" },
+            new[] { "\u6D41\u4E91\u77F3\u9636", "\u6D41\u87B4\u77F3\u9636" },
+            new[] { "\u4E91\u6D77\u6D6E\u821F", "\u4E91\u6D77\u5BFB\u821F" },
+            new[] { "\u6EAA\u8C37\u6D45\u6EE9", "\u85E4\u8C37\u6D45\u6EE9" },
+            new[] { "\u76D8\u5C71\u56DE\u65CB", "\u76D8\u85E4\u56DE\u65CB" },
+            new[] { "\u677E\u6D9B\u4F4E\u8BED", "\u6797\u6D66\u4F4E\u8BED" },
+            new[] { "\u788E\u6676\u98DE\u7011", "\u87B4\u5149\u98DE\u7011" },
+            new[] { "\u98CE\u8D77\u4E91\u6D8C", "\u98CE\u8D77\u6797\u6D8C" },
+            new[] { "\u4E91\u6D77\u6D6E\u6865", "\u4E91\u6D77\u85E4\u6865" },
+            new[] { "\u7EDD\u58C1\u6808\u9053", "\u7EDD\u58C1\u85E4\u9053" },
+            new[] { "\u7834\u6653\u767B\u7A0B", "\u7834\u6653\u63A2\u7A0B" },
+            new[] { "\u51CC\u4E91\u4E4B\u5DC5", "\u85E4\u51A0\u4E4B\u5DC5" },
+            new[] { "\u671B\u5DDD\u4E4B\u5DC5", "\u79D8\u5883\u4E4B\u5DC5" },
         }; // [rename]
         private static readonly string[][] NameMap =
         {
-            new[] { "\u5CB3\u6676", "\u51B0\u6676" }, // [rename]
-            new[] { "\u91D1\u5E01", "\u96EA\u5E01" }, // [rename]
-            new[] { "\u94A5\u5319", "\u51B0\u94A5" }, // [rename]
-            new[] { "\u671B\u5DDD", "\u8E0F\u5CF0" }, // [rename]
-            new[] { "\u7334\u5B50", "\u96EA\u733F" }, // [rename]
-            new[] { "\u5C0F\u732B", "\u96EA\u732B" }, // [rename]
-            new[] { "\u6050\u9F99", "\u51B0\u9F99" }, // [rename]
-            new[] { "\u718A\u732B", "\u96EA\u718A" }, // [rename]
-            new[] { "\u516C\u9E21", "\u96EA\u9E21" }, // [rename]
-            new[] { "\u8001\u9F20", "\u96EA\u9F20" }, // [rename]
+            new[] { "\u5CB3\u6676", "\u85E4\u6676" }, // [rename]
+            new[] { "\u91D1\u5E01", "\u53E4\u5E01" }, // [rename]
+            new[] { "\u94A5\u5319", "\u85E4\u94A5" }, // [rename]
+            new[] { "\u671B\u5DDD", "\u79D8\u5883" }, // [rename]
+            new[] { "\u7334\u5B50", "\u85E4\u7334" }, // [rename]
+            new[] { "\u5C0F\u732B", "\u85E4\u732B" }, // [rename]
+            new[] { "\u6050\u9F99", "\u85E4\u9F99" }, // [rename]
+            new[] { "\u718A\u732B", "\u7AF9\u718A" }, // [rename]
+            new[] { "\u516C\u9E21", "\u516C\u9E21" }, // [rename]
+            new[] { "\u8001\u9F20", "\u8001\u9F20" }, // [rename]
             new[] { "\u8DF3\u8FC7", "\u7565\u8FC7" }, // [rename]
             new[] { "\u91CD\u7F6E", "\u91CD\u6765" }, // [rename]
             new[] { "\u9886\u8D70", "\u6536\u4E0B" }, // [rename]
@@ -90,7 +90,7 @@ namespace SnowPeak
                 if (inst.HasProperty("_outlineWidth"))
                     inst.SetFloat("_outlineWidth", 0.22f);
                 if (inst.HasProperty("_OutlineColor"))
-                    inst.SetColor("_OutlineColor", new Color(0.05f, 0.18f, 0.32f, 0.9f));
+                    inst.SetColor("_OutlineColor", new Color(0.06f, 0.22f, 0.14f, 0.9f));
             }
         }
 

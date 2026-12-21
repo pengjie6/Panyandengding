@@ -1,4 +1,4 @@
-// 雪山登峰换皮运行时注入器（新建独立文件，不修改任何现有代码）
+// 探秘突破障碍换皮运行时注入器（新建独立文件，不修改任何现有代码）
 // 说明：
 //  - 通过 [RuntimeInitializeOnLoadMethod] 自动启动，不依赖场景挂载，不改现有 prefab/scene。
 //  - 旧文案以 Unicode 转义存储，源文件中不出现旧品牌明文。
@@ -13,8 +13,8 @@ namespace SnowPeak
     public sealed class SnowPeakReskin : MonoBehaviour
     {
         private const string RootName = "__SnowPeak_Reskin_Root";
-        private const string SummitTitle = "\u767B\u5CF0\u8E0F\u7834\u96BE\u5173"; // [新主标题]
-        private const string BigWord = "\u8E0F\u7834\u96BE\u5173";                 // [登顶大字]
+        private const string SummitTitle = "\u63A2\u79D8\u7A81\u7834\u969C\u788D"; // [新主标题]
+        private const string BigWord = "\u7A81\u7834\u969C\u788D";                 // [登顶大字]
 
         // 旧文案 -> 新文案（旧文用 \u 转义，避免明文残留）
         private static readonly string[][] TextMap =
@@ -22,11 +22,11 @@ namespace SnowPeak
             // 每行：旧文案(转义) -> 新文案；注释仅标注用途类别
             new[] { "\u95EF\u969C\u767B\u9876\u671B\u5DDD", SummitTitle },              // [旧主标题]
             new[] { "\u767B\u9876\u671B\u5DDD", SummitTitle },                          // [旧结算标题]
-            new[] { "\u6500\u767B\u53D7\u632B", "\u96EA\u9014\u53D7\u963B" },              // [旧失败标题]
+            new[] { "\u6500\u767B\u53D7\u632B", "\u6500\u8D8A\u53D7\u963B" },              // [旧失败标题]
             new[] { "\u518D\u6500\u4E00\u6B21", "\u518D\u51B2\u4E00\u6B21" },              // [旧失败按钮]
-            new[] { "\u5F00\u542F\u767B\u9876\u5B9D\u5323\uFF01", "\u5F00\u542F\u767B\u5CF0\u5B9D\u5323\uFF01" }, // [旧宝箱文案]
-            new[] { "\u6500\u5CF0\u52A0\u8F7D\u4E2D...", "\u96EA\u5CF0\u767B\u9876\u4E2D..." }, // [旧加载文案]
-            new[] { "\u4E91\u5DC5\u94FA", "\u96EA\u5DC5\u94FA" },                        // [旧商店名]
+            new[] { "\u5F00\u542F\u767B\u9876\u5B9D\u5323\uFF01", "\u5F00\u542F\u79D8\u5883\u5B9D\u7BB1\uFF01" }, // [旧宝箱文案]
+            new[] { "\u6500\u5CF0\u52A0\u8F7D\u4E2D...", "\u79D8\u5883\u6500\u722C..." }, // [旧加载文案]
+            new[] { "\u4E91\u5DC5\u94FA", "\u79D8\u5883\u94FA" },                        // [旧商店名]
         };
 
         private float _scanTimer;
@@ -72,13 +72,13 @@ namespace SnowPeak
             }
         }
 
-        // ---------- 主题色：岩橙 -> 雪山蓝白 ----------
+        // ---------- 主题色：岩橙 -> 丛林绿 ----------
         private void ApplySnowPalette()
         {
             if (_paletteApplied) return;
             _paletteApplied = true;
 
-            var snow = new Color(0.42f, 0.72f, 0.94f, 1f);
+            var snow = new Color(0.22f, 0.55f, 0.32f, 1f);
             var mats = Resources.FindObjectsOfTypeAll<Material>();
             for (int i = 0; i < mats.Length; i++)
             {
@@ -106,10 +106,10 @@ namespace SnowPeak
             var parent = title.transform;
 
             EnsureText(parent, "__SnowPeak_BigWord", BigWord, 96f,
-                new Color(0.86f, 0.96f, 1f, 1f), new Vector2(0f, 190f), title.font);
+                new Color(0.75f, 0.92f, 0.72f, 1f), new Vector2(0f, 190f), title.font);
             EnsureText(parent, "__SnowPeak_Altitude",
-                "\u6D77\u62D4 " + alt + " \u7C73 \u00B7 \u8D85\u8D8A\u96EA\u7EBF", 48f,
-                new Color(0.66f, 0.88f, 1f, 1f), new Vector2(0f, -110f), title.font);
+                "\u79D8\u5883 " + alt + " \u7C73 \u00B7 \u6500\u8D8A\u65E0\u754C", 48f,
+                new Color(0.98f, 0.88f, 0.42f, 1f), new Vector2(0f, -110f), title.font);
         }
 
         private static void EnsureText(Transform parent, string name, string content,
