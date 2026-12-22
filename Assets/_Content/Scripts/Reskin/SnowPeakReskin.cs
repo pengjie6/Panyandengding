@@ -72,13 +72,13 @@ namespace SnowPeak
             }
         }
 
-        // ---------- 主题色：岩橙 -> 丛林绿 ----------
+        // ---------- 主题色：攀爬点 -> 暖阳橙（与墙材质一致，避免运行时打回绿） ----------
         private void ApplySnowPalette()
         {
             if (_paletteApplied) return;
             _paletteApplied = true;
 
-            var snow = new Color(0.22f, 0.55f, 0.32f, 1f);
+            var snow = new Color(1.0f, 0.588f, 0.216f, 1f);
             var mats = Resources.FindObjectsOfTypeAll<Material>();
             for (int i = 0; i < mats.Length; i++)
             {

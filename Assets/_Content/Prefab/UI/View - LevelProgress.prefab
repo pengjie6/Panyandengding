@@ -679,8 +679,8 @@ MonoBehaviour:
     LevelBackground: {fileID: 8109294388986932626}
   - LevelNumber: {fileID: 5163245545364041568}
     LevelBackground: {fileID: 773445658099765102}
-  _currentColor: {r: 0.15686275, g: 0.8117647, b: 1, a: 1}
-  _nonCurrentColor: {r: 0.65882355, g: 0.65882355, b: 0.65882355, a: 1}
+  _currentColor: {r: 1, g: 0.65, b: 0.2, a: 1}
+  _nonCurrentColor: {r: 0.75, g: 0.72, b: 0.68, a: 1}
 --- !u!1 &7067880742167835138
 GameObject:
   m_ObjectHideFlags: 0

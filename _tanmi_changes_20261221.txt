@@ -1,0 +1,202 @@
+================================================================================
+探秘突破障碍 - Q版卡通风换肤变更记录
+日期: 2026-12-21
+状态: 未推送 git（全程未执行任何 git 写操作；仅只读 git show 导出其它分支图片做对比）
+当前分支: 探秘突破障碍
+备份: _Backup/探秘突破障碍_Q版卡通化前_20261221_100620/（65 张图片，改前逐份备份）
+================================================================================
+
+【需求与确认】
+用户反馈：当前分支换皮后，UI 与整体图片风格与另一分支「闯障登顶望川」过于相似，
+要求改走卡通风、且不与任何分支相似。
+对比结论（只读 git show 导出三分支 Logo/SkyBox 对比）：
+  - 闯障登顶望川 Logo：深墨绿圆徽章 + 山峰 + 橙日 + 大字（扁平几何徽章风）
+  - 登峰踏破难关 Logo：雪山蓝圆徽章 + 雪山 + 大字（扁平几何徽章风）
+  - 探秘突破障碍（旧）：深绿圆徽章 + 图腾 + 大字 —— 与上面两个是同一模板，仅换色，故"撞风格"
+用户两项决定：①画风=Q版可爱角色风 ②主色=暖阳金橙+翠绿。
+
+【改动方案：彻底换构图 + 换色板，不再用"圆徽章+山"模板】
+新视觉语言：Q版大眼睛小探险家角色 + 圆润橡胶粗描边 + 暖阳金橙/翠绿 + 圆点云朵/气泡字。
+色板：暖阳金橙(255,177,60) / 奶油黄(255,233,168) / 翠绿(63,191,111) / 深可可描边(58,42,30)。
+
+【A. 核心品牌图（PIL 本地绘制，全新构图）】
+- Assets/Resources/UI/wq_logo.png 1024x1024：Q版小探险家（猫耳帽/大眼睛/腮红/举双手）
+  + 暖阳圆形背景 + 圆润金橙描边大字「探秘突破障碍」+ 翠绿胶囊 slogan「秘境寻踪·攀越无界」
+- Assets/Resources/UI/wq_logo_bar.png 1024x320：同款 Q版角色 + 橙色气泡横幅 + 标题/slogan
+- Assets/_Content/2D/Textures/SkyBox_{City,Mountains,Tropical,Egypt}.png 各 1024x1024：
+  4 张卡通天空（暖阳拱门/天蓝瀑布/图腾柱），圆云朵+大太阳+卡通圆树+小花，4 套各不相同
+- Assets/_Content/2D/Icons/AppIcon/{AppIcon_Bake,AppIcon_final}.png 各 512x512：
+  暖色圆角气泡底 + Q版角色
+- Assets/_Content/2D/Icons/Hat_{CAT,DINO,MOUSE,PANDA,ROOSTER,DEFAULT}.png 各 512x512：
+  保留原图梯形帽轮廓，Q版卡通化：猫耳/恐龙鳍/大圆耳/熊猫耳/鸡冠萤火灯/探险帽
+
+【B. 图标集（读取原图 alpha 遮罩保留精确轮廓，内部换暖色渐变+描边+高光）】
+- Sprites 15 张：水晶→翠绿、礼盒/宝箱→暖橙、金币→金橙、钥匙→金铜、通行证→翠绿
+- 2D 根 3 张：HC_CircleInnerFade_02 / HC_CircleStretched_upward / LoadingIcon
+- GUI Kit 两套白名单（Frame + ItemIcons）：#1 10 张、#2 5 张，仅白名单目录
+- AdSDK/Resources UI 18 张（排除 ima1/ima2/logo/登峰踏破难关cbl/雪落无声闯关600）
+共 51 张，尺寸与原图逐一相同。
+
+【生成脚本（本地 PIL，零积分、无水印、可复现）】
+- _uitools/gen_qcartoon_brand.py（品牌图/背景/AppIcon/帽子）
+- _uitools/gen_qcartoon_hats.py（6 顶帽子）
+- _uitools/gen_qcartoon_icons.py（51 张图标集）
+
+【验收结果】
+- 65 张图：尺寸不符 0、.meta guid 不符 0、未换 0（全部哈希已变）
+- 风格区分：三分支 Logo 哈希互不相同；当前为 Q版角色风，另两个为扁平徽章风
+- 禁改目录 diff 全零：Feel(3587) / Doozy(7287) / Plugins(2245) / OPS(111)
+- 品牌 Logos/ 8 张未动；ima1/ima2/广告 AppId 与广告位 ID 未动
+- game.json / tt-minigame/ / .cs / 场景 / 音频 / 字体 本轮均未改
+- 4 张 Biom 背景文件名与哈希一一对应、各不相同（修复了脚本 variant 保存路径 bug）
+
+【提示】
+需在 Unity 中重新导入（Refresh）新图后重进 Play 才能看到最新 Q版卡通效果。
+运行时脚本 SnowPeakReskin 等已在 12-19 改为丛林主题（颜色/文案），本轮未再改动。
+================================================================================
+
+================================================================================
+【2026-12-21 10:1x 补充：攀爬墙 + 主角 改 Q版卡通配色】
+状态：未推送 git（无 git 写操作）
+用户反馈：换图后攀爬的墙和主角仍是上一轮的丛林绿，没跟上暖阳卡通主题。
+用户三项决定：①墙=暖橙奶油石块 ②主角6套各一个卡通主色 ③只改材质颜色不动模型。
+
+改动（仅改 _Color/_BaseColor 数值，保留明暗层次；shader/模型/玩法零改动）：
+- 墙/障碍/岩石 12 个材质 -> 暖橙奶油石块：
+  攀爬点 White=奶油金 / White2=暖橙 / Orange=蜜橙 / Yellow=柠檬黄；
+  墙体 Wall01/02=奶油石块浅中亮层次；Rock=暖灰奶油；Rope=藤绿；
+  Coin/Key=金橙。
+- 主角 6 套皮肤各一主色（Body/Torso/Jeans/Sneaker+鞋底 分层明暗）：
+  CAT=蜜桃橙 / DINO=翠绿 / MOUSE=樱花粉 / PANDA=薄荷青 /
+  ROOSTER=柠檬黄 / DEFAULT=天空蓝；WangChuan 套=暖橙探险装。
+- ProtoMaterials 7 个（Blue/Green/Orange/Red/Yellow/Border）改明亮卡通色。
+- 关键：运行时脚本 SnowPeakReskin.ApplySnowPalette 的覆盖色由丛林绿
+  (0.22,0.55,0.32) -> 暖橙 (1.0,0.588,0.216)，避免运行时把 WallGrabs/Orange
+  材质打回绿色（这是墙"改了又变回绿"的根因）。脚本 diff 仅颜色+注释两行。
+- 备份：_Backup/探秘突破障碍_Q版卡通化前_20261221_100620/ 下 Props/CharacterSkins/
+  Materils/Reskin/SnowPeakReskin.cs
+- 脚本：_uitools/recolor_wall_character.py
+
+验收：
+- 53 个材质非颜色结构差异=0（shader引用/结构完全未动）
+- fbx/anim/controller/音频/字体 改动=0；.meta guid 不符=0
+- 运行时脚本 diff 仅 2 行（颜色数值+注释），逻辑未动
+- 主角仍是 3D 模型，仅材质换色，攀爬判定/物理/玩法不受影响
+================================================================================
+
+================================================================================
+【2026-12-21 10:3x 用户截图反馈修复：按钮变纯色块 + 墙仍泛白 + 主角没变化】
+状态：未推送 git（无 git 写操作）
+用户反馈：cebianBtn / jiliBtn 图标变成纯色图；攀爬墙"没什么变化"（仍泛白）；主角没变。
+
+根因排查（三个独立问题）：
+1) 按钮纯色块：上一轮 gen_qcartoon_icons.py 用"alpha 遮罩整块填渐变"，
+   把带内部图案的按钮图标（深绿底+浅绿白图案/文字+黄点缀）全抹成纯橙块。
+   原图实际只有 3 色：(56,122,78)深绿底 / (184,198,168)浅绿白图案 / (246,224,94)黄点缀。
+2) 墙泛白：关卡 Background 是 100x100 大 Plane（z=1 最底层），用 ProtoMaterials/Blue.mat，
+   上一轮被我改成天空蓝(0.47,0.76,0.96)，在灯光下泛白，看起来像"没换"。真正的攀爬墙
+   (White.mat, Body) 已改奶油金，但被这个大背景板盖过了观感。
+3) 主角没变：默认皮肤=DEFAULT（PlayerData.DefaultSkinName="default"），上一轮改成天空蓝，
+   与雪山蓝太接近，看不出变化。
+
+修复：
+1) 按钮图案恢复（_uitools/fix_pattern_buttons.py）：按原图 3 色精确映射重绘——
+   深绿底->暖橙(255,165,70)、浅绿白图案/文字->奶油白(255,245,215)、黄点缀->金橙(255,205,70)。
+   处理 3 张：修改侧边栏按钮图标6.png(cebianBtn)、修改侧边栏按钮图标 (1).png(jiliBtn)、
+   领取按钮.png。图案/文字细节全部保留，尺寸/guid 不变。
+   jiliBtn 上烘焙文字旧主题"看广告领冰晶"->"看广告领藤晶"（PIL 原位重绘，_uitools/fix_jili_text.py）。
+2) 背景板改暖色：Blue.mat 天空蓝->暖奶油(1.0,0.87,0.65)、Blue_light.mat->奶油白(1.0,0.94,0.82)。
+   仅颜色数值，结构一致。
+3) 主角 DEFAULT 改鲜明暖橙探险装：Body蜜桃橙/Torso暖橙/Jeans翠绿/Sneaker奶油+棕。
+4) 顺带把关卡进度数字条颜色改暖：View - LevelProgress.prefab 的
+   _currentColor 青蓝->暖橙(1,0.65,0.2)、_nonCurrentColor 灰->暖灰(0.75,0.72,0.68)，
+   结构一致（只改2色）。
+
+验收：
+- 3 张按钮图尺寸/guid 不变、图案恢复（已肉眼确认）；材质/prefab 非颜色结构差异=0
+- 本轮未动 fbx/动画/音频/字体/.cs/场景；禁改目录 diff 仍为零
+- 提示：Unity Refresh + 重进 Play 才可见（脚本覆盖色上轮已改暖橙，无需再编译脚本）
+================================================================================
+
+================================================================================
+【2026-12-21 10:5x 关键根因：贴图盖过材质色 —— 墙雪白/主角蓝的真正源头】
+状态：未推送 git（无 git 写操作）
+用户反馈：侧边栏图标不够明显；可攀爬区仍雪白。（此前多次"改了没变化"）
+
+【认知突破】改材质 _Color 无效，因为 URP Lit 材质渲染色 = 贴图 × _BaseColor。
+真正决定外观的是挂在材质上的贴图，前几轮只改材质色全被贴图盖过。
+完整追查链路：
+- 主角：Skins.asset 里 default 皮肤用的是 WangChuan/WC_*.mat（不是 DEFAULT/Skin_*.mat！），
+  这 4 个材质全挂 TEX_Outfit_Detail.png —— 一张蓝色渐变图，故主角始终蓝。
+- 墙：Wall01/02 障碍材质挂 TEX_Cliff_Rock.png —— 冰蓝+白色横条纹冰雪纹理，
+  铺满可攀爬区，故始终雪白。（White/White2 攀爬点无贴图，早已改暖色）
+
+重画 4 张贴图（_uitools/recolor_textures.py，尺寸/guid 不变）：
+- TEX_Cliff_Rock.png 1024x1024：冰雪横纹 -> 暖奶油石块层次 + 藤绿苔藓点 + 裂纹
+- TEX_Outfit_Detail.png 256x256：蓝色渐变 -> 暖橙探险装渐变
+- TEX_Rope.png 1024x1024：-> 藤绿绳
+- KeyTEX.png 32x16：-> 金橙钥匙
+侧边栏图标对比度：cebianBtn(修改侧边栏按钮图标6.png) 原图只有5色，
+  半透明横杠(alpha=220)与底色同RGB，前轮映射把它们合成同色导致横杠消失。
+  本轮从原图完整重映射：底色->暖橙、三角/横杠/圆环->深可可棕(增强对比)、黄点->金橙。
+  jiliBtn 烘焙文字保持"看广告领藤晶"。
+
+验收：4贴图尺寸/guid不变/已变；按钮图案清晰；禁改目录 diff 全零（Feel/Doozy/Plugins/OPS）。
+经验（最重要）：Unity 换色必须先查材质是否挂贴图——有贴图则改贴图，改 _Color 无效。
+提示：Unity Refresh + 重进 Play 才能看到新贴图。
+================================================================================
+
+================================================================================
+【2026-12-21 11:1x 用户截图：失败界面没换 + 侧边栏横杠看不清】
+状态：未推送 git（无 git 写操作）
+用户决策：①放射图案用"新建暖色图替换 prefab 引用"方式（不动 ThirdParty）
+          ②骷髅图标一起换。
+
+改动：
+1) 侧边栏 cebianBtn（修改侧边栏按钮图标6.png）：原图三条横杠与底色同RGB、
+   仅alpha微弱区分，导致怎么映射都看不清。直接重画：暖橙圆底 + 三条粗深棕
+   汉堡横杠 + 黄点装饰，横杠清晰明显。
+2) 失败结算界面 View - UIFailedLevel.prefab：
+   - 深绿系 m_Color 改暖橙卡通（Panel/主背景/Title/RestartButton/Gradient/Bang 共6处）
+   - 蓝色放射太阳图(HC_Explosion_01，ThirdParty) -> 新建 Assets/_Content/2D/Sprites/
+     Tanmi_SunBurst.png(128x128,暖橙放射太阳)，prefab sprite guid 改指向新图
+   - 骷髅图(HC_Skull，ThirdParty) -> 新建 Tanmi_VineBadge.png(256x256,藤蔓徽章)
+   - 新图 .meta 手动生成（唯一 guid：a7e4c1b2... / b8f5d2c3...），spriteMode=1
+3) ThirdParty 原图一个字节未动（哈希核对一致），遵守禁令。
+
+验收：
+- prefab 结构核验：除颜色/sprite guid外完全一致
+- 新图尺寸/meta guid 正确且唯一；ThirdParty 爆炸/骷髅图未改
+- 禁改目录 diff 仍为零；未动 fbx/动画/音频/字体/.cs/场景
+- 提示：Unity Refresh + 重进 Play 看效果
+================================================================================
+
+================================================================================
+【2026-12-21 11:2x 场景面板排查：换掉所有与望川分支相同的 UI prefab】
+状态：未推送 git（无 git 写操作）
+用户要求：仔细查看场景中面板，凡与其他分支一样的 UI 图片就换掉。
+排查方法：逐 prefab 用 git hash-object 对比当前 vs 望川分支，找出"字节完全相同"的。
+
+发现 6 个 UI prefab 与望川分支完全相同（一个字节没改过）：
+  View - BonusBoxes / CheatsUi / CurrentMoney / Loading / ShopButton / UIShop
+这些正是场景里排开的蓝色雪山/深绿网格面板。
+
+改动：
+1) 6 个 prefab 的深绿/深蓝/浅蓝 m_Color -> 暖橙卡通色（共14处，_uitools/recolor_ui_prefabs.py）
+2) 这 9 个 prefab 共用的 5 张 ThirdParty 蓝色 HC 素材
+   （HC_TitleBackgrounds01/HC_Button04/HC_Button04_Outline/HC_Button03_hardshadow/
+   HC_VerticalGradient，本身是蓝色渐变/按钮），按"新建暖色图替换引用"方式处理：
+   - 新建 _Content/2D/Sprites/Tanmi_TitleBackground / Button04 / Button04_Outline /
+     Button03_HardShadow / VerticalGradient.png（_uitools/recolor_hc_assets.py，alpha遮罩保形）
+   - 手写 .meta（32位唯一 guid），全工程 15 处引用 guid 改指向新图
+   - ThirdParty 原图一个字节未动（哈希核对一致）
+3) 修正 3 个首次生成时长度不足的非标准 guid（31/30位 -> 严格32位），同步 meta 与引用
+
+验收：
+- 6 个 prefab 现均与望川分支 CHANGED（不再一样）
+- 10 个 prefab 结构核验差异=0（仅 m_Color/guid 变化）
+- 7 个新图 guid 全部 32 位且唯一
+- ThirdParty 5 张蓝图未改；Feel/Doozy/Plugins/OPS diff 全零
+- 未动 fbx/动画/音频/字体/.cs/场景
+- 提示：Unity Refresh + 重进 Play 看效果
+================================================================================
